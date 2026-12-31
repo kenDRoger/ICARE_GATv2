@@ -1,0 +1,380 @@
+{
+  "params": {
+    "q": 3,
+    "stride": 4
+  },
+  "seed": 42,
+  "surrogate_mode": "time_shuffled",
+  "distribution": {
+    "patients": 269,
+    "edges": 102220,
+    "all_zero_patients": 0,
+    "all_zero_fraction": 0.0,
+    "zero_edge_fraction": 0.0004,
+    "nonzero_median": 0.043191563338041306,
+    "nonzero_p95": 0.18299380019307135,
+    "max": 0.9523749947547913
+  },
+  "surrogates": {
+    "patients": 50,
+    "per_patient": 5,
+    "observed_mean": 0.06631207595579326,
+    "surrogate_mean": 0.2065746900823433,
+    "ratio": 0.321007747509438,
+    "observed_nonzero_frac": 1.0,
+    "surrogate_nonzero_frac": 0.9708631578947368,
+    "wilcoxon_p": 4.792291008470784e-10,
+    "per_patient_detail": [
+      {
+        "patient": "0352",
+        "observed_mean": 0.03067382052540779,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.33423829078674316,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0353",
+        "observed_mean": 0.007811994291841984,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.2774030566215515,
+        "surrogate_nonzero_frac": 0.4431578947368421
+      },
+      {
+        "patient": "0358",
+        "observed_mean": 0.013709158636629581,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.0004603496927302331,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0366",
+        "observed_mean": 0.030498076230287552,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.5997593998908997,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0368",
+        "observed_mean": 0.018540387973189354,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.0400833822786808,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0382",
+        "observed_mean": 0.08702569454908371,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.4847082495689392,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0406",
+        "observed_mean": 0.04336012899875641,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.07908869534730911,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0410",
+        "observed_mean": 0.0051192366518080235,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.0004486679390538484,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0411",
+        "observed_mean": 0.006962660234421492,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.0004465806414373219,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0439",
+        "observed_mean": 0.03377842903137207,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.053966011852025986,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0490",
+        "observed_mean": 0.05882028117775917,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.24676842987537384,
+        "surrogate_nonzero_frac": 0.39473684210526316
+      },
+      {
+        "patient": "0533",
+        "observed_mean": 0.15801800787448883,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.6082232594490051,
+        "surrogate_nonzero_frac": 0.9947368421052631
+      },
+      {
+        "patient": "0539",
+        "observed_mean": 0.0171981044113636,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.00045163731556385756,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0549",
+        "observed_mean": 0.03670729696750641,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.06088054180145264,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0553",
+        "observed_mean": 0.02344963140785694,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.12268328666687012,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0558",
+        "observed_mean": 0.06990225613117218,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.18304000794887543,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0585",
+        "observed_mean": 0.2404024600982666,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.41701704263687134,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0591",
+        "observed_mean": 0.031571876257658005,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.07165069878101349,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0593",
+        "observed_mean": 0.07633268088102341,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.5896169543266296,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0611",
+        "observed_mean": 0.1469469517469406,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.2269340604543686,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0615",
+        "observed_mean": 0.10592430830001831,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.17587874829769135,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0616",
+        "observed_mean": 0.006224192213267088,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.0005457947263494134,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0658",
+        "observed_mean": 0.059915512800216675,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.19124539196491241,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0676",
+        "observed_mean": 0.02882513217628002,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.17295832931995392,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0683",
+        "observed_mean": 0.17972153425216675,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.29087331891059875,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0711",
+        "observed_mean": 0.02216772735118866,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.066777303814888,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0713",
+        "observed_mean": 0.20037199556827545,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.42183104157447815,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0722",
+        "observed_mean": 0.022826287895441055,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.04656575247645378,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0727",
+        "observed_mean": 0.011869863606989384,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.6028487086296082,
+        "surrogate_nonzero_frac": 0.9989473684210526
+      },
+      {
+        "patient": "0732",
+        "observed_mean": 0.04722238704562187,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.02548263780772686,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0734",
+        "observed_mean": 0.09955059736967087,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.1574830710887909,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0750",
+        "observed_mean": 0.045986074954271317,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.0699664056301117,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0754",
+        "observed_mean": 0.24019530415534973,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.47588738799095154,
+        "surrogate_nonzero_frac": 0.991578947368421
+      },
+      {
+        "patient": "0766",
+        "observed_mean": 0.015244681388139725,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.00045392708852887154,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0769",
+        "observed_mean": 0.05153569579124451,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.14504529535770416,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0783",
+        "observed_mean": 0.17054343223571777,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.4365197718143463,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0796",
+        "observed_mean": 0.012681607156991959,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.0004489694838412106,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0812",
+        "observed_mean": 0.20833857357501984,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.24762670695781708,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0821",
+        "observed_mean": 0.015453146770596504,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.4431261420249939,
+        "surrogate_nonzero_frac": 0.72
+      },
+      {
+        "patient": "0844",
+        "observed_mean": 0.0742374137043953,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.44802743196487427,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0859",
+        "observed_mean": 0.11301587522029877,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.22866958379745483,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0868",
+        "observed_mean": 0.10252828150987625,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.18928883969783783,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0882",
+        "observed_mean": 0.031294528394937515,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.15288670361042023,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0894",
+        "observed_mean": 0.023351801559329033,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.02213958650827408,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0908",
+        "observed_mean": 0.023964881896972656,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.13763585686683655,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0923",
+        "observed_mean": 0.09886118024587631,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.5296646356582642,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0931",
+        "observed_mean": 0.01785791851580143,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.00044910667929798365,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0943",
+        "observed_mean": 0.03721422702074051,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.13270527124404907,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0980",
+        "observed_mean": 0.01301752869039774,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.00045340374344959855,
+        "surrogate_nonzero_frac": 1.0
+      },
+      {
+        "patient": "0988",
+        "observed_mean": 0.09883297234773636,
+        "observed_nonzero_frac": 1.0,
+        "surrogate_mean": 0.1173807755112648,
+        "surrogate_nonzero_frac": 1.0
+      }
+    ]
+  }
+}

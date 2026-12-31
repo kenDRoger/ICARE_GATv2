@@ -1,0 +1,3292 @@
+{
+  "tool": "error_case_profile",
+  "seed": 42,
+  "threshold": 0.5,
+  "positive_class": "poor outcome (CPC 3-5)",
+  "source": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz (keys: patient_id, outcome, prob), the cached transfer-entropy matrices and the processed windows",
+  "variables": {
+    "transfer_entropy": "non-zero off-diagonal edges of the cached 20x20 matrix, and whether the matrix is entirely zero",
+    "windows": "windows the cached matrix was built from (its 'windows' field); a window missing from it had no varying cleaned EEG",
+    "hrv_source": "the pre-imputation HRV observability frame: 'recording' when at least one HRV cell was measured, 'development_pool_fallback' when every cell was imputed from the development-pool median",
+    "signal_length": "samples in the processed early and late windows",
+    "missingness": "per-channel observed-sample fraction of those windows",
+    "recruitment_site": "unavailable: the raw release carries no hospital or site column"
+  },
+  "counts": {
+    "patients": 54,
+    "errors": 18,
+    "correct": 36,
+    "poor_outcome": 34,
+    "good_outcome": 20,
+    "false_positives": 9,
+    "false_negatives": 9
+  },
+  "comparison": {
+    "errors": {
+      "n": 18,
+      "te_entirely_zero": 0,
+      "te_entirely_zero_share": 0.0,
+      "te_nonzero_offdiagonal_edges_median": 380.0,
+      "has_degenerate_window": 0,
+      "has_degenerate_window_share": 0.0,
+      "early_degenerate": 0,
+      "late_degenerate": 0,
+      "hrv_development_pool_fallback": 0,
+      "hrv_observed_cell_fraction_median": 1.0,
+      "signal_samples_median": 153600.0,
+      "missingness_overall_median": 0.9941
+    },
+    "correct": {
+      "n": 36,
+      "te_entirely_zero": 0,
+      "te_entirely_zero_share": 0.0,
+      "te_nonzero_offdiagonal_edges_median": 380.0,
+      "has_degenerate_window": 0,
+      "has_degenerate_window_share": 0.0,
+      "early_degenerate": 0,
+      "late_degenerate": 0,
+      "hrv_development_pool_fallback": 0,
+      "hrv_observed_cell_fraction_median": 1.0,
+      "signal_samples_median": 153600.0,
+      "missingness_overall_median": 0.994
+    },
+    "identical_proportions": {
+      "te_entirely_zero": true,
+      "has_degenerate_window": true
+    },
+    "missingness_per_channel_median": {
+      "errors": {
+        "Fp1": 0.9966,
+        "Fp2": 0.9957,
+        "F3": 0.9945,
+        "F4": 0.9946,
+        "C3": 0.9901,
+        "C4": 0.9919,
+        "P3": 0.9943,
+        "P4": 0.9963,
+        "O1": 0.995,
+        "O2": 0.9955,
+        "F7": 0.9952,
+        "F8": 0.994,
+        "T3": 0.9953,
+        "T4": 0.9959,
+        "T5": 0.9951,
+        "T6": 0.9954,
+        "Fz": 0.9952,
+        "Cz": 0.9936,
+        "Pz": 0.9951,
+        "ECG": 0.9967
+      },
+      "correct": {
+        "Fp1": 0.9948,
+        "Fp2": 0.9948,
+        "F3": 0.9941,
+        "F4": 0.9946,
+        "C3": 0.991,
+        "C4": 0.9919,
+        "P3": 0.9946,
+        "P4": 0.995,
+        "O1": 0.9932,
+        "O2": 0.994,
+        "F7": 0.9948,
+        "F8": 0.9951,
+        "T3": 0.9946,
+        "T4": 0.9949,
+        "T5": 0.9939,
+        "T6": 0.9947,
+        "Fz": 0.995,
+        "Cz": 0.9937,
+        "Pz": 0.9942,
+        "ECG": 0.9966
+      }
+    }
+  },
+  "per_patient": [
+    {
+      "patient_id": "0286",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5285,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.083974
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.8833,
+        "clip_rows": 60,
+        "observed_cells": 212
+      },
+      "missingness": {
+        "overall_fraction": 0.8942,
+        "per_channel": {
+          "Fp1": 0.8936,
+          "Fp2": 0.8937,
+          "F3": 0.894,
+          "F4": 0.8959,
+          "C3": 0.8927,
+          "C4": 0.8931,
+          "P3": 0.8959,
+          "P4": 0.8946,
+          "O1": 0.8959,
+          "O2": 0.894,
+          "F7": 0.8938,
+          "F8": 0.8959,
+          "T3": 0.8959,
+          "T4": 0.8945,
+          "T5": 0.8935,
+          "T6": 0.8939,
+          "Fz": 0.8959,
+          "Cz": 0.8908,
+          "Pz": 0.8959,
+          "ECG": 0.8895
+        }
+      }
+    },
+    {
+      "patient_id": "0303",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.442,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.059603
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9998,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 1.0,
+          "O2": 1.0,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 1.0,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 0.9957,
+          "ECG": 1.0
+        }
+      }
+    },
+    {
+      "patient_id": "0344",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5194,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.134289
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9966,
+        "per_channel": {
+          "Fp1": 0.9977,
+          "Fp2": 0.9978,
+          "F3": 0.997,
+          "F4": 0.9961,
+          "C3": 0.9937,
+          "C4": 0.9941,
+          "P3": 0.9955,
+          "P4": 0.9953,
+          "O1": 0.9976,
+          "O2": 0.9966,
+          "F7": 0.9977,
+          "F8": 0.998,
+          "T3": 0.9977,
+          "T4": 0.9975,
+          "T5": 0.9965,
+          "T6": 0.9963,
+          "Fz": 0.9967,
+          "Cz": 0.9949,
+          "Pz": 0.996,
+          "ECG": 0.9994
+        }
+      }
+    },
+    {
+      "patient_id": "0354",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4195,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.174833
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.8,
+        "clip_rows": 60,
+        "observed_cells": 192
+      },
+      "missingness": {
+        "overall_fraction": 0.9962,
+        "per_channel": {
+          "Fp1": 0.9823,
+          "Fp2": 0.9889,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 0.9815,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 0.9865,
+          "O2": 0.986,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 1.0,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 0.9991
+        }
+      }
+    },
+    {
+      "patient_id": "0358",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5292,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.064221
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 1.0,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 1.0,
+          "O2": 1.0,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 1.0,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 1.0
+        }
+      }
+    },
+    {
+      "patient_id": "0382",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5679,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.361536
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.7833,
+        "clip_rows": 60,
+        "observed_cells": 188
+      },
+      "missingness": {
+        "overall_fraction": 0.9604,
+        "per_channel": {
+          "Fp1": 0.9689,
+          "Fp2": 0.9682,
+          "F3": 0.9661,
+          "F4": 0.9687,
+          "C3": 0.7719,
+          "C4": 0.9691,
+          "P3": 0.9699,
+          "P4": 0.9707,
+          "O1": 0.9685,
+          "O2": 0.968,
+          "F7": 0.9759,
+          "F8": 0.9769,
+          "T3": 0.9691,
+          "T4": 0.9678,
+          "T5": 0.9693,
+          "T6": 0.9691,
+          "Fz": 0.9759,
+          "Cz": 0.9703,
+          "Pz": 0.9685,
+          "ECG": 0.9744
+        }
+      }
+    },
+    {
+      "patient_id": "0387",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4745,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.080455
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9947,
+        "per_channel": {
+          "Fp1": 0.9954,
+          "Fp2": 0.9958,
+          "F3": 0.9948,
+          "F4": 0.9947,
+          "C3": 0.9911,
+          "C4": 0.9917,
+          "P3": 0.9947,
+          "P4": 0.9941,
+          "O1": 0.9949,
+          "O2": 0.9959,
+          "F7": 0.995,
+          "F8": 0.9952,
+          "T3": 0.9949,
+          "T4": 0.9949,
+          "T5": 0.9952,
+          "T6": 0.9945,
+          "Fz": 0.9954,
+          "Cz": 0.9948,
+          "Pz": 0.9955,
+          "ECG": 0.9961
+        }
+      }
+    },
+    {
+      "patient_id": "0391",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4981,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.607842
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.7753,
+        "per_channel": {
+          "Fp1": 0.7894,
+          "Fp2": 0.787,
+          "F3": 0.7835,
+          "F4": 0.7914,
+          "C3": 0.555,
+          "C4": 0.787,
+          "P3": 0.7835,
+          "P4": 0.7887,
+          "O1": 0.7871,
+          "O2": 0.788,
+          "F7": 0.7848,
+          "F8": 0.7882,
+          "T3": 0.7831,
+          "T4": 0.7878,
+          "T5": 0.7849,
+          "T6": 0.7877,
+          "Fz": 0.7851,
+          "Cz": 0.7859,
+          "Pz": 0.785,
+          "ECG": 0.7938
+        }
+      }
+    },
+    {
+      "patient_id": "0395",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4445,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.096829
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9939,
+        "per_channel": {
+          "Fp1": 0.9946,
+          "Fp2": 0.9946,
+          "F3": 0.9936,
+          "F4": 0.9938,
+          "C3": 0.9901,
+          "C4": 0.9906,
+          "P3": 0.9938,
+          "P4": 0.9933,
+          "O1": 0.9945,
+          "O2": 0.995,
+          "F7": 0.9944,
+          "F8": 0.994,
+          "T3": 0.9942,
+          "T4": 0.9945,
+          "T5": 0.994,
+          "T6": 0.9949,
+          "Fz": 0.995,
+          "Cz": 0.9935,
+          "Pz": 0.9936,
+          "ECG": 0.9966
+        }
+      }
+    },
+    {
+      "patient_id": "0410",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5433,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.038891
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 1.0,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 1.0,
+          "O2": 1.0,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 1.0,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 0.9996
+        }
+      }
+    },
+    {
+      "patient_id": "0434",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5327,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.574415
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.4667,
+        "clip_rows": 60,
+        "observed_cells": 112
+      },
+      "missingness": {
+        "overall_fraction": 0.9807,
+        "per_channel": {
+          "Fp1": 0.9945,
+          "Fp2": 0.9946,
+          "F3": 0.9872,
+          "F4": 0.9887,
+          "C3": 0.7241,
+          "C4": 0.9896,
+          "P3": 0.9956,
+          "P4": 0.9962,
+          "O1": 0.9987,
+          "O2": 0.9973,
+          "F7": 0.994,
+          "F8": 0.9888,
+          "T3": 0.9955,
+          "T4": 0.9993,
+          "T5": 0.9982,
+          "T6": 0.9993,
+          "Fz": 0.989,
+          "Cz": 0.9861,
+          "Pz": 0.9976,
+          "ECG": 0.9997
+        }
+      }
+    },
+    {
+      "patient_id": "0442",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5247,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.203543
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9889,
+        "per_channel": {
+          "Fp1": 0.991,
+          "Fp2": 0.991,
+          "F3": 0.992,
+          "F4": 0.9906,
+          "C3": 0.9867,
+          "C4": 0.9837,
+          "P3": 0.9876,
+          "P4": 0.989,
+          "O1": 0.9886,
+          "O2": 0.9886,
+          "F7": 0.9908,
+          "F8": 0.9908,
+          "T3": 0.9897,
+          "T4": 0.9897,
+          "T5": 0.9879,
+          "T6": 0.9884,
+          "Fz": 0.9898,
+          "Cz": 0.983,
+          "Pz": 0.9868,
+          "ECG": 0.9925
+        }
+      }
+    },
+    {
+      "patient_id": "0446",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.565,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.376993
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.825,
+        "clip_rows": 60,
+        "observed_cells": 198
+      },
+      "missingness": {
+        "overall_fraction": 0.973,
+        "per_channel": {
+          "Fp1": 0.9865,
+          "Fp2": 0.9927,
+          "F3": 0.9679,
+          "F4": 0.9902,
+          "C3": 0.7351,
+          "C4": 0.9872,
+          "P3": 0.9772,
+          "P4": 0.984,
+          "O1": 0.9792,
+          "O2": 0.9881,
+          "F7": 0.9905,
+          "F8": 0.9916,
+          "T3": 0.9847,
+          "T4": 0.993,
+          "T5": 0.9799,
+          "T6": 0.9903,
+          "Fz": 0.9909,
+          "Cz": 0.9812,
+          "Pz": 0.9782,
+          "ECG": 0.9927
+        }
+      }
+    },
+    {
+      "patient_id": "0485",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4904,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.077996
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9998,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 1.0,
+          "O2": 1.0,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 1.0,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 0.9957
+        }
+      }
+    },
+    {
+      "patient_id": "0486",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4911,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.112289
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.8333,
+        "clip_rows": 60,
+        "observed_cells": 200
+      },
+      "missingness": {
+        "overall_fraction": 0.9941,
+        "per_channel": {
+          "Fp1": 0.9953,
+          "Fp2": 0.996,
+          "F3": 0.9944,
+          "F4": 0.9944,
+          "C3": 0.9899,
+          "C4": 0.9889,
+          "P3": 0.993,
+          "P4": 0.9949,
+          "O1": 0.9951,
+          "O2": 0.9946,
+          "F7": 0.9952,
+          "F8": 0.9952,
+          "T3": 0.9954,
+          "T4": 0.9949,
+          "T5": 0.9937,
+          "T6": 0.9952,
+          "Fz": 0.9949,
+          "Cz": 0.9919,
+          "Pz": 0.9935,
+          "ECG": 0.9966
+        }
+      }
+    },
+    {
+      "patient_id": "0493",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5505,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.089724
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9851,
+        "per_channel": {
+          "Fp1": 0.9885,
+          "Fp2": 0.9889,
+          "F3": 0.9888,
+          "F4": 0.9882,
+          "C3": 0.9869,
+          "C4": 0.9871,
+          "P3": 0.9883,
+          "P4": 0.9884,
+          "O1": 0.9892,
+          "O2": 0.9885,
+          "F7": 0.989,
+          "F8": 0.989,
+          "T3": 0.9885,
+          "T4": 0.989,
+          "T5": 0.9885,
+          "T6": 0.9889,
+          "Fz": 0.9884,
+          "Cz": 0.9886,
+          "Pz": 0.9886,
+          "ECG": 0.9218
+        }
+      }
+    },
+    {
+      "patient_id": "0505",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5503,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.158254
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9985,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 0.999,
+          "O1": 0.9929,
+          "O2": 0.9968,
+          "F7": 0.9975,
+          "F8": 0.998,
+          "T3": 1.0,
+          "T4": 0.9996,
+          "T5": 0.9954,
+          "T6": 0.9916,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 1.0
+        }
+      }
+    },
+    {
+      "patient_id": "0521",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5398,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.538236
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9763,
+        "per_channel": {
+          "Fp1": 0.991,
+          "Fp2": 0.9915,
+          "F3": 0.9894,
+          "F4": 0.9912,
+          "C3": 0.7123,
+          "C4": 0.9895,
+          "P3": 0.9861,
+          "P4": 0.9895,
+          "O1": 0.9906,
+          "O2": 0.9919,
+          "F7": 0.9885,
+          "F8": 0.9916,
+          "T3": 0.9885,
+          "T4": 0.9908,
+          "T5": 0.9864,
+          "T6": 0.9907,
+          "Fz": 0.9912,
+          "Cz": 0.9887,
+          "Pz": 0.9876,
+          "ECG": 0.9985
+        }
+      }
+    },
+    {
+      "patient_id": "0525",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4751,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.095305
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.8167,
+        "clip_rows": 60,
+        "observed_cells": 196
+      },
+      "missingness": {
+        "overall_fraction": 0.9942,
+        "per_channel": {
+          "Fp1": 0.9963,
+          "Fp2": 0.9962,
+          "F3": 0.9957,
+          "F4": 0.9949,
+          "C3": 0.9923,
+          "C4": 0.9924,
+          "P3": 0.9826,
+          "P4": 0.9971,
+          "O1": 0.9957,
+          "O2": 0.9941,
+          "F7": 0.995,
+          "F8": 0.99,
+          "T3": 0.9952,
+          "T4": 0.9952,
+          "T5": 0.9943,
+          "T6": 0.9952,
+          "Fz": 0.9961,
+          "Cz": 0.9931,
+          "Pz": 0.9941,
+          "ECG": 0.9975
+        }
+      }
+    },
+    {
+      "patient_id": "0536",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5046,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.115405
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9339,
+        "per_channel": {
+          "Fp1": 0.9363,
+          "Fp2": 0.9341,
+          "F3": 0.9365,
+          "F4": 0.9338,
+          "C3": 0.9308,
+          "C4": 0.9307,
+          "P3": 0.9362,
+          "P4": 0.9365,
+          "O1": 0.929,
+          "O2": 0.9356,
+          "F7": 0.923,
+          "F8": 0.9339,
+          "T3": 0.9348,
+          "T4": 0.9349,
+          "T5": 0.9343,
+          "T6": 0.9365,
+          "Fz": 0.9358,
+          "Cz": 0.9329,
+          "Pz": 0.9357,
+          "ECG": 0.9363
+        }
+      }
+    },
+    {
+      "patient_id": "0593",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.562,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.138618
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.8333,
+        "clip_rows": 60,
+        "observed_cells": 200
+      },
+      "missingness": {
+        "overall_fraction": 0.8562,
+        "per_channel": {
+          "Fp1": 0.8644,
+          "Fp2": 0.8636,
+          "F3": 0.8632,
+          "F4": 0.8632,
+          "C3": 0.759,
+          "C4": 0.863,
+          "P3": 0.863,
+          "P4": 0.8648,
+          "O1": 0.8629,
+          "O2": 0.8662,
+          "F7": 0.8628,
+          "F8": 0.8631,
+          "T3": 0.8626,
+          "T4": 0.8632,
+          "T5": 0.8638,
+          "T6": 0.8631,
+          "Fz": 0.8631,
+          "Cz": 0.8629,
+          "Pz": 0.864,
+          "ECG": 0.8224
+        }
+      }
+    },
+    {
+      "patient_id": "0598",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.371,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.080673
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.8833,
+        "clip_rows": 60,
+        "observed_cells": 212
+      },
+      "missingness": {
+        "overall_fraction": 0.9831,
+        "per_channel": {
+          "Fp1": 0.9864,
+          "Fp2": 0.9861,
+          "F3": 0.9865,
+          "F4": 0.9862,
+          "C3": 0.9843,
+          "C4": 0.9843,
+          "P3": 0.9374,
+          "P4": 0.9851,
+          "O1": 0.9857,
+          "O2": 0.9859,
+          "F7": 0.9859,
+          "F8": 0.9862,
+          "T3": 0.985,
+          "T4": 0.986,
+          "T5": 0.9856,
+          "T6": 0.9855,
+          "Fz": 0.9857,
+          "Cz": 0.9836,
+          "Pz": 0.9857,
+          "ECG": 0.9855
+        }
+      }
+    },
+    {
+      "patient_id": "0600",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4927,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.064003
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9969,
+        "per_channel": {
+          "Fp1": 0.9969,
+          "Fp2": 0.9969,
+          "F3": 0.9969,
+          "F4": 0.9969,
+          "C3": 0.9969,
+          "C4": 0.9969,
+          "P3": 0.9969,
+          "P4": 0.9969,
+          "O1": 0.9969,
+          "O2": 0.9969,
+          "F7": 0.9969,
+          "F8": 0.9969,
+          "T3": 0.9969,
+          "T4": 0.9969,
+          "T5": 0.9969,
+          "T6": 0.9969,
+          "Fz": 0.9969,
+          "Cz": 0.9969,
+          "Pz": 0.9969,
+          "ECG": 0.9969
+        }
+      }
+    },
+    {
+      "patient_id": "0615",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5098,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.346045
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.6667,
+        "clip_rows": 60,
+        "observed_cells": 160
+      },
+      "missingness": {
+        "overall_fraction": 0.9807,
+        "per_channel": {
+          "Fp1": 0.994,
+          "Fp2": 0.9941,
+          "F3": 0.9892,
+          "F4": 0.9942,
+          "C3": 0.757,
+          "C4": 0.9914,
+          "P3": 0.9902,
+          "P4": 0.9931,
+          "O1": 0.9921,
+          "O2": 0.993,
+          "F7": 0.9906,
+          "F8": 0.9941,
+          "T3": 0.9896,
+          "T4": 0.9932,
+          "T5": 0.9912,
+          "T6": 0.9944,
+          "Fz": 0.992,
+          "Cz": 0.9896,
+          "Pz": 0.9928,
+          "ECG": 0.9981
+        }
+      }
+    },
+    {
+      "patient_id": "0632",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5413,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.562417
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9735,
+        "per_channel": {
+          "Fp1": 0.9881,
+          "Fp2": 0.9883,
+          "F3": 0.9884,
+          "F4": 0.987,
+          "C3": 0.7049,
+          "C4": 0.992,
+          "P3": 0.9968,
+          "P4": 0.9951,
+          "O1": 0.9747,
+          "O2": 0.9803,
+          "F7": 0.9831,
+          "F8": 0.9856,
+          "T3": 0.9821,
+          "T4": 0.987,
+          "T5": 0.9935,
+          "T6": 0.9899,
+          "Fz": 0.9867,
+          "Cz": 0.9902,
+          "Pz": 0.9798,
+          "ECG": 0.9968
+        }
+      }
+    },
+    {
+      "patient_id": "0674",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4817,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.121768
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9974,
+        "per_channel": {
+          "Fp1": 0.9982,
+          "Fp2": 0.9982,
+          "F3": 0.9974,
+          "F4": 0.9976,
+          "C3": 0.9942,
+          "C4": 0.995,
+          "P3": 0.9975,
+          "P4": 0.9968,
+          "O1": 0.9974,
+          "O2": 0.9977,
+          "F7": 0.9974,
+          "F8": 0.9981,
+          "T3": 0.9979,
+          "T4": 0.9975,
+          "T5": 0.9973,
+          "T6": 0.9977,
+          "Fz": 0.9974,
+          "Cz": 0.9989,
+          "Pz": 0.9967,
+          "ECG": 0.999
+        }
+      }
+    },
+    {
+      "patient_id": "0678",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5569,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.095317
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9991,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 0.9993,
+          "F4": 1.0,
+          "C3": 0.9994,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 0.9977,
+          "O2": 0.9996,
+          "F7": 0.9981,
+          "F8": 0.9939,
+          "T3": 0.9994,
+          "T4": 0.9997,
+          "T5": 0.9962,
+          "T6": 0.9998,
+          "Fz": 0.9991,
+          "Cz": 0.9999,
+          "Pz": 0.9998,
+          "ECG": 1.0
+        }
+      }
+    },
+    {
+      "patient_id": "0683",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5768,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.382361
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.7833,
+        "clip_rows": 60,
+        "observed_cells": 188
+      },
+      "missingness": {
+        "overall_fraction": 0.9737,
+        "per_channel": {
+          "Fp1": 0.9888,
+          "Fp2": 0.9874,
+          "F3": 0.99,
+          "F4": 0.9822,
+          "C3": 0.7555,
+          "C4": 0.9803,
+          "P3": 0.9818,
+          "P4": 0.9842,
+          "O1": 0.9805,
+          "O2": 0.9818,
+          "F7": 0.9896,
+          "F8": 0.992,
+          "T3": 0.9837,
+          "T4": 0.9853,
+          "T5": 0.9779,
+          "T6": 0.9822,
+          "Fz": 0.9843,
+          "Cz": 0.9811,
+          "Pz": 0.9926,
+          "ECG": 0.9928
+        }
+      }
+    },
+    {
+      "patient_id": "0711",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5704,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.138963
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9981,
+        "per_channel": {
+          "Fp1": 0.9916,
+          "Fp2": 0.9985,
+          "F3": 0.9985,
+          "F4": 0.9985,
+          "C3": 0.9985,
+          "C4": 0.9985,
+          "P3": 0.9985,
+          "P4": 0.9985,
+          "O1": 0.9985,
+          "O2": 0.9985,
+          "F7": 0.9985,
+          "F8": 0.9985,
+          "T3": 0.9985,
+          "T4": 0.9985,
+          "T5": 0.9985,
+          "T6": 0.9985,
+          "Fz": 0.9985,
+          "Cz": 0.9985,
+          "Pz": 0.9985,
+          "ECG": 0.9985
+        }
+      }
+    },
+    {
+      "patient_id": "0724",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5366,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.127458
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.9667,
+        "clip_rows": 60,
+        "observed_cells": 232
+      },
+      "missingness": {
+        "overall_fraction": 0.9911,
+        "per_channel": {
+          "Fp1": 0.9938,
+          "Fp2": 0.9938,
+          "F3": 0.9938,
+          "F4": 0.9938,
+          "C3": 0.9938,
+          "C4": 0.9938,
+          "P3": 0.9938,
+          "P4": 0.9938,
+          "O1": 0.9938,
+          "O2": 0.9938,
+          "F7": 0.9938,
+          "F8": 0.9938,
+          "T3": 0.9938,
+          "T4": 0.9938,
+          "T5": 0.9938,
+          "T6": 0.9938,
+          "Fz": 0.9938,
+          "Cz": 0.9938,
+          "Pz": 0.9938,
+          "ECG": 0.9401
+        }
+      }
+    },
+    {
+      "patient_id": "0730",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4686,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.178044
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9999,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 0.9995,
+          "P4": 1.0,
+          "O1": 0.9998,
+          "O2": 0.9997,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 0.9998,
+          "T4": 1.0,
+          "T5": 0.9997,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 0.9998
+        }
+      }
+    },
+    {
+      "patient_id": "0732",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5708,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.13536
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9993,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 0.9992,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 0.9985,
+          "O2": 1.0,
+          "F7": 0.9987,
+          "F8": 1.0,
+          "T3": 0.9892,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 1.0
+        }
+      }
+    },
+    {
+      "patient_id": "0737",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5267,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.331032
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9771,
+        "per_channel": {
+          "Fp1": 0.9897,
+          "Fp2": 0.9894,
+          "F3": 0.9878,
+          "F4": 0.9882,
+          "C3": 0.7558,
+          "C4": 0.9879,
+          "P3": 0.988,
+          "P4": 0.9879,
+          "O1": 0.9887,
+          "O2": 0.9886,
+          "F7": 0.9898,
+          "F8": 0.9895,
+          "T3": 0.9895,
+          "T4": 0.9896,
+          "T5": 0.9888,
+          "T6": 0.9896,
+          "Fz": 0.9885,
+          "Cz": 0.9874,
+          "Pz": 0.9881,
+          "ECG": 0.9898
+        }
+      }
+    },
+    {
+      "patient_id": "0745",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4385,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.144776
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9921,
+        "per_channel": {
+          "Fp1": 0.993,
+          "Fp2": 0.9935,
+          "F3": 0.9917,
+          "F4": 0.9923,
+          "C3": 0.9879,
+          "C4": 0.9897,
+          "P3": 0.9903,
+          "P4": 0.9938,
+          "O1": 0.9926,
+          "O2": 0.9929,
+          "F7": 0.9924,
+          "F8": 0.9921,
+          "T3": 0.9926,
+          "T4": 0.992,
+          "T5": 0.9915,
+          "T6": 0.9932,
+          "Fz": 0.9954,
+          "Cz": 0.9854,
+          "Pz": 0.9941,
+          "ECG": 0.996
+        }
+      }
+    },
+    {
+      "patient_id": "0750",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5169,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.196865
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9956,
+        "per_channel": {
+          "Fp1": 0.9969,
+          "Fp2": 0.9974,
+          "F3": 0.9949,
+          "F4": 0.9956,
+          "C3": 0.9878,
+          "C4": 0.9844,
+          "P3": 0.9967,
+          "P4": 0.9964,
+          "O1": 0.9973,
+          "O2": 0.9976,
+          "F7": 0.9973,
+          "F8": 0.9976,
+          "T3": 0.9973,
+          "T4": 0.9965,
+          "T5": 0.996,
+          "T6": 0.9971,
+          "Fz": 0.9976,
+          "Cz": 0.9941,
+          "Pz": 0.9954,
+          "ECG": 0.9975
+        }
+      }
+    },
+    {
+      "patient_id": "0754",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.3959,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.284407
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9602,
+        "per_channel": {
+          "Fp1": 0.9704,
+          "Fp2": 0.972,
+          "F3": 0.981,
+          "F4": 0.9805,
+          "C3": 0.9842,
+          "C4": 0.9677,
+          "P3": 0.9812,
+          "P4": 0.9831,
+          "O1": 0.978,
+          "O2": 0.966,
+          "F7": 0.9669,
+          "F8": 0.9663,
+          "T3": 0.9973,
+          "T4": 0.978,
+          "T5": 0.9132,
+          "T6": 0.8439,
+          "Fz": 0.983,
+          "Cz": 0.8478,
+          "Pz": 0.9751,
+          "ECG": 0.9673
+        }
+      }
+    },
+    {
+      "patient_id": "0829",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4119,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.5475
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9765,
+        "per_channel": {
+          "Fp1": 0.997,
+          "Fp2": 0.9923,
+          "F3": 0.9916,
+          "F4": 0.9935,
+          "C3": 0.7138,
+          "C4": 0.9904,
+          "P3": 0.9823,
+          "P4": 0.9914,
+          "O1": 0.9877,
+          "O2": 0.9907,
+          "F7": 0.9945,
+          "F8": 0.9914,
+          "T3": 0.9884,
+          "T4": 0.9919,
+          "T5": 0.9874,
+          "T6": 0.9912,
+          "Fz": 0.9901,
+          "Cz": 0.9802,
+          "Pz": 0.9847,
+          "ECG": 0.9996
+        }
+      }
+    },
+    {
+      "patient_id": "0845",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5772,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.107951
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9985,
+        "per_channel": {
+          "Fp1": 0.9988,
+          "Fp2": 0.9988,
+          "F3": 0.9988,
+          "F4": 0.9988,
+          "C3": 0.9988,
+          "C4": 0.9988,
+          "P3": 0.9988,
+          "P4": 0.9988,
+          "O1": 0.995,
+          "O2": 0.9988,
+          "F7": 0.9988,
+          "F8": 0.9988,
+          "T3": 0.9988,
+          "T4": 0.9988,
+          "T5": 0.9988,
+          "T6": 0.9988,
+          "Fz": 0.9988,
+          "Cz": 0.9971,
+          "Pz": 0.9988,
+          "ECG": 0.9988
+        }
+      }
+    },
+    {
+      "patient_id": "0855",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5223,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.207633
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9953,
+        "per_channel": {
+          "Fp1": 1.0,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 0.985,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 0.966,
+          "O2": 1.0,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 1.0,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 0.9929,
+          "Fz": 0.9811,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 0.9814
+        }
+      }
+    },
+    {
+      "patient_id": "0875",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5418,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.141548
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.85,
+        "clip_rows": 60,
+        "observed_cells": 204
+      },
+      "missingness": {
+        "overall_fraction": 0.999,
+        "per_channel": {
+          "Fp1": 0.9992,
+          "Fp2": 0.9998,
+          "F3": 0.9991,
+          "F4": 0.9997,
+          "C3": 0.9999,
+          "C4": 0.9993,
+          "P3": 0.9996,
+          "P4": 0.999,
+          "O1": 0.9999,
+          "O2": 0.9999,
+          "F7": 0.9984,
+          "F8": 0.9992,
+          "T3": 0.9969,
+          "T4": 0.9999,
+          "T5": 0.9996,
+          "T6": 0.9984,
+          "Fz": 0.9999,
+          "Cz": 0.9999,
+          "Pz": 0.9996,
+          "ECG": 0.9934
+        }
+      }
+    },
+    {
+      "patient_id": "0877",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4406,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.069485
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9949,
+        "per_channel": {
+          "Fp1": 0.9953,
+          "Fp2": 0.9959,
+          "F3": 0.994,
+          "F4": 0.9964,
+          "C3": 0.9956,
+          "C4": 0.9956,
+          "P3": 0.9945,
+          "P4": 0.9925,
+          "O1": 0.9934,
+          "O2": 0.9943,
+          "F7": 0.9946,
+          "F8": 0.9958,
+          "T3": 0.9949,
+          "T4": 0.996,
+          "T5": 0.9943,
+          "T6": 0.9955,
+          "Fz": 0.9958,
+          "Cz": 0.9929,
+          "Pz": 0.9944,
+          "ECG": 0.9956
+        }
+      }
+    },
+    {
+      "patient_id": "0882",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4474,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.100074
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9943,
+        "per_channel": {
+          "Fp1": 0.9951,
+          "Fp2": 0.9949,
+          "F3": 0.9943,
+          "F4": 0.9947,
+          "C3": 0.9909,
+          "C4": 0.9915,
+          "P3": 0.9948,
+          "P4": 0.9951,
+          "O1": 0.9931,
+          "O2": 0.9954,
+          "F7": 0.9951,
+          "F8": 0.9951,
+          "T3": 0.995,
+          "T4": 0.9949,
+          "T5": 0.9937,
+          "T6": 0.9953,
+          "Fz": 0.9911,
+          "Cz": 0.9944,
+          "Pz": 0.9945,
+          "ECG": 0.9964
+        }
+      }
+    },
+    {
+      "patient_id": "0884",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.4496,
+      "predicted": "Good",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.069195
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.85,
+        "clip_rows": 60,
+        "observed_cells": 204
+      },
+      "missingness": {
+        "overall_fraction": 0.9971,
+        "per_channel": {
+          "Fp1": 0.9975,
+          "Fp2": 0.9974,
+          "F3": 0.998,
+          "F4": 0.997,
+          "C3": 0.9955,
+          "C4": 0.996,
+          "P3": 0.997,
+          "P4": 0.9971,
+          "O1": 0.9977,
+          "O2": 0.9978,
+          "F7": 0.9974,
+          "F8": 0.9955,
+          "T3": 0.9972,
+          "T4": 0.9972,
+          "T5": 0.9977,
+          "T6": 0.9971,
+          "Fz": 0.9971,
+          "Cz": 0.9962,
+          "Pz": 0.998,
+          "ECG": 0.998
+        }
+      }
+    },
+    {
+      "patient_id": "0891",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5318,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.092889
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.9667,
+        "clip_rows": 60,
+        "observed_cells": 232
+      },
+      "missingness": {
+        "overall_fraction": 0.9921,
+        "per_channel": {
+          "Fp1": 0.9944,
+          "Fp2": 0.9941,
+          "F3": 0.9932,
+          "F4": 0.9928,
+          "C3": 0.9923,
+          "C4": 0.9917,
+          "P3": 0.9923,
+          "P4": 0.9921,
+          "O1": 0.9928,
+          "O2": 0.9932,
+          "F7": 0.994,
+          "F8": 0.9941,
+          "T3": 0.9933,
+          "T4": 0.9941,
+          "T5": 0.9934,
+          "T6": 0.9939,
+          "Fz": 0.993,
+          "Cz": 0.9885,
+          "Pz": 0.994,
+          "ECG": 0.9757
+        }
+      }
+    },
+    {
+      "patient_id": "0893",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5952,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.952375
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.6,
+        "clip_rows": 60,
+        "observed_cells": 144
+      },
+      "missingness": {
+        "overall_fraction": 0.9918,
+        "per_channel": {
+          "Fp1": 0.9996,
+          "Fp2": 0.9995,
+          "F3": 0.9989,
+          "F4": 0.9995,
+          "C3": 0.8443,
+          "C4": 0.9995,
+          "P3": 0.9998,
+          "P4": 0.9994,
+          "O1": 0.9998,
+          "O2": 0.9996,
+          "F7": 0.9999,
+          "F8": 0.9996,
+          "T3": 0.9999,
+          "T4": 0.9998,
+          "T5": 0.9996,
+          "T6": 0.9996,
+          "Fz": 0.9984,
+          "Cz": 0.9998,
+          "Pz": 0.9995,
+          "ECG": 0.9999
+        }
+      }
+    },
+    {
+      "patient_id": "0894",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5335,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.221579
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9967,
+        "per_channel": {
+          "Fp1": 0.9999,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 1.0,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 0.9997,
+          "O2": 0.9919,
+          "F7": 1.0,
+          "F8": 1.0,
+          "T3": 0.9636,
+          "T4": 1.0,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 1.0,
+          "Cz": 1.0,
+          "Pz": 0.9782,
+          "ECG": 1.0
+        }
+      }
+    },
+    {
+      "patient_id": "0910",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5145,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.540776
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.975,
+        "per_channel": {
+          "Fp1": 0.9927,
+          "Fp2": 0.9938,
+          "F3": 0.9878,
+          "F4": 0.9915,
+          "C3": 0.6996,
+          "C4": 0.9901,
+          "P3": 0.9726,
+          "P4": 0.9898,
+          "O1": 0.9875,
+          "O2": 0.9902,
+          "F7": 0.9924,
+          "F8": 0.9941,
+          "T3": 0.9902,
+          "T4": 0.993,
+          "T5": 0.9843,
+          "T6": 0.9908,
+          "Fz": 0.9895,
+          "Cz": 0.9854,
+          "Pz": 0.985,
+          "ECG": 0.999
+        }
+      }
+    },
+    {
+      "patient_id": "0928",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5767,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.072807
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.9667,
+        "clip_rows": 60,
+        "observed_cells": 232
+      },
+      "missingness": {
+        "overall_fraction": 0.994,
+        "per_channel": {
+          "Fp1": 0.9973,
+          "Fp2": 0.9982,
+          "F3": 0.9975,
+          "F4": 0.9982,
+          "C3": 0.9981,
+          "C4": 0.9982,
+          "P3": 0.9942,
+          "P4": 0.9973,
+          "O1": 0.9974,
+          "O2": 0.9972,
+          "F7": 0.9981,
+          "F8": 0.998,
+          "T3": 0.9974,
+          "T4": 0.9982,
+          "T5": 0.9981,
+          "T6": 0.9982,
+          "Fz": 0.9981,
+          "Cz": 0.9981,
+          "Pz": 0.9981,
+          "ECG": 0.9237
+        }
+      }
+    },
+    {
+      "patient_id": "0953",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4749,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.089238
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.8583,
+        "clip_rows": 60,
+        "observed_cells": 206
+      },
+      "missingness": {
+        "overall_fraction": 0.9724,
+        "per_channel": {
+          "Fp1": 0.9626,
+          "Fp2": 0.9789,
+          "F3": 0.9786,
+          "F4": 0.9787,
+          "C3": 0.9762,
+          "C4": 0.9762,
+          "P3": 0.9788,
+          "P4": 0.9794,
+          "O1": 0.973,
+          "O2": 0.9793,
+          "F7": 0.9787,
+          "F8": 0.9795,
+          "T3": 0.9779,
+          "T4": 0.9579,
+          "T5": 0.9793,
+          "T6": 0.9786,
+          "Fz": 0.9779,
+          "Cz": 0.9777,
+          "Pz": 0.9461,
+          "ECG": 0.933
+        }
+      }
+    },
+    {
+      "patient_id": "0999",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5359,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.36178
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 0.9,
+        "clip_rows": 60,
+        "observed_cells": 216
+      },
+      "missingness": {
+        "overall_fraction": 0.9795,
+        "per_channel": {
+          "Fp1": 0.9949,
+          "Fp2": 0.9899,
+          "F3": 0.9937,
+          "F4": 0.9927,
+          "C3": 0.7566,
+          "C4": 0.9921,
+          "P3": 0.9891,
+          "P4": 0.9951,
+          "O1": 0.9859,
+          "O2": 0.989,
+          "F7": 0.987,
+          "F8": 0.99,
+          "T3": 0.9893,
+          "T4": 0.9956,
+          "T5": 0.9921,
+          "T6": 0.99,
+          "Fz": 0.9924,
+          "Cz": 0.9867,
+          "Pz": 0.9948,
+          "ECG": 0.9922
+        }
+      }
+    },
+    {
+      "patient_id": "1003",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.4936,
+      "predicted": "Good",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.107405
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.883,
+        "per_channel": {
+          "Fp1": 0.8845,
+          "Fp2": 0.8845,
+          "F3": 0.8845,
+          "F4": 0.8821,
+          "C3": 0.8845,
+          "C4": 0.8814,
+          "P3": 0.8845,
+          "P4": 0.8775,
+          "O1": 0.8806,
+          "O2": 0.8845,
+          "F7": 0.8845,
+          "F8": 0.8845,
+          "T3": 0.8845,
+          "T4": 0.8845,
+          "T5": 0.8845,
+          "T6": 0.8845,
+          "Fz": 0.8845,
+          "Cz": 0.8845,
+          "Pz": 0.8825,
+          "ECG": 0.8719
+        }
+      }
+    },
+    {
+      "patient_id": "1008",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5254,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.114556
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9996,
+        "per_channel": {
+          "Fp1": 0.9987,
+          "Fp2": 1.0,
+          "F3": 1.0,
+          "F4": 1.0,
+          "C3": 1.0,
+          "C4": 0.9987,
+          "P3": 1.0,
+          "P4": 1.0,
+          "O1": 1.0,
+          "O2": 1.0,
+          "F7": 1.0,
+          "F8": 0.9985,
+          "T3": 1.0,
+          "T4": 0.9986,
+          "T5": 1.0,
+          "T6": 1.0,
+          "Fz": 0.9983,
+          "Cz": 1.0,
+          "Pz": 1.0,
+          "ECG": 0.9985
+        }
+      }
+    },
+    {
+      "patient_id": "1012",
+      "outcome": "Poor",
+      "outcome_code": 1,
+      "probability": 0.5113,
+      "predicted": "Poor",
+      "correct": true,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.09219
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9979,
+        "per_channel": {
+          "Fp1": 0.9979,
+          "Fp2": 0.9979,
+          "F3": 0.9979,
+          "F4": 0.9979,
+          "C3": 0.9979,
+          "C4": 0.9979,
+          "P3": 0.9979,
+          "P4": 0.9979,
+          "O1": 0.9979,
+          "O2": 0.9979,
+          "F7": 0.9979,
+          "F8": 0.9979,
+          "T3": 0.9979,
+          "T4": 0.9979,
+          "T5": 0.9979,
+          "T6": 0.9979,
+          "Fz": 0.9979,
+          "Cz": 0.9979,
+          "Pz": 0.9979,
+          "ECG": 0.9979
+        }
+      }
+    },
+    {
+      "patient_id": "1015",
+      "outcome": "Good",
+      "outcome_code": 0,
+      "probability": 0.5409,
+      "predicted": "Poor",
+      "correct": false,
+      "te": {
+        "nonzero_offdiagonal_edges": 380,
+        "offdiagonal_edges": 380,
+        "entirely_zero": false,
+        "max_te": 0.124983
+      },
+      "windows": {
+        "usable": [
+          "early",
+          "late"
+        ],
+        "degenerate": [],
+        "early_degenerate": false,
+        "late_degenerate": false,
+        "samples": {
+          "early": 76800,
+          "late": 76800
+        },
+        "samples_total": 153600
+      },
+      "hrv": {
+        "source": "recording",
+        "observed_cell_fraction": 1.0,
+        "clip_rows": 60,
+        "observed_cells": 240
+      },
+      "missingness": {
+        "overall_fraction": 0.9945,
+        "per_channel": {
+          "Fp1": 0.9929,
+          "Fp2": 0.9953,
+          "F3": 0.9941,
+          "F4": 0.9951,
+          "C3": 0.9924,
+          "C4": 0.9943,
+          "P3": 0.9944,
+          "P4": 0.9952,
+          "O1": 0.9943,
+          "O2": 0.9942,
+          "F7": 0.9955,
+          "F8": 0.9952,
+          "T3": 0.9936,
+          "T4": 0.9936,
+          "T5": 0.9941,
+          "T6": 0.9956,
+          "Fz": 0.9951,
+          "Cz": 0.9942,
+          "Pz": 0.9949,
+          "ECG": 0.9965
+        }
+      }
+    }
+  ]
+}

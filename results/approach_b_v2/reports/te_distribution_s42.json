@@ -1,0 +1,13 @@
+{
+  "patients": 269,
+  "mean_zero_fraction": 0.0504,
+  "median_zero_fraction": 0.05,
+  "all_zero_matrices": 0,
+  "max_te_at_or_below_1e_8": 0,
+  "mean_matrix_smallest_non_zero": 0.041,
+  "windows_both": 269,
+  "windows_early_only": 0,
+  "windows_late_only": 0,
+  "windows_none": 0,
+  "at_least_one_degenerate_window": 0
+}

@@ -1,0 +1,36 @@
+[project]
+name = "icare-thesis"
+version = "0.1.0"
+description = "ICARE Thesis — Member 3 Modelling (GAT vs 1D-ResNet vs Random Forest for CPC outcome classification)"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.4.0",
+    "torch-geometric>=2.6.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scipy>=1.13.0",
+    "scikit-learn>=1.5.0",
+    "pyarrow>=17.0.0",
+    "optuna>=4.0.0",
+    "matplotlib>=3.9.0",
+    "wfdb>=4.2.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# --- uv configuration -------------------------------------------------------
+# For GPU (CUDA 13.0), uncomment and use:  uv sync --index pytorch-cu130
+# Or install manually:  uv pip install torch --index-url https://download.pytorch.org/whl/cu130
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }

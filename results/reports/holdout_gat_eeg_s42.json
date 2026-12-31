@@ -1,0 +1,18 @@
+{
+  "model": "gat",
+  "modality": "eeg",
+  "seed": 42,
+  "n_patients": 54,
+  "n_good": 20,
+  "n_poor": 34,
+  "auc": 0.6926470588235294,
+  "auprc": 0.7888892101411696,
+  "balanced_accuracy": 0.6102941176470589,
+  "sensitivity": 0.47058823529411764,
+  "specificity": 0.75,
+  "f1": 0.5818181818181818,
+  "best_fold": 3,
+  "best_fold_auc": 0.9107142857142857,
+  "best_epoch": 35,
+  "n_pool_train": 215
+}

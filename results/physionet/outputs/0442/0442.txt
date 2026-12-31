@@ -1,0 +1,4 @@
+Patient: 0442
+Outcome: Good
+Outcome Probability: 0.4973
+CPC: 2.99

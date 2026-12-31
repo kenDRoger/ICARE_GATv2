@@ -1,0 +1,4 @@
+Patient: 0678
+Outcome: Poor
+Outcome Probability: 0.5999
+CPC: 3.40

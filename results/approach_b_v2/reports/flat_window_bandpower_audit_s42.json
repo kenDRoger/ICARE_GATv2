@@ -1,0 +1,255 @@
+{
+  "audit": "flat_window_bandpower_missingness_s42",
+  "b2_comparison": {
+    "b2_flat_patients_cohort": 0,
+    "b2_flat_windows_cohort": 0,
+    "old_flat_parquet_all_zero_abs_windows": 0,
+    "old_flat_parquet_all_zero_rel_windows": 0,
+    "old_flat_windows_b2_qc_native_eligible": 132,
+    "old_flat_windows_b2_qc_native_ineligible": 0,
+    "old_flat_windows_b2_qc_present": 132,
+    "old_flat_windows_b2_saved_mask_eligible": 132,
+    "old_flat_windows_missing_b2": 0,
+    "old_flat_windows_nonflat_b2": 132,
+    "old_flat_windows_still_flat_b2": 0,
+    "old_flat_windows_total": 132
+  },
+  "cohort": {
+    "b2_flat_windows": [],
+    "b2_patients_with_flat_window": 0,
+    "both_flat_patients": 24,
+    "early_only_flat_patients": 83,
+    "late_only_flat_patients": 1,
+    "matches_b2_flat_counts": {
+      "all_zero_matrices": true,
+      "at_least_one_degenerate_window": true,
+      "nonzero_with_a_flat_window": true,
+      "patients": true,
+      "windows_both_usable": true,
+      "windows_early_only_usable": true,
+      "windows_late_only_usable": true,
+      "windows_none_usable": true,
+      "zero": true,
+      "zero_patients_all_windows_flat": true
+    },
+    "matches_old_model_flat_counts": {
+      "all_zero_matrices": false,
+      "at_least_one_degenerate_window": false,
+      "nonzero_with_a_flat_window": false,
+      "patients": true,
+      "windows_both_usable": false,
+      "windows_early_only_usable": false,
+      "windows_late_only_usable": false,
+      "windows_none_usable": false,
+      "zero": false,
+      "zero_patients_all_windows_flat": false
+    },
+    "matches_te_masked_counts": {
+      "all_zero_matrices": true,
+      "at_least_one_degenerate_window": true,
+      "nonzero_with_a_flat_window": true,
+      "patients": true,
+      "windows_both_usable": true,
+      "windows_early_only_usable": true,
+      "windows_late_only_usable": true,
+      "windows_none_usable": true,
+      "zero": true,
+      "zero_patients_all_windows_flat": true
+    },
+    "neither_flat_patients": 161,
+    "old_flat_patients": 108,
+    "old_flat_windows": 132,
+    "patients": 269,
+    "windows_rows": 538
+  },
+  "flat_windows": {
+    "b2_flat_windows": 0,
+    "b2_qc_exists": 132,
+    "b2_qc_native_eligible_30pct": 132,
+    "b2_qc_native_missing_fraction": {
+      "max": 0.299685,
+      "median": 0.006211,
+      "min": 0.0,
+      "n": 132
+    },
+    "b2_saved_missing_ratio": {
+      "max": 0.299685,
+      "median": 0.006211,
+      "min": 0.0,
+      "n": 132
+    },
+    "old_bit0_channel_slots": 2741,
+    "old_clips_with_any_bit0": 514,
+    "old_eligible_30pct_windows": 132,
+    "old_flat_windows": 132,
+    "old_ineligible_30pct_windows": 0,
+    "old_missing_ratio": {
+      "max": 0.294609,
+      "median": 0.001544,
+      "min": 0.0,
+      "n": 132
+    },
+    "old_observed_fraction": {
+      "max": 1.0,
+      "median": 0.998456,
+      "min": 0.705391,
+      "n": 132
+    },
+    "parquet_clips_total": 3960,
+    "parquet_windows_all_zero_abs": 0,
+    "parquet_windows_all_zero_rel": 0,
+    "parquet_windows_with_rows": 132,
+    "parquet_zero_abs_channel_clips": 0,
+    "parquet_zero_rel_channel_clips": 0,
+    "windows": 132
+  },
+  "nonflat_windows": {
+    "b2_flat_windows": 0,
+    "b2_qc_exists": 406,
+    "b2_qc_native_eligible_30pct": 406,
+    "b2_qc_native_missing_fraction": {
+      "max": 0.286924,
+      "median": 0.005306,
+      "min": 0.0,
+      "n": 406
+    },
+    "b2_saved_missing_ratio": {
+      "max": 0.286896,
+      "median": 0.00533,
+      "min": 0.0,
+      "n": 406
+    },
+    "old_bit0_channel_slots": 1701,
+    "old_clips_with_any_bit0": 198,
+    "old_eligible_30pct_windows": 406,
+    "old_flat_windows": 0,
+    "old_ineligible_30pct_windows": 0,
+    "old_missing_ratio": {
+      "max": 0.286896,
+      "median": 0.004142,
+      "min": 0.0,
+      "n": 406
+    },
+    "old_observed_fraction": {
+      "max": 1.0,
+      "median": 0.995858,
+      "min": 0.713104,
+      "n": 406
+    },
+    "parquet_clips_total": 12180,
+    "parquet_windows_all_zero_abs": 0,
+    "parquet_windows_all_zero_rel": 0,
+    "parquet_windows_with_rows": 406,
+    "parquet_zero_abs_channel_clips": 60,
+    "parquet_zero_rel_channel_clips": 60,
+    "windows": 406
+  },
+  "purpose": "Reconciled flat-window, missingness, observation-bit and band-power audit for revision #22",
+  "raw_provenance": {
+    "raw_flat_window_details": [
+      {
+        "b2_flat": false,
+        "b2_qc_end": 307200,
+        "b2_qc_start": 153600,
+        "b2_std_max": 146.08628,
+        "b2_std_min": 23.011993,
+        "old_flat": true,
+        "patient": "0286",
+        "raw_all_channels_below_1e-12": false,
+        "raw_compared_ok": true,
+        "raw_error": null,
+        "raw_record": "data/raw/training/0286/0286_001_020_EEG.hea",
+        "raw_sample_count": 153600,
+        "raw_std_max": 3975.696099,
+        "raw_std_min": 3792.511623,
+        "window": "early"
+      },
+      {
+        "b2_flat": false,
+        "b2_qc_end": 307200,
+        "b2_qc_start": 153600,
+        "b2_std_max": 11.638307,
+        "b2_std_min": 0.740397,
+        "old_flat": true,
+        "patient": "0303",
+        "raw_all_channels_below_1e-12": false,
+        "raw_compared_ok": true,
+        "raw_error": null,
+        "raw_record": "data/raw/training/0303/0303_002_022_EEG.hea",
+        "raw_sample_count": 153600,
+        "raw_std_max": 832.85487,
+        "raw_std_min": 11.810125,
+        "window": "early"
+      },
+      {
+        "b2_flat": false,
+        "b2_qc_end": 307200,
+        "b2_qc_start": 230400,
+        "b2_std_max": 1.848117,
+        "b2_std_min": 0.779628,
+        "old_flat": true,
+        "patient": "0312",
+        "raw_all_channels_below_1e-12": false,
+        "raw_compared_ok": true,
+        "raw_error": null,
+        "raw_record": "data/raw/training/0312/0312_002_005_EEG.hea",
+        "raw_sample_count": 76800,
+        "raw_std_max": 338.190911,
+        "raw_std_min": 24.901975,
+        "window": "early"
+      },
+      {
+        "b2_flat": false,
+        "b2_qc_end": 76800,
+        "b2_qc_start": 0,
+        "b2_std_max": 5.025383,
+        "b2_std_min": 1.153844,
+        "old_flat": true,
+        "patient": "0316",
+        "raw_all_channels_below_1e-12": false,
+        "raw_compared_ok": true,
+        "raw_error": null,
+        "raw_record": "data/raw/training/0316/0316_001_028_EEG.hea",
+        "raw_sample_count": 76800,
+        "raw_std_max": 4365.457239,
+        "raw_std_min": 226.063124,
+        "window": "early"
+      }
+    ],
+    "raw_flat_windows_compared": 4,
+    "raw_flat_windows_compared_ok": 4,
+    "raw_flat_windows_errors": 0,
+    "raw_flat_windows_raw_flat": 0,
+    "raw_missing_flat_patients_count": 104,
+    "raw_patient_ids_on_disk": [
+      "0284",
+      "0286",
+      "0303",
+      "0306",
+      "0312",
+      "0316",
+      "0320",
+      "0328",
+      "0332",
+      "0337"
+    ]
+  },
+  "sources": {
+    "b2_npz_dir": "data/processed_approach_b_v2",
+    "b2_qc_dir": "data/processed_approach_b_v2/qc",
+    "cohort": "results/approach_b_v2/predictions/patients_gat_eeg_ecg_s42.csv",
+    "feature_parquet": "data/processed/processed_data_v2.parquet",
+    "old_model_npz_dir": "data/processed",
+    "te_distribution_report": "results/approach_b_v2/reports/te_distribution_s42.json",
+    "te_masked_report": "results/approach_b_v2/reports/te_masked_segments_s42.json"
+  },
+  "thresholds": {
+    "clip_seconds": 10,
+    "eligibility_max_missing_ratio": 0.3,
+    "flat_std_all_19_channels_lt": 1e-12,
+    "flatline_mask_std_lt": 0.0001,
+    "missing_abs_lt": 1e-06,
+    "observation_bit_threshold": 0.5,
+    "qc_flag_std_lt": 1e-06
+  }
+}

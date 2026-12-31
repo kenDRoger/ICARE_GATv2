@@ -1,0 +1,200 @@
+{
+  "model": "gat",
+  "modality": "eeg",
+  "seed": 42,
+  "n_folds": 10,
+  "mean_auc": 0.6766483516483517,
+  "std_auc": 0.12069471135819072,
+  "folds": {
+    "1": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.8461538461538461,
+      "best_epoch": 17,
+      "n_train": 193,
+      "n_val": 22,
+      "sampler_seed": 1042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold1_s42.pt"
+    },
+    "2": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.6160714285714286,
+      "best_epoch": 6,
+      "n_train": 193,
+      "n_val": 22,
+      "sampler_seed": 2042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold2_s42.pt"
+    },
+    "3": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.9107142857142857,
+      "best_epoch": 35,
+      "n_train": 193,
+      "n_val": 22,
+      "sampler_seed": 3042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold3_s42.pt"
+    },
+    "4": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.6160714285714286,
+      "best_epoch": 4,
+      "n_train": 193,
+      "n_val": 22,
+      "sampler_seed": 4042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold4_s42.pt"
+    },
+    "5": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.6428571428571428,
+      "best_epoch": 7,
+      "n_train": 193,
+      "n_val": 22,
+      "sampler_seed": 5042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold5_s42.pt"
+    },
+    "6": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.7403846153846153,
+      "best_epoch": 17,
+      "n_train": 194,
+      "n_val": 21,
+      "sampler_seed": 6042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold6_s42.pt"
+    },
+    "7": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.5192307692307692,
+      "best_epoch": 11,
+      "n_train": 194,
+      "n_val": 21,
+      "sampler_seed": 7042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold7_s42.pt"
+    },
+    "8": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.576923076923077,
+      "best_epoch": 36,
+      "n_train": 194,
+      "n_val": 21,
+      "sampler_seed": 8042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold8_s42.pt"
+    },
+    "9": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.7307692307692307,
+      "best_epoch": 3,
+      "n_train": 194,
+      "n_val": 21,
+      "sampler_seed": 9042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold9_s42.pt"
+    },
+    "10": {
+      "best_params": {
+        "hidden": 64,
+        "n_layers": 3,
+        "n_heads": 8,
+        "dropout": 0.1337159998664777,
+        "batch_size": 16,
+        "max_epochs": 90,
+        "lr": 0.000309105304227052,
+        "weight_decay": 1.9296063545918805e-05,
+        "artificial_mask_prob": 0.0
+      },
+      "auc": 0.5673076923076923,
+      "best_epoch": 26,
+      "n_train": 194,
+      "n_val": 21,
+      "sampler_seed": 10042,
+      "model_file": "/home/ken/Documents/Github/ICARE_Thesis/results/models/gat_eeg_fold10_s42.pt"
+    }
+  }
+}

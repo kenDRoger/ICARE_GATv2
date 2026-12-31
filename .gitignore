@@ -1,0 +1,64 @@
+# --- Virtual environment ----------------------------------------------------
+myenv/
+.venv/
+
+# --- Python caches ----------------------------------------------------------
+__pycache__/
+*.py[cod]
+
+# --- External checkouts (the pipeline clones the PhysioNet scorer here) ------
+tools/
+
+# --- Editor / OS ------------------------------------------------------------
+.atl
+.DS_Store
+
+# --- Run artifacts: never in history ----------------------------------------
+# logs/ holds one .log + .sh per tmux session and changes on every launch.
+# logs/ IS tracked on purpose: run logs are the evidence behind
+# #17's training diagnostics, and losing them loses the curves.
+
+# Large, binary, or cheap to rebuild — keep these out of git history.
+#   results/hpo/          Optuna/grid study DBs
+#   results/models/       .pt weights, ~4 MB each
+#   results/physionet/    generated submission files
+# lock dirs are transient (pids of live workers); never commit them
+results/hpo/locks/
+results/hpo/tasks/
+
+# results/hpo/ IS tracked on purpose: the Optuna study DB is the
+# resumable state, so a restart continues the search.
+results/models/
+results/physionet/
+
+# results/connectivity/ IS tracked on purpose (323 npz, ~1.3 MB total).
+# The Streamlit app loads the cohort-aggregate TE matrix
+# (te_agg_holdout_-_<pids_tag>_<params_tag>.npz) to build the same graph the
+# holdout predictions used; without it the app falls back to per-recording TE
+# and produces different probabilities. Rebuilding the cache takes ~1-2 h.
+
+# --- Results that ARE shared -------------------------------------------------
+# results/reports/      cv, holdout, eval, stats, interpret, patients
+# results/plots/        ROC, confusion, heatmaps, ablation curves
+# results/predictions/  val_*/holdout_* npz, a few KB each
+#
+# These are tracked ON PURPOSE so a teammate gets the numbers, figures and
+# predictions with a plain `git pull` — no tarball, no file transfer. They are
+# small (report JSONs are KB, PNGs a few hundred KB, npz under 4 KB).
+#
+# After running the pipeline, review and commit what changed:
+#   git status results/
+#   git add results/reports results/plots results/predictions
+#   git commit -m "results: <what changed>"
+#
+# Note: the launcher clears results/{reports,plots,predictions} at start, so a
+# failed run shows those files as deleted. `git checkout -- results/` restores
+# the last committed numbers.
+#
+# results/reports/cv_plan_<seed>.json is also a deterministic specification
+# (the patient split) that src/test/test_cv.py asserts, so it must never drift.
+hpc_env.sh
+.~lock.*#
+
+# generated Streamlit test bundles
+streamlit_gat_app/test_data/*.zip

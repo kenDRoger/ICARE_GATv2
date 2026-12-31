@@ -1,0 +1,4 @@
+Patient: 0600
+Outcome: Good
+Outcome Probability: 0.4577
+CPC: 2.83

@@ -1,0 +1,4 @@
+Patient: 0855
+Outcome: Good
+Outcome Probability: 0.4783
+CPC: 2.91

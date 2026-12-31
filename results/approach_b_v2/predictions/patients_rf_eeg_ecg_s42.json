@@ -1,0 +1,1616 @@
+[
+  {
+    "split": "val",
+    "patient_id": "0284",
+    "outcome": 0,
+    "probability": 0.6862222222222222
+  },
+  {
+    "split": "val",
+    "patient_id": "0306",
+    "outcome": 0,
+    "probability": 0.6031111111111112
+  },
+  {
+    "split": "val",
+    "patient_id": "0312",
+    "outcome": 0,
+    "probability": 0.4497777777777777
+  },
+  {
+    "split": "val",
+    "patient_id": "0316",
+    "outcome": 0,
+    "probability": 0.6643582010654954
+  },
+  {
+    "split": "val",
+    "patient_id": "0320",
+    "outcome": 0,
+    "probability": 0.5726311300957097
+  },
+  {
+    "split": "val",
+    "patient_id": "0328",
+    "outcome": 0,
+    "probability": 0.7157222222222221
+  },
+  {
+    "split": "val",
+    "patient_id": "0332",
+    "outcome": 0,
+    "probability": 0.5854444444444445
+  },
+  {
+    "split": "val",
+    "patient_id": "0337",
+    "outcome": 0,
+    "probability": 0.5328333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0340",
+    "outcome": 0,
+    "probability": 0.28844444444444456
+  },
+  {
+    "split": "val",
+    "patient_id": "0347",
+    "outcome": 0,
+    "probability": 0.48170147407593017
+  },
+  {
+    "split": "val",
+    "patient_id": "0348",
+    "outcome": 1,
+    "probability": 0.6237222222222223
+  },
+  {
+    "split": "val",
+    "patient_id": "0349",
+    "outcome": 1,
+    "probability": 0.5903888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0351",
+    "outcome": 0,
+    "probability": 0.7295555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0352",
+    "outcome": 0,
+    "probability": 0.39877777777777784
+  },
+  {
+    "split": "val",
+    "patient_id": "0353",
+    "outcome": 1,
+    "probability": 0.4984950394166666
+  },
+  {
+    "split": "val",
+    "patient_id": "0363",
+    "outcome": 0,
+    "probability": 0.8103888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0366",
+    "outcome": 1,
+    "probability": 0.7358151842644691
+  },
+  {
+    "split": "val",
+    "patient_id": "0367",
+    "outcome": 0,
+    "probability": 0.7416698340380457
+  },
+  {
+    "split": "val",
+    "patient_id": "0368",
+    "outcome": 1,
+    "probability": 0.4602222222222222
+  },
+  {
+    "split": "val",
+    "patient_id": "0373",
+    "outcome": 0,
+    "probability": 0.5808888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0375",
+    "outcome": 1,
+    "probability": 0.6347777777777777
+  },
+  {
+    "split": "val",
+    "patient_id": "0376",
+    "outcome": 1,
+    "probability": 0.41455555555555557
+  },
+  {
+    "split": "val",
+    "patient_id": "0377",
+    "outcome": 0,
+    "probability": 0.47736975931747505
+  },
+  {
+    "split": "val",
+    "patient_id": "0379",
+    "outcome": 1,
+    "probability": 0.5262222222222223
+  },
+  {
+    "split": "val",
+    "patient_id": "0380",
+    "outcome": 1,
+    "probability": 0.4235000000000001
+  },
+  {
+    "split": "val",
+    "patient_id": "0383",
+    "outcome": 1,
+    "probability": 0.5458333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0384",
+    "outcome": 0,
+    "probability": 0.626
+  },
+  {
+    "split": "val",
+    "patient_id": "0385",
+    "outcome": 1,
+    "probability": 0.632888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0392",
+    "outcome": 1,
+    "probability": 0.49411111111111106
+  },
+  {
+    "split": "val",
+    "patient_id": "0397",
+    "outcome": 0,
+    "probability": 0.719777777777778
+  },
+  {
+    "split": "val",
+    "patient_id": "0399",
+    "outcome": 1,
+    "probability": 0.7081666666666666
+  },
+  {
+    "split": "val",
+    "patient_id": "0400",
+    "outcome": 1,
+    "probability": 0.4690555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "0403",
+    "outcome": 1,
+    "probability": 0.6196666666666666
+  },
+  {
+    "split": "val",
+    "patient_id": "0406",
+    "outcome": 1,
+    "probability": 0.5005555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0407",
+    "outcome": 1,
+    "probability": 0.7289444444444444
+  },
+  {
+    "split": "val",
+    "patient_id": "0411",
+    "outcome": 1,
+    "probability": 0.5810000000000001
+  },
+  {
+    "split": "val",
+    "patient_id": "0413",
+    "outcome": 0,
+    "probability": 0.3881111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0419",
+    "outcome": 1,
+    "probability": 0.6839444444444444
+  },
+  {
+    "split": "val",
+    "patient_id": "0422",
+    "outcome": 0,
+    "probability": 0.2603888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0423",
+    "outcome": 1,
+    "probability": 0.6476666666666665
+  },
+  {
+    "split": "val",
+    "patient_id": "0424",
+    "outcome": 0,
+    "probability": 0.6952777777777778
+  },
+  {
+    "split": "val",
+    "patient_id": "0427",
+    "outcome": 0,
+    "probability": 0.4643888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0429",
+    "outcome": 1,
+    "probability": 0.781238202013533
+  },
+  {
+    "split": "val",
+    "patient_id": "0430",
+    "outcome": 1,
+    "probability": 0.5761666666666667
+  },
+  {
+    "split": "val",
+    "patient_id": "0431",
+    "outcome": 0,
+    "probability": 0.5705000000000002
+  },
+  {
+    "split": "val",
+    "patient_id": "0435",
+    "outcome": 0,
+    "probability": 0.46088888888888885
+  },
+  {
+    "split": "val",
+    "patient_id": "0439",
+    "outcome": 0,
+    "probability": 0.40405555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "0443",
+    "outcome": 0,
+    "probability": 0.5615744622473872
+  },
+  {
+    "split": "val",
+    "patient_id": "0457",
+    "outcome": 0,
+    "probability": 0.7155555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0466",
+    "outcome": 1,
+    "probability": 0.5291666666666667
+  },
+  {
+    "split": "val",
+    "patient_id": "0471",
+    "outcome": 0,
+    "probability": 0.45640593689403847
+  },
+  {
+    "split": "val",
+    "patient_id": "0472",
+    "outcome": 1,
+    "probability": 0.5605
+  },
+  {
+    "split": "val",
+    "patient_id": "0473",
+    "outcome": 1,
+    "probability": 0.6134444444444443
+  },
+  {
+    "split": "val",
+    "patient_id": "0475",
+    "outcome": 0,
+    "probability": 0.5478888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0482",
+    "outcome": 1,
+    "probability": 0.6282668066832422
+  },
+  {
+    "split": "val",
+    "patient_id": "0484",
+    "outcome": 0,
+    "probability": 0.4663333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0490",
+    "outcome": 0,
+    "probability": 0.5459903346187901
+  },
+  {
+    "split": "val",
+    "patient_id": "0492",
+    "outcome": 1,
+    "probability": 0.7096111111111113
+  },
+  {
+    "split": "val",
+    "patient_id": "0495",
+    "outcome": 0,
+    "probability": 0.6124444444444445
+  },
+  {
+    "split": "val",
+    "patient_id": "0496",
+    "outcome": 1,
+    "probability": 0.8030555555555554
+  },
+  {
+    "split": "val",
+    "patient_id": "0501",
+    "outcome": 0,
+    "probability": 0.571
+  },
+  {
+    "split": "val",
+    "patient_id": "0502",
+    "outcome": 0,
+    "probability": 0.5762777777777779
+  },
+  {
+    "split": "val",
+    "patient_id": "0504",
+    "outcome": 0,
+    "probability": 0.5757777777777776
+  },
+  {
+    "split": "val",
+    "patient_id": "0506",
+    "outcome": 0,
+    "probability": 0.5269444444444444
+  },
+  {
+    "split": "val",
+    "patient_id": "0507",
+    "outcome": 1,
+    "probability": 0.556888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0515",
+    "outcome": 1,
+    "probability": 0.7952777777777779
+  },
+  {
+    "split": "val",
+    "patient_id": "0518",
+    "outcome": 1,
+    "probability": 0.39494444444444443
+  },
+  {
+    "split": "val",
+    "patient_id": "0527",
+    "outcome": 1,
+    "probability": 0.7252222222222221
+  },
+  {
+    "split": "val",
+    "patient_id": "0530",
+    "outcome": 1,
+    "probability": 0.5645000000000001
+  },
+  {
+    "split": "val",
+    "patient_id": "0531",
+    "outcome": 1,
+    "probability": 0.6030000000000001
+  },
+  {
+    "split": "val",
+    "patient_id": "0533",
+    "outcome": 1,
+    "probability": 0.6856840680539378
+  },
+  {
+    "split": "val",
+    "patient_id": "0535",
+    "outcome": 1,
+    "probability": 0.7150549432618635
+  },
+  {
+    "split": "val",
+    "patient_id": "0538",
+    "outcome": 1,
+    "probability": 0.6241274853801169
+  },
+  {
+    "split": "val",
+    "patient_id": "0539",
+    "outcome": 1,
+    "probability": 0.47611111111111115
+  },
+  {
+    "split": "val",
+    "patient_id": "0542",
+    "outcome": 1,
+    "probability": 0.6593536434273239
+  },
+  {
+    "split": "val",
+    "patient_id": "0543",
+    "outcome": 0,
+    "probability": 0.5172387154153302
+  },
+  {
+    "split": "val",
+    "patient_id": "0549",
+    "outcome": 0,
+    "probability": 0.49166666666666675
+  },
+  {
+    "split": "val",
+    "patient_id": "0553",
+    "outcome": 1,
+    "probability": 0.5428333333333334
+  },
+  {
+    "split": "val",
+    "patient_id": "0558",
+    "outcome": 1,
+    "probability": 0.7398888888888888
+  },
+  {
+    "split": "val",
+    "patient_id": "0559",
+    "outcome": 0,
+    "probability": 0.3898888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0562",
+    "outcome": 1,
+    "probability": 0.5313333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0565",
+    "outcome": 1,
+    "probability": 0.6891111111111112
+  },
+  {
+    "split": "val",
+    "patient_id": "0566",
+    "outcome": 1,
+    "probability": 0.6685000000000001
+  },
+  {
+    "split": "val",
+    "patient_id": "0568",
+    "outcome": 1,
+    "probability": 0.7589444444444445
+  },
+  {
+    "split": "val",
+    "patient_id": "0570",
+    "outcome": 1,
+    "probability": 0.5779444444444444
+  },
+  {
+    "split": "val",
+    "patient_id": "0573",
+    "outcome": 0,
+    "probability": 0.6122222222222222
+  },
+  {
+    "split": "val",
+    "patient_id": "0576",
+    "outcome": 1,
+    "probability": 0.6670570754644305
+  },
+  {
+    "split": "val",
+    "patient_id": "0585",
+    "outcome": 1,
+    "probability": 0.8558888888888888
+  },
+  {
+    "split": "val",
+    "patient_id": "0586",
+    "outcome": 0,
+    "probability": 0.5663333333333334
+  },
+  {
+    "split": "val",
+    "patient_id": "0590",
+    "outcome": 0,
+    "probability": 0.6802222222222222
+  },
+  {
+    "split": "val",
+    "patient_id": "0591",
+    "outcome": 1,
+    "probability": 0.49188888888888893
+  },
+  {
+    "split": "val",
+    "patient_id": "0592",
+    "outcome": 0,
+    "probability": 0.731111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0605",
+    "outcome": 1,
+    "probability": 0.5389444444444446
+  },
+  {
+    "split": "val",
+    "patient_id": "0606",
+    "outcome": 1,
+    "probability": 0.48255555555555546
+  },
+  {
+    "split": "val",
+    "patient_id": "0610",
+    "outcome": 1,
+    "probability": 0.6066666666666667
+  },
+  {
+    "split": "val",
+    "patient_id": "0611",
+    "outcome": 1,
+    "probability": 0.5811111111111112
+  },
+  {
+    "split": "val",
+    "patient_id": "0613",
+    "outcome": 1,
+    "probability": 0.6463333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0616",
+    "outcome": 0,
+    "probability": 0.5849047619047619
+  },
+  {
+    "split": "val",
+    "patient_id": "0617",
+    "outcome": 1,
+    "probability": 0.6762158968481358
+  },
+  {
+    "split": "val",
+    "patient_id": "0618",
+    "outcome": 0,
+    "probability": 0.41749999999999987
+  },
+  {
+    "split": "val",
+    "patient_id": "0624",
+    "outcome": 0,
+    "probability": 0.5137777777777778
+  },
+  {
+    "split": "val",
+    "patient_id": "0625",
+    "outcome": 1,
+    "probability": 0.62
+  },
+  {
+    "split": "val",
+    "patient_id": "0627",
+    "outcome": 0,
+    "probability": 0.6542222222222223
+  },
+  {
+    "split": "val",
+    "patient_id": "0630",
+    "outcome": 1,
+    "probability": 0.6797361700659806
+  },
+  {
+    "split": "val",
+    "patient_id": "0637",
+    "outcome": 1,
+    "probability": 0.6072222222222223
+  },
+  {
+    "split": "val",
+    "patient_id": "0638",
+    "outcome": 0,
+    "probability": 0.4146717309937635
+  },
+  {
+    "split": "val",
+    "patient_id": "0642",
+    "outcome": 1,
+    "probability": 0.5147222222222222
+  },
+  {
+    "split": "val",
+    "patient_id": "0645",
+    "outcome": 0,
+    "probability": 0.5028888888888888
+  },
+  {
+    "split": "val",
+    "patient_id": "0647",
+    "outcome": 0,
+    "probability": 0.5565
+  },
+  {
+    "split": "val",
+    "patient_id": "0657",
+    "outcome": 1,
+    "probability": 0.7409444444444444
+  },
+  {
+    "split": "val",
+    "patient_id": "0658",
+    "outcome": 1,
+    "probability": 0.5336111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0660",
+    "outcome": 1,
+    "probability": 0.8027177242884468
+  },
+  {
+    "split": "val",
+    "patient_id": "0672",
+    "outcome": 1,
+    "probability": 0.6193888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0675",
+    "outcome": 0,
+    "probability": 0.7317777777777777
+  },
+  {
+    "split": "val",
+    "patient_id": "0676",
+    "outcome": 0,
+    "probability": 0.654277777777778
+  },
+  {
+    "split": "val",
+    "patient_id": "0679",
+    "outcome": 1,
+    "probability": 0.4755036993030493
+  },
+  {
+    "split": "val",
+    "patient_id": "0680",
+    "outcome": 0,
+    "probability": 0.3427777777777778
+  },
+  {
+    "split": "val",
+    "patient_id": "0682",
+    "outcome": 1,
+    "probability": 0.7013888888888888
+  },
+  {
+    "split": "val",
+    "patient_id": "0685",
+    "outcome": 0,
+    "probability": 0.5668333333333334
+  },
+  {
+    "split": "val",
+    "patient_id": "0690",
+    "outcome": 1,
+    "probability": 0.42933333333333334
+  },
+  {
+    "split": "val",
+    "patient_id": "0691",
+    "outcome": 1,
+    "probability": 0.4966666666666667
+  },
+  {
+    "split": "val",
+    "patient_id": "0693",
+    "outcome": 1,
+    "probability": 0.738
+  },
+  {
+    "split": "val",
+    "patient_id": "0694",
+    "outcome": 0,
+    "probability": 0.7615886715118028
+  },
+  {
+    "split": "val",
+    "patient_id": "0695",
+    "outcome": 1,
+    "probability": 0.5360985179174534
+  },
+  {
+    "split": "val",
+    "patient_id": "0699",
+    "outcome": 1,
+    "probability": 0.5885555555555554
+  },
+  {
+    "split": "val",
+    "patient_id": "0700",
+    "outcome": 1,
+    "probability": 0.6576111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0708",
+    "outcome": 1,
+    "probability": 0.7172222222222221
+  },
+  {
+    "split": "val",
+    "patient_id": "0709",
+    "outcome": 0,
+    "probability": 0.544111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0710",
+    "outcome": 1,
+    "probability": 0.6370733446655037
+  },
+  {
+    "split": "val",
+    "patient_id": "0713",
+    "outcome": 1,
+    "probability": 0.7693888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0714",
+    "outcome": 1,
+    "probability": 0.7673888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0716",
+    "outcome": 1,
+    "probability": 0.645111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0717",
+    "outcome": 1,
+    "probability": 0.6367777777777779
+  },
+  {
+    "split": "val",
+    "patient_id": "0719",
+    "outcome": 1,
+    "probability": 0.6231036326815098
+  },
+  {
+    "split": "val",
+    "patient_id": "0722",
+    "outcome": 0,
+    "probability": 0.5739444444444445
+  },
+  {
+    "split": "val",
+    "patient_id": "0725",
+    "outcome": 1,
+    "probability": 0.6811666666666667
+  },
+  {
+    "split": "val",
+    "patient_id": "0726",
+    "outcome": 1,
+    "probability": 0.685233969652472
+  },
+  {
+    "split": "val",
+    "patient_id": "0727",
+    "outcome": 0,
+    "probability": 0.5556881272902927
+  },
+  {
+    "split": "val",
+    "patient_id": "0731",
+    "outcome": 1,
+    "probability": 0.7211111111111109
+  },
+  {
+    "split": "val",
+    "patient_id": "0734",
+    "outcome": 1,
+    "probability": 0.7003333333333335
+  },
+  {
+    "split": "val",
+    "patient_id": "0740",
+    "outcome": 0,
+    "probability": 0.31677777777777777
+  },
+  {
+    "split": "val",
+    "patient_id": "0748",
+    "outcome": 1,
+    "probability": 0.5391666666666667
+  },
+  {
+    "split": "val",
+    "patient_id": "0749",
+    "outcome": 1,
+    "probability": 0.6418888888888891
+  },
+  {
+    "split": "val",
+    "patient_id": "0751",
+    "outcome": 0,
+    "probability": 0.46055555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0752",
+    "outcome": 1,
+    "probability": 0.5231111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0753",
+    "outcome": 0,
+    "probability": 0.659
+  },
+  {
+    "split": "val",
+    "patient_id": "0755",
+    "outcome": 1,
+    "probability": 0.5128333333333334
+  },
+  {
+    "split": "val",
+    "patient_id": "0766",
+    "outcome": 1,
+    "probability": 0.5778888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0769",
+    "outcome": 1,
+    "probability": 0.5511666666666668
+  },
+  {
+    "split": "val",
+    "patient_id": "0771",
+    "outcome": 1,
+    "probability": 0.7323888888888888
+  },
+  {
+    "split": "val",
+    "patient_id": "0772",
+    "outcome": 1,
+    "probability": 0.740842995169082
+  },
+  {
+    "split": "val",
+    "patient_id": "0773",
+    "outcome": 1,
+    "probability": 0.7181861722580762
+  },
+  {
+    "split": "val",
+    "patient_id": "0779",
+    "outcome": 1,
+    "probability": 0.6677777777777779
+  },
+  {
+    "split": "val",
+    "patient_id": "0780",
+    "outcome": 0,
+    "probability": 0.5192222222222223
+  },
+  {
+    "split": "val",
+    "patient_id": "0783",
+    "outcome": 1,
+    "probability": 0.8856111111111112
+  },
+  {
+    "split": "val",
+    "patient_id": "0784",
+    "outcome": 1,
+    "probability": 0.6724313762761596
+  },
+  {
+    "split": "val",
+    "patient_id": "0789",
+    "outcome": 1,
+    "probability": 0.5873644919436595
+  },
+  {
+    "split": "val",
+    "patient_id": "0796",
+    "outcome": 1,
+    "probability": 0.48672222222222217
+  },
+  {
+    "split": "val",
+    "patient_id": "0799",
+    "outcome": 0,
+    "probability": 0.6209444444444443
+  },
+  {
+    "split": "val",
+    "patient_id": "0804",
+    "outcome": 0,
+    "probability": 0.8106666666666668
+  },
+  {
+    "split": "val",
+    "patient_id": "0805",
+    "outcome": 1,
+    "probability": 0.6903333333333332
+  },
+  {
+    "split": "val",
+    "patient_id": "0812",
+    "outcome": 1,
+    "probability": 0.7275555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "0819",
+    "outcome": 1,
+    "probability": 0.6707777777777776
+  },
+  {
+    "split": "val",
+    "patient_id": "0821",
+    "outcome": 0,
+    "probability": 0.5669345102750195
+  },
+  {
+    "split": "val",
+    "patient_id": "0826",
+    "outcome": 0,
+    "probability": 0.3829585867924959
+  },
+  {
+    "split": "val",
+    "patient_id": "0828",
+    "outcome": 1,
+    "probability": 0.586111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0844",
+    "outcome": 0,
+    "probability": 0.594111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0847",
+    "outcome": 0,
+    "probability": 0.5178684670481808
+  },
+  {
+    "split": "val",
+    "patient_id": "0851",
+    "outcome": 1,
+    "probability": 0.46633333333333327
+  },
+  {
+    "split": "val",
+    "patient_id": "0857",
+    "outcome": 0,
+    "probability": 0.6581111111111112
+  },
+  {
+    "split": "val",
+    "patient_id": "0859",
+    "outcome": 1,
+    "probability": 0.7337222222222224
+  },
+  {
+    "split": "val",
+    "patient_id": "0861",
+    "outcome": 1,
+    "probability": 0.5293333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0867",
+    "outcome": 1,
+    "probability": 0.8690555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0868",
+    "outcome": 1,
+    "probability": 0.6108333333333335
+  },
+  {
+    "split": "val",
+    "patient_id": "0870",
+    "outcome": 1,
+    "probability": 0.6825555555555557
+  },
+  {
+    "split": "val",
+    "patient_id": "0873",
+    "outcome": 0,
+    "probability": 0.6055555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "0879",
+    "outcome": 1,
+    "probability": 0.7851812538795779
+  },
+  {
+    "split": "val",
+    "patient_id": "0881",
+    "outcome": 1,
+    "probability": 0.518
+  },
+  {
+    "split": "val",
+    "patient_id": "0886",
+    "outcome": 1,
+    "probability": 0.631400766446402
+  },
+  {
+    "split": "val",
+    "patient_id": "0887",
+    "outcome": 0,
+    "probability": 0.4638333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0895",
+    "outcome": 1,
+    "probability": 0.6393888888888887
+  },
+  {
+    "split": "val",
+    "patient_id": "0896",
+    "outcome": 1,
+    "probability": 0.7635555555555557
+  },
+  {
+    "split": "val",
+    "patient_id": "0901",
+    "outcome": 1,
+    "probability": 0.5969863746138252
+  },
+  {
+    "split": "val",
+    "patient_id": "0902",
+    "outcome": 1,
+    "probability": 0.5153888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0908",
+    "outcome": 0,
+    "probability": 0.5914999999999999
+  },
+  {
+    "split": "val",
+    "patient_id": "0913",
+    "outcome": 0,
+    "probability": 0.448111111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0917",
+    "outcome": 1,
+    "probability": 0.8025555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "0922",
+    "outcome": 1,
+    "probability": 0.5889999999999999
+  },
+  {
+    "split": "val",
+    "patient_id": "0923",
+    "outcome": 0,
+    "probability": 0.6385555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0926",
+    "outcome": 1,
+    "probability": 0.5493333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0931",
+    "outcome": 1,
+    "probability": 0.5943888888888889
+  },
+  {
+    "split": "val",
+    "patient_id": "0935",
+    "outcome": 0,
+    "probability": 0.5277777777777778
+  },
+  {
+    "split": "val",
+    "patient_id": "0937",
+    "outcome": 1,
+    "probability": 0.7785
+  },
+  {
+    "split": "val",
+    "patient_id": "0942",
+    "outcome": 1,
+    "probability": 0.5086111111111112
+  },
+  {
+    "split": "val",
+    "patient_id": "0943",
+    "outcome": 1,
+    "probability": 0.6704000000000001
+  },
+  {
+    "split": "val",
+    "patient_id": "0947",
+    "outcome": 1,
+    "probability": 0.7371111111111112
+  },
+  {
+    "split": "val",
+    "patient_id": "0950",
+    "outcome": 0,
+    "probability": 0.6767777777777778
+  },
+  {
+    "split": "val",
+    "patient_id": "0952",
+    "outcome": 0,
+    "probability": 0.4741790461245701
+  },
+  {
+    "split": "val",
+    "patient_id": "0954",
+    "outcome": 1,
+    "probability": 0.23755555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0957",
+    "outcome": 1,
+    "probability": 0.7085555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "0967",
+    "outcome": 1,
+    "probability": 0.6291202586919911
+  },
+  {
+    "split": "val",
+    "patient_id": "0971",
+    "outcome": 1,
+    "probability": 0.40963982787747033
+  },
+  {
+    "split": "val",
+    "patient_id": "0973",
+    "outcome": 1,
+    "probability": 0.4906666666666667
+  },
+  {
+    "split": "val",
+    "patient_id": "0974",
+    "outcome": 1,
+    "probability": 0.5870553639813796
+  },
+  {
+    "split": "val",
+    "patient_id": "0980",
+    "outcome": 0,
+    "probability": 0.7063888888888888
+  },
+  {
+    "split": "val",
+    "patient_id": "0981",
+    "outcome": 1,
+    "probability": 0.6150555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "0982",
+    "outcome": 1,
+    "probability": 0.3442222222222222
+  },
+  {
+    "split": "val",
+    "patient_id": "0985",
+    "outcome": 0,
+    "probability": 0.48033333333333333
+  },
+  {
+    "split": "val",
+    "patient_id": "0988",
+    "outcome": 1,
+    "probability": 0.6400555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "0991",
+    "outcome": 1,
+    "probability": 0.447611111111111
+  },
+  {
+    "split": "val",
+    "patient_id": "0996",
+    "outcome": 0,
+    "probability": 0.5225555555555556
+  },
+  {
+    "split": "val",
+    "patient_id": "1011",
+    "outcome": 1,
+    "probability": 0.5695555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "1014",
+    "outcome": 1,
+    "probability": 0.7051183025184232
+  },
+  {
+    "split": "val",
+    "patient_id": "1017",
+    "outcome": 1,
+    "probability": 0.5795555555555555
+  },
+  {
+    "split": "val",
+    "patient_id": "1020",
+    "outcome": 0,
+    "probability": 0.33766666666666667
+  },
+  {
+    "split": "test",
+    "patient_id": "0286",
+    "outcome": 0,
+    "probability": 0.583156600286872
+  },
+  {
+    "split": "test",
+    "patient_id": "0303",
+    "outcome": 0,
+    "probability": 0.4048888888888889
+  },
+  {
+    "split": "test",
+    "patient_id": "0344",
+    "outcome": 1,
+    "probability": 0.5320555555555556
+  },
+  {
+    "split": "test",
+    "patient_id": "0354",
+    "outcome": 0,
+    "probability": 0.5607777777777778
+  },
+  {
+    "split": "test",
+    "patient_id": "0358",
+    "outcome": 1,
+    "probability": 0.6392222222222222
+  },
+  {
+    "split": "test",
+    "patient_id": "0382",
+    "outcome": 1,
+    "probability": 0.7514444444444445
+  },
+  {
+    "split": "test",
+    "patient_id": "0387",
+    "outcome": 0,
+    "probability": 0.481
+  },
+  {
+    "split": "test",
+    "patient_id": "0391",
+    "outcome": 1,
+    "probability": 0.5651086742556143
+  },
+  {
+    "split": "test",
+    "patient_id": "0395",
+    "outcome": 0,
+    "probability": 0.4933888888888888
+  },
+  {
+    "split": "test",
+    "patient_id": "0410",
+    "outcome": 0,
+    "probability": 0.4731111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "0434",
+    "outcome": 0,
+    "probability": 0.5606666666666668
+  },
+  {
+    "split": "test",
+    "patient_id": "0442",
+    "outcome": 1,
+    "probability": 0.3573333333333333
+  },
+  {
+    "split": "test",
+    "patient_id": "0446",
+    "outcome": 1,
+    "probability": 0.621111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "0485",
+    "outcome": 1,
+    "probability": 0.656
+  },
+  {
+    "split": "test",
+    "patient_id": "0486",
+    "outcome": 0,
+    "probability": 0.4412222222222223
+  },
+  {
+    "split": "test",
+    "patient_id": "0493",
+    "outcome": 1,
+    "probability": 0.5581111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "0505",
+    "outcome": 1,
+    "probability": 0.49522222222222223
+  },
+  {
+    "split": "test",
+    "patient_id": "0521",
+    "outcome": 1,
+    "probability": 0.6681111111111112
+  },
+  {
+    "split": "test",
+    "patient_id": "0525",
+    "outcome": 1,
+    "probability": 0.4885555555555555
+  },
+  {
+    "split": "test",
+    "patient_id": "0536",
+    "outcome": 1,
+    "probability": 0.4900631166121278
+  },
+  {
+    "split": "test",
+    "patient_id": "0593",
+    "outcome": 1,
+    "probability": 0.684789275338575
+  },
+  {
+    "split": "test",
+    "patient_id": "0598",
+    "outcome": 0,
+    "probability": 0.28677777777777785
+  },
+  {
+    "split": "test",
+    "patient_id": "0600",
+    "outcome": 1,
+    "probability": 0.6695000000000001
+  },
+  {
+    "split": "test",
+    "patient_id": "0615",
+    "outcome": 0,
+    "probability": 0.6843333333333332
+  },
+  {
+    "split": "test",
+    "patient_id": "0632",
+    "outcome": 1,
+    "probability": 0.6772777777777779
+  },
+  {
+    "split": "test",
+    "patient_id": "0674",
+    "outcome": 0,
+    "probability": 0.5141111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "0678",
+    "outcome": 0,
+    "probability": 0.45638888888888896
+  },
+  {
+    "split": "test",
+    "patient_id": "0683",
+    "outcome": 1,
+    "probability": 0.6842222222222223
+  },
+  {
+    "split": "test",
+    "patient_id": "0711",
+    "outcome": 1,
+    "probability": 0.7833333333333335
+  },
+  {
+    "split": "test",
+    "patient_id": "0724",
+    "outcome": 1,
+    "probability": 0.6091111111111112
+  },
+  {
+    "split": "test",
+    "patient_id": "0730",
+    "outcome": 1,
+    "probability": 0.6045555555555554
+  },
+  {
+    "split": "test",
+    "patient_id": "0732",
+    "outcome": 1,
+    "probability": 0.7524999999999998
+  },
+  {
+    "split": "test",
+    "patient_id": "0737",
+    "outcome": 1,
+    "probability": 0.5768333333333333
+  },
+  {
+    "split": "test",
+    "patient_id": "0745",
+    "outcome": 1,
+    "probability": 0.5361666666666666
+  },
+  {
+    "split": "test",
+    "patient_id": "0750",
+    "outcome": 0,
+    "probability": 0.4787222222222222
+  },
+  {
+    "split": "test",
+    "patient_id": "0754",
+    "outcome": 0,
+    "probability": 0.6091111111111108
+  },
+  {
+    "split": "test",
+    "patient_id": "0829",
+    "outcome": 1,
+    "probability": 0.5951111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "0845",
+    "outcome": 1,
+    "probability": 0.7939444444444443
+  },
+  {
+    "split": "test",
+    "patient_id": "0855",
+    "outcome": 0,
+    "probability": 0.5199999999999999
+  },
+  {
+    "split": "test",
+    "patient_id": "0875",
+    "outcome": 1,
+    "probability": 0.6997777777777778
+  },
+  {
+    "split": "test",
+    "patient_id": "0877",
+    "outcome": 0,
+    "probability": 0.4388888888888889
+  },
+  {
+    "split": "test",
+    "patient_id": "0882",
+    "outcome": 0,
+    "probability": 0.3339444444444445
+  },
+  {
+    "split": "test",
+    "patient_id": "0884",
+    "outcome": 0,
+    "probability": 0.4439444444444444
+  },
+  {
+    "split": "test",
+    "patient_id": "0891",
+    "outcome": 1,
+    "probability": 0.5096111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "0893",
+    "outcome": 1,
+    "probability": 0.7982222222222222
+  },
+  {
+    "split": "test",
+    "patient_id": "0894",
+    "outcome": 1,
+    "probability": 0.5463333333333333
+  },
+  {
+    "split": "test",
+    "patient_id": "0910",
+    "outcome": 1,
+    "probability": 0.6947777777777779
+  },
+  {
+    "split": "test",
+    "patient_id": "0928",
+    "outcome": 0,
+    "probability": 0.628111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "0953",
+    "outcome": 1,
+    "probability": 0.5058888888888888
+  },
+  {
+    "split": "test",
+    "patient_id": "0999",
+    "outcome": 1,
+    "probability": 0.6918888888888888
+  },
+  {
+    "split": "test",
+    "patient_id": "1003",
+    "outcome": 1,
+    "probability": 0.6830241461929083
+  },
+  {
+    "split": "test",
+    "patient_id": "1008",
+    "outcome": 1,
+    "probability": 0.5801111111111111
+  },
+  {
+    "split": "test",
+    "patient_id": "1012",
+    "outcome": 1,
+    "probability": 0.5780555555555555
+  },
+  {
+    "split": "test",
+    "patient_id": "1015",
+    "outcome": 0,
+    "probability": 0.5683888888888889
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "patient_id": "0845",
+  "window": "early",
+  "outcome_label": 1,
+  "selection_status": "selected",
+  "integrity_status": "passed",
+  "signal_qc_status": "review_required",
+  "artifact_status": "unresolved",
+  "diagnostic_warnings": [],
+  "temporal_warnings": [],
+  "downstream_permission": "hold_pending_review",
+  "preprocessing_version": "approach-b-v1",
+  "policy_version": "qc-v0.1-proposed",
+  "source": {
+    "eeg": "0845_001_022_EEG",
+    "ecg": "0845_001_022_ECG",
+    "eeg_path": "D:\\icare_thesis\\data\\raw\\training\\0845\\0845_001_022_EEG",
+    "ecg_path": "D:\\icare_thesis\\data\\raw\\training\\0845\\0845_001_022_ECG",
+    "start": 0,
+    "end": 76800,
+    "fs": 256
+  },
+  "reason_codes": [
+    "B_channel_redundancy"
+  ],
+  "std": [
+    86.63515534269202,
+    22.413242655768197,
+    78.01454657444818,
+    52.02007472671424,
+    84.66948604203907,
+    61.131896173465044,
+    85.1538502342362,
+    98.06215165003356,
+    98.11054756151381,
+    70.87269067444137,
+    65.41281675663141,
+    43.98791670460784,
+    45.378061092021966,
+    42.388791256446254,
+    50.66788980719473,
+    19.66811237538085,
+    144.63152207255519,
+    122.71228368526774,
+    73.85913740820324
+  ],
+  "negligible_channels": [],
+  "near_pairs": [
+    {
+      "channels": [
+        "Fp1",
+        "F3"
+      ],
+      "r": 0.9999757798534082
+    },
+    {
+      "channels": [
+        "C3",
+        "F7"
+      ],
+      "r": 0.9999332500842789
+    },
+    {
+      "channels": [
+        "C3",
+        "T5"
+      ],
+      "r": 0.9999020458749918
+    },
+    {
+      "channels": [
+        "C3",
+        "Pz"
+      ],
+      "r": 0.9999061880552577
+    },
+    {
+      "channels": [
+        "C4",
+        "P4"
+      ],
+      "r": 0.9999372848158381
+    },
+    {
+      "channels": [
+        "C4",
+        "O2"
+      ],
+      "r": 0.9999296674761882
+    },
+    {
+      "channels": [
+        "P3",
+        "P4"
+      ],
+      "r": 0.9999175261586941
+    },
+    {
+      "channels": [
+        "P4",
+        "O2"
+      ],
+      "r": 0.9999699830353475
+    },
+    {
+      "channels": [
+        "P4",
+        "Fz"
+      ],
+      "r": 0.9999091599257376
+    }
+  ],
+  "numerical_rank": 19,
+  "effective_rank": 1.9438865840109412,
+  "rank_tolerance": 1.4105240901839394e-06,
+  "EEG_missing_ratio": 0.002992050438596491,
+  "ECG_missing_ratio": 0.002421875,
+  "ECG_downstream_permission": "hold_pending_review",
+  "ICA_comparison": "not_performed",
+  "threshold_provenance": "provisional engineering diagnostics: std<1e-6, abs(r)>0.9999; no clinical effective-rank cutoff",
+  "native_EEG_counts": {
+    "total": 1459200,
+    "missing": 4366,
+    "fraction": 0.002992050438596491
+  },
+  "native_ECG_counts": {
+    "total": 76800,
+    "missing": 186,
+    "fraction": 0.002421875
+  },
+  "output_sha256": "bab9ee030062294ad5adf513aba1f4fa25994c3508f4681428d07b22143f1e23",
+  "output": "data\\processed_approach_b_v2\\ICARE_0845.npz"
+}

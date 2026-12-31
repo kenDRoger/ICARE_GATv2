@@ -1,0 +1,59 @@
+{
+  "model": "resnet_tuned",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "n_folds": 10,
+  "mean_auc": 0.7414224664224665,
+  "std_auc": 0.07813291514198638,
+  "folds": {
+    "1": {
+      "auc": 0.8290598290598291,
+      "best_epoch": 3
+    },
+    "2": {
+      "auc": 0.7946428571428572,
+      "best_epoch": 11
+    },
+    "3": {
+      "auc": 0.8303571428571428,
+      "best_epoch": 6
+    },
+    "4": {
+      "auc": 0.7321428571428571,
+      "best_epoch": 9
+    },
+    "5": {
+      "auc": 0.7857142857142857,
+      "best_epoch": 2
+    },
+    "6": {
+      "auc": 0.7211538461538461,
+      "best_epoch": 2
+    },
+    "7": {
+      "auc": 0.5480769230769231,
+      "best_epoch": 12
+    },
+    "8": {
+      "auc": 0.7596153846153846,
+      "best_epoch": 1
+    },
+    "9": {
+      "auc": 0.7115384615384616,
+      "best_epoch": 2
+    },
+    "10": {
+      "auc": 0.7019230769230769,
+      "best_epoch": 2
+    }
+  },
+  "best_params": {
+    "lr": 0.0018640785841815646,
+    "dropout": 0.10504150156566587,
+    "weight_decay": 0.001
+  },
+  "n_trials": 25,
+  "selection": "Optuna TPE study: best trial by mean validation AUC across the ten folds (S4)",
+  "selection_mean_auc": 0.7414224664224665,
+  "selection_std_auc": 0.07813291514198638
+}

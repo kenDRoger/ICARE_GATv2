@@ -1,0 +1,4 @@
+Patient: 0737
+Outcome: Poor
+Outcome Probability: 0.6104
+CPC: 3.44

@@ -1,0 +1,31 @@
+{
+  "model": "gat",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "n_patients": 54,
+  "n_good": 20,
+  "n_poor": 34,
+  "auc": 0.7102941176470589,
+  "auprc": 0.7934079925584674,
+  "balanced_accuracy": 0.6426470588235295,
+  "sensitivity": 0.7352941176470589,
+  "specificity": 0.55,
+  "f1": 0.7352941176470589,
+  "best_epoch": 14,
+  "selection": "cross_fold_mean",
+  "best_params": {
+    "hidden": 64,
+    "n_layers": 3,
+    "n_heads": 4,
+    "dropout": 0.17183754126294165,
+    "batch_size": 64,
+    "max_epochs": 97,
+    "lr": 0.005585851847378509,
+    "weight_decay": 1.2304418367588287e-05,
+    "artificial_mask_prob": 0.0
+  },
+  "selection_mean_auc": 0.7063721001221002,
+  "selection_std_auc": 0.07377021970561111,
+  "n_trials": 6,
+  "n_pool_train": 215
+}

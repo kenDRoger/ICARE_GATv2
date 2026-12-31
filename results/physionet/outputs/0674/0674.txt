@@ -1,0 +1,4 @@
+Patient: 0674
+Outcome: Good
+Outcome Probability: 0.4888
+CPC: 2.96

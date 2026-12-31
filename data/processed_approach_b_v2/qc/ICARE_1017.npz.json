@@ -1,0 +1,91 @@
+{
+  "patient_id": "1017",
+  "window": "early",
+  "outcome_label": 1,
+  "selection_status": "selected",
+  "integrity_status": "passed",
+  "signal_qc_status": "review_required",
+  "artifact_status": "unresolved",
+  "diagnostic_warnings": [],
+  "temporal_warnings": [],
+  "downstream_permission": "hold_pending_review",
+  "preprocessing_version": "approach-b-v1",
+  "policy_version": "qc-v0.1-proposed",
+  "source": {
+    "eeg": "1017_001_029_EEG",
+    "ecg": "1017_001_029_ECG",
+    "eeg_path": "D:\\icare_thesis\\data\\raw\\training\\1017\\1017_001_029_EEG",
+    "ecg_path": "D:\\icare_thesis\\data\\raw\\training\\1017\\1017_001_029_ECG",
+    "start": 0,
+    "end": 76800,
+    "fs": 256
+  },
+  "reason_codes": [
+    "B_channel_redundancy"
+  ],
+  "std": [
+    16.799210923206434,
+    30.237852517638853,
+    21.147114408439535,
+    45.56555057735217,
+    43.376804285556034,
+    36.29307862915891,
+    35.96500112900375,
+    34.16508278353513,
+    15.832439123520661,
+    22.65483653341484,
+    34.16408853877031,
+    53.27530834100063,
+    43.24696993911709,
+    25.143543564703805,
+    17.431914223807194,
+    27.689909851482344,
+    5.620728970097967,
+    34.59809087193478,
+    1.82450204556287
+  ],
+  "negligible_channels": [],
+  "near_pairs": [
+    {
+      "channels": [
+        "C4",
+        "P3"
+      ],
+      "r": 0.9999415713296657
+    },
+    {
+      "channels": [
+        "C4",
+        "T6"
+      ],
+      "r": 0.9999121648046887
+    },
+    {
+      "channels": [
+        "O2",
+        "T6"
+      ],
+      "r": 0.9999365052579139
+    }
+  ],
+  "numerical_rank": 19,
+  "effective_rank": 1.0179832221689993,
+  "rank_tolerance": 6.498765142263222e-07,
+  "EEG_missing_ratio": 0.0030729166666666665,
+  "ECG_missing_ratio": 0.005572916666666667,
+  "ECG_downstream_permission": "hold_pending_review",
+  "ICA_comparison": "not_performed",
+  "threshold_provenance": "provisional engineering diagnostics: std<1e-6, abs(r)>0.9999; no clinical effective-rank cutoff",
+  "native_EEG_counts": {
+    "total": 1459200,
+    "missing": 4484,
+    "fraction": 0.0030729166666666665
+  },
+  "native_ECG_counts": {
+    "total": 76800,
+    "missing": 428,
+    "fraction": 0.005572916666666667
+  },
+  "output_sha256": "5ce0be1b997d845099b0338d0c95eff4ba321bde4ce29e3c04a74282460ab14d",
+  "output": "data\\processed_approach_b_v2\\ICARE_1017.npz"
+}

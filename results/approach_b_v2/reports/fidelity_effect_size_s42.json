@@ -1,0 +1,92 @@
+{
+  "tool": "fidelity_effect_size",
+  "source": "results/approach_b_v2/reports/interpret_gat_eeg_ecg_s42.json",
+  "seed": 42,
+  "sign_convention": "r_rb = (W+ - W-) / (W+ + W-) for the paired differences |dP|_top - |dP|_rand; positive means top-attention removal changes the predicted probability more than random removal",
+  "patient_wilcoxon": {
+    "n": 54,
+    "statistic": 0.0,
+    "p_value": 1.6256984569330967e-10,
+    "statistic_definition": "smaller of the two rank sums (scipy two-sided Wilcoxon)",
+    "rank_sum_total": 1485.0,
+    "rank_biserial_magnitude": 1.0,
+    "rank_biserial_signed": null,
+    "signed_value_reason": "the artifact stores the smaller rank sum, not which of the paired differences it ranks, so the direction of the effect cannot be recovered from the stored data"
+  },
+  "budget_wilcoxon": {
+    "n": 7,
+    "statistic": 6.0,
+    "p_value": 0.21875,
+    "statistic_definition": "smaller of the two rank sums (scipy two-sided Wilcoxon)",
+    "rank_sum_total": 28.0,
+    "rank_biserial_magnitude": 0.571429,
+    "rank_biserial_signed": null,
+    "signed_value_reason": "the artifact stores the smaller rank sum, not which of the paired differences it ranks, so the direction of the effect cannot be recovered from the stored data"
+  },
+  "probability_difference": {
+    "available": false,
+    "per_budget": null,
+    "overall": null,
+    "reason": "the stored fidelity block keeps AUC deltas per budget, not the per-patient |dP| pairs the mean and median would need; computing them requires re-running the ablation"
+  },
+  "reclassification": {
+    "available": false,
+    "reference_budget": 8,
+    "n_patients": 54,
+    "threshold": 0.5,
+    "count": null,
+    "percent": null,
+    "reason": "the ablated per-patient probabilities at the reference budget were not saved, so no predicted class under top-attention removal can be compared with the intact one"
+  },
+  "divergence_gap": {
+    "reference_budget": 8,
+    "reference_gap_auc": -0.008824,
+    "largest_gap_budget": 15,
+    "largest_gap_auc": 0.029412,
+    "per_budget": [
+      {
+        "k": 2,
+        "delta_auc_top": -0.014706,
+        "delta_auc_rand": -0.001471,
+        "gap_auc_top_minus_rand": -0.013235
+      },
+      {
+        "k": 4,
+        "delta_auc_top": -0.008824,
+        "delta_auc_rand": -0.005882,
+        "gap_auc_top_minus_rand": -0.002941
+      },
+      {
+        "k": 6,
+        "delta_auc_top": -0.020588,
+        "delta_auc_rand": 0.005882,
+        "gap_auc_top_minus_rand": -0.026471
+      },
+      {
+        "k": 8,
+        "delta_auc_top": -0.019118,
+        "delta_auc_rand": -0.010294,
+        "gap_auc_top_minus_rand": -0.008824
+      },
+      {
+        "k": 10,
+        "delta_auc_top": -0.014706,
+        "delta_auc_rand": -0.004412,
+        "gap_auc_top_minus_rand": -0.010294
+      },
+      {
+        "k": 15,
+        "delta_auc_top": 0.017647,
+        "delta_auc_rand": -0.011765,
+        "gap_auc_top_minus_rand": 0.029412
+      },
+      {
+        "k": 20,
+        "delta_auc_top": -0.052941,
+        "delta_auc_rand": -0.019118,
+        "gap_auc_top_minus_rand": -0.033824
+      }
+    ],
+    "note": "k_ref is the middle of the seven-budget grid, not the budget of largest divergence"
+  }
+}

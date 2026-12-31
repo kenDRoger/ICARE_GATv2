@@ -1,0 +1,4 @@
+Patient: 0395
+Outcome: Good
+Outcome Probability: 0.3744
+CPC: 2.50

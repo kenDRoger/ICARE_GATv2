@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "seed": 42,
+  "fold": 1,
+  "n_train": 193,
+  "n_val": 22,
+  "best_epoch": 17,
+  "best_validation_auc": 0.7692307692307693,
+  "fold_report": {
+    "fold": 1,
+    "n_train_patients": 193,
+    "n_validation_patients": 22,
+    "best_validation_auc": 0.7692307692307693,
+    "best_epoch": 17,
+    "metrics": {
+      "auc": 0.7692307692307693,
+      "auprc": 0.7810830195445579,
+      "accuracy": 0.7272727272727273,
+      "balanced_accuracy": 0.6837606837606838,
+      "sensitivity": 0.9230769230769231,
+      "specificity": 0.4444444444444444,
+      "precision": 0.7058823529411765,
+      "recall": 0.9230769230769231,
+      "f1": 0.8
+    },
+    "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold01_s42.pt"
+  },
+  "sha256": {
+    "history": "afe80e17807c3321e568892e3bf939f055d32228e9c6a8cf878aee1356f47e72",
+    "model": "e32c0792cc849dd92aa533f1ea4552370f5bd70b4d6746a45dcd97895b09a671",
+    "val": "3f23120998488c6ba0cf3cd56522449ef36402ffd9e0df31a1cbaf48d15a95b2"
+  }
+}

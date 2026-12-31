@@ -1,0 +1,268 @@
+{
+  "experiment": "default_gat_no_hpo",
+  "seed": 42,
+  "table": "/home/ken/Documents/Github/ICARE_Thesis/data/processed/processed_data_v2.parquet",
+  "windows": "all",
+  "graph_mode": "te",
+  "topology": {
+    "mode": "topk",
+    "k": 5,
+    "threshold": 0.0,
+    "directed": true,
+    "weighted": true
+  },
+  "model_config": {
+    "model": "GATv2Model",
+    "modality": "eeg_ecg",
+    "node_count": 20,
+    "features_per_node": 8,
+    "hidden": 64,
+    "n_layers": 2,
+    "n_heads": 4,
+    "dropout": 0.2,
+    "weighted": true,
+    "edge_feature": false,
+    "mil_heads": 0
+  },
+  "training_config": {
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 200,
+    "patience": 10,
+    "artificial_mask_prob": 0.0,
+    "sampler_seed": 42,
+    "num_workers": 0,
+    "mil": false,
+    "pos_weight": null,
+    "label_smoothing": 0.0,
+    "focal_gamma": 0.0,
+    "dropedge_p": 0.0,
+    "swa_epochs": 0
+  },
+  "holdout_fraction": 0.2,
+  "n_folds": 10,
+  "n_patients": 269,
+  "n_clip_rows": 16140,
+  "final_refit_epochs": 11,
+  "folds": [
+    {
+      "fold": 1,
+      "n_train_patients": 193,
+      "n_validation_patients": 22,
+      "best_validation_auc": 0.7692307692307693,
+      "best_epoch": 17,
+      "metrics": {
+        "auc": 0.7692307692307693,
+        "auprc": 0.7810830195445579,
+        "accuracy": 0.7272727272727273,
+        "balanced_accuracy": 0.6837606837606838,
+        "sensitivity": 0.9230769230769231,
+        "specificity": 0.4444444444444444,
+        "precision": 0.7058823529411765,
+        "recall": 0.9230769230769231,
+        "f1": 0.8
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold01_s42.pt"
+    },
+    {
+      "fold": 2,
+      "n_train_patients": 193,
+      "n_validation_patients": 22,
+      "best_validation_auc": 0.5982142857142857,
+      "best_epoch": 6,
+      "metrics": {
+        "auc": 0.5982142857142857,
+        "auprc": 0.7490753036584525,
+        "accuracy": 0.5909090909090909,
+        "balanced_accuracy": 0.5714285714285714,
+        "sensitivity": 0.6428571428571429,
+        "specificity": 0.5,
+        "precision": 0.6923076923076923,
+        "recall": 0.6428571428571429,
+        "f1": 0.6666666666666666
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold02_s42.pt"
+    },
+    {
+      "fold": 3,
+      "n_train_patients": 193,
+      "n_validation_patients": 22,
+      "best_validation_auc": 0.8660714285714286,
+      "best_epoch": 32,
+      "metrics": {
+        "auc": 0.8660714285714286,
+        "auprc": 0.9083935905364475,
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.6875,
+        "sensitivity": 1.0,
+        "specificity": 0.375,
+        "precision": 0.7368421052631579,
+        "recall": 1.0,
+        "f1": 0.8484848484848485
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold03_s42.pt"
+    },
+    {
+      "fold": 4,
+      "n_train_patients": 193,
+      "n_validation_patients": 22,
+      "best_validation_auc": 0.625,
+      "best_epoch": 13,
+      "metrics": {
+        "auc": 0.625,
+        "auprc": 0.7617444063872635,
+        "accuracy": 0.4090909090909091,
+        "balanced_accuracy": 0.45535714285714285,
+        "sensitivity": 0.2857142857142857,
+        "specificity": 0.625,
+        "precision": 0.5714285714285714,
+        "recall": 0.2857142857142857,
+        "f1": 0.38095238095238093
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold04_s42.pt"
+    },
+    {
+      "fold": 5,
+      "n_train_patients": 193,
+      "n_validation_patients": 22,
+      "best_validation_auc": 0.7678571428571429,
+      "best_epoch": 13,
+      "metrics": {
+        "auc": 0.7678571428571429,
+        "auprc": 0.8705163883735312,
+        "accuracy": 0.6818181818181818,
+        "balanced_accuracy": 0.6964285714285714,
+        "sensitivity": 0.6428571428571429,
+        "specificity": 0.75,
+        "precision": 0.8181818181818182,
+        "recall": 0.6428571428571429,
+        "f1": 0.72
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold05_s42.pt"
+    },
+    {
+      "fold": 6,
+      "n_train_patients": 194,
+      "n_validation_patients": 21,
+      "best_validation_auc": 0.6730769230769231,
+      "best_epoch": 8,
+      "metrics": {
+        "auc": 0.6730769230769231,
+        "auprc": 0.8020808053315793,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.7451923076923077,
+        "sensitivity": 0.6153846153846154,
+        "specificity": 0.875,
+        "precision": 0.8888888888888888,
+        "recall": 0.6153846153846154,
+        "f1": 0.7272727272727273
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold06_s42.pt"
+    },
+    {
+      "fold": 7,
+      "n_train_patients": 194,
+      "n_validation_patients": 21,
+      "best_validation_auc": 0.5769230769230769,
+      "best_epoch": 22,
+      "metrics": {
+        "auc": 0.5769230769230769,
+        "auprc": 0.718088378439057,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.46634615384615385,
+        "sensitivity": 0.3076923076923077,
+        "specificity": 0.625,
+        "precision": 0.5714285714285714,
+        "recall": 0.3076923076923077,
+        "f1": 0.4
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold07_s42.pt"
+    },
+    {
+      "fold": 8,
+      "n_train_patients": 194,
+      "n_validation_patients": 21,
+      "best_validation_auc": 0.5480769230769231,
+      "best_epoch": 9,
+      "metrics": {
+        "auc": 0.5480769230769231,
+        "auprc": 0.7293217016901228,
+        "accuracy": 0.5714285714285714,
+        "balanced_accuracy": 0.5817307692307692,
+        "sensitivity": 0.5384615384615384,
+        "specificity": 0.625,
+        "precision": 0.7,
+        "recall": 0.5384615384615384,
+        "f1": 0.6086956521739131
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold08_s42.pt"
+    },
+    {
+      "fold": 9,
+      "n_train_patients": 194,
+      "n_validation_patients": 21,
+      "best_validation_auc": 0.7403846153846154,
+      "best_epoch": 8,
+      "metrics": {
+        "auc": 0.7403846153846154,
+        "auprc": 0.8766049739733948,
+        "accuracy": 0.6190476190476191,
+        "balanced_accuracy": 0.5240384615384616,
+        "sensitivity": 0.9230769230769231,
+        "specificity": 0.125,
+        "precision": 0.631578947368421,
+        "recall": 0.9230769230769231,
+        "f1": 0.75
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold09_s42.pt"
+    },
+    {
+      "fold": 10,
+      "n_train_patients": 194,
+      "n_validation_patients": 21,
+      "best_validation_auc": 0.451923076923077,
+      "best_epoch": 9,
+      "metrics": {
+        "auc": 0.451923076923077,
+        "auprc": 0.6417729507929555,
+        "accuracy": 0.5714285714285714,
+        "balanced_accuracy": 0.4855769230769231,
+        "sensitivity": 0.8461538461538461,
+        "specificity": 0.125,
+        "precision": 0.6111111111111112,
+        "recall": 0.8461538461538461,
+        "f1": 0.7096774193548387
+      },
+      "model_path": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_fold10_s42.pt"
+    }
+  ],
+  "oof_metrics": {
+    "auc": 0.631103740556477,
+    "auprc": 0.7337867404629508,
+    "accuracy": 0.6093023255813953,
+    "balanced_accuracy": 0.5889073152754745,
+    "sensitivity": 0.6716417910447762,
+    "specificity": 0.5061728395061729,
+    "precision": 0.6923076923076923,
+    "recall": 0.6716417910447762,
+    "f1": 0.6818181818181818
+  },
+  "holdout_metrics": {
+    "auc": 0.6941176470588235,
+    "auprc": 0.7576105057051207,
+    "accuracy": 0.6851851851851852,
+    "balanced_accuracy": 0.6470588235294117,
+    "sensitivity": 0.7941176470588235,
+    "specificity": 0.5,
+    "precision": 0.7297297297297297,
+    "recall": 0.7941176470588235,
+    "f1": 0.7605633802816901
+  },
+  "artifacts": {
+    "oof_predictions": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/predictions/oof_default_gat_eeg_ecg_s42.npz",
+    "holdout_predictions": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/predictions/holdout_default_gat_eeg_ecg_s42.npz",
+    "final_model": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_default_eeg_ecg_final_s42.pt"
+  },
+  "note": "No hyperparameter optimization was performed. All GAT and training settings were fixed to the repository defaults."
+}

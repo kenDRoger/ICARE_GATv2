@@ -1,0 +1,23 @@
+{
+  "name": "Multimodal GAT vs Tuned Random Forest",
+  "auc_primary": 0.7102941176470589,
+  "auc_comparator": 0.7838235294117647,
+  "difference_primary_minus_comparator": -0.07352941176470584,
+  "ci95": [
+    -0.23242647058823535,
+    0.08970588235294119
+  ],
+  "half_width": 0.16106617647058827,
+  "delong_p": 0.37493100909422994,
+  "n_patients": 54,
+  "n_boot": 1000,
+  "seed": 42,
+  "in_holm_family": true,
+  "holm_n_tests": 11,
+  "p_holm": 1.0,
+  "holm_family_artifact": "results/approach_b_v2/reports/holdout_diff_ci_s42.json",
+  "predictions": {
+    "primary": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz",
+    "comparator": "results/approach_b_v2/predictions/holdout_rf_tuned_eeg_ecg_s42.npz"
+  }
+}

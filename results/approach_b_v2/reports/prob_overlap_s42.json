@@ -1,0 +1,23 @@
+{
+  "tool": "prob_overlap",
+  "source": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz (keys: patient_id, outcome, prob)",
+  "positive_class": "poor outcome (CPC 3-5)",
+  "n_patients": 54,
+  "groups": {
+    "good_outcome": {
+      "n": 20,
+      "mean": 0.4843,
+      "min": 0.371,
+      "max": 0.5767
+    },
+    "poor_outcome": {
+      "n": 34,
+      "mean": 0.5249,
+      "min": 0.4119,
+      "max": 0.5952
+    }
+  },
+  "separation": 0.0406,
+  "separation_definition": "poor-outcome group mean minus good-outcome group mean",
+  "rounding": "all values rounded to 4 decimals"
+}

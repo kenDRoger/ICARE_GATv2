@@ -1,0 +1,20 @@
+{
+  "description": "Canonical development-pool TE graph used to train and evaluate the multimodal GAT. Written once when the cohort graph was built; the Streamlit app reads this instead of reconstructing the pool patient ids from results/reports/cv_plan_42.json.",
+  "cache_file": "te_agg_holdout_-_01f539a6_d8ab4387.npz",
+  "pids_tag": "01f539a6",
+  "params_tag": "d8ab4387",
+  "te_params": {
+    "q": 3,
+    "stride": 4
+  },
+  "te_algo_version": "masked-segments-multiwindow-v3-skip-degenerate",
+  "n_patients": 215,
+  "kind": "cv_pool_mean",
+  "topology": {
+    "mode": "topk",
+    "k": 5,
+    "directed": true,
+    "weighted": true
+  },
+  "source_salt": "|src=approach_b_v2:8eade4a0"
+}

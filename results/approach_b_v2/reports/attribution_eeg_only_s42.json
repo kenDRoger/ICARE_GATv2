@@ -1,0 +1,371 @@
+{
+  "tool": "attribution_eeg_only",
+  "model": "/home/ken/Documents/Github/ICARE_Thesis/results/approach_b_v2/models/gat_eeg_final_s42.pt",
+  "modality": "eeg",
+  "seed": 42,
+  "n_patients": 54,
+  "n_nodes": 19,
+  "n_edges": 114,
+  "readout": "mean of clip probabilities, model.eval(), no_grad",
+  "delta_definition": "P_intact - P_masked (positive = the deleted element supported the prediction)",
+  "reproduction": {
+    "largest_abs_deviation": 8.14596812226398e-08,
+    "patient": "0928",
+    "tolerance": 0.001,
+    "n_patients": 54
+  },
+  "intact_probability": {
+    "0286": 0.532207,
+    "0303": 0.336461,
+    "0344": 0.48283,
+    "0354": 0.321176,
+    "0358": 0.650961,
+    "0382": 0.59258,
+    "0387": 0.400132,
+    "0391": 0.506921,
+    "0395": 0.365201,
+    "0410": 0.452182,
+    "0434": 0.55504,
+    "0442": 0.473453,
+    "0446": 0.54934,
+    "0485": 0.494379,
+    "0486": 0.39999,
+    "0493": 0.510829,
+    "0505": 0.49853,
+    "0521": 0.589369,
+    "0525": 0.436388,
+    "0536": 0.476725,
+    "0593": 0.642121,
+    "0598": 0.220352,
+    "0600": 0.435294,
+    "0615": 0.611987,
+    "0632": 0.549705,
+    "0674": 0.413282,
+    "0678": 0.517827,
+    "0683": 0.546111,
+    "0711": 0.720332,
+    "0724": 0.467206,
+    "0730": 0.373457,
+    "0732": 0.649345,
+    "0737": 0.465092,
+    "0745": 0.405678,
+    "0750": 0.477553,
+    "0754": 0.29603,
+    "0829": 0.518753,
+    "0845": 0.625655,
+    "0855": 0.452757,
+    "0875": 0.536764,
+    "0877": 0.345811,
+    "0882": 0.361736,
+    "0884": 0.367397,
+    "0891": 0.462719,
+    "0893": 0.561812,
+    "0894": 0.507623,
+    "0910": 0.586675,
+    "0928": 0.656417,
+    "0953": 0.395246,
+    "0999": 0.568563,
+    "1003": 0.416631,
+    "1008": 0.475974,
+    "1012": 0.441887,
+    "1015": 0.509267
+  },
+  "node_names": [
+    "Fp1",
+    "Fp2",
+    "F3",
+    "F4",
+    "C3",
+    "C4",
+    "P3",
+    "P4",
+    "O1",
+    "O2",
+    "F7",
+    "F8",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "Fz",
+    "Cz",
+    "Pz"
+  ],
+  "node_ranking": [
+    {
+      "node": 4,
+      "name": "C3",
+      "mean_abs_dP": 0.028648795353041753,
+      "mean_signed_dP": 0.019406820336977642
+    },
+    {
+      "node": 0,
+      "name": "Fp1",
+      "mean_abs_dP": 0.017587847179836698,
+      "mean_signed_dP": -0.013734250156967729
+    },
+    {
+      "node": 11,
+      "name": "F8",
+      "mean_abs_dP": 0.010445597547071951,
+      "mean_signed_dP": 0.00826868580447303
+    },
+    {
+      "node": 2,
+      "name": "F3",
+      "mean_abs_dP": 0.010311119534351208,
+      "mean_signed_dP": 0.009803837648144475
+    },
+    {
+      "node": 18,
+      "name": "Pz",
+      "mean_abs_dP": 0.009808581460405278,
+      "mean_signed_dP": 0.008358883912916537
+    },
+    {
+      "node": 8,
+      "name": "O1",
+      "mean_abs_dP": 0.008735737590878099,
+      "mean_signed_dP": 0.003240370915995704
+    },
+    {
+      "node": 12,
+      "name": "T3",
+      "mean_abs_dP": 0.005525212321016524,
+      "mean_signed_dP": 0.001917819458025473
+    },
+    {
+      "node": 16,
+      "name": "Fz",
+      "mean_abs_dP": 0.00470531925007149,
+      "mean_signed_dP": -0.00012261503272586397
+    },
+    {
+      "node": 17,
+      "name": "Cz",
+      "mean_abs_dP": 0.0045901597649962815,
+      "mean_signed_dP": 0.001131718357404073
+    },
+    {
+      "node": 9,
+      "name": "O2",
+      "mean_abs_dP": 0.0044027746275619225,
+      "mean_signed_dP": 0.001124379535516103
+    },
+    {
+      "node": 7,
+      "name": "P4",
+      "mean_abs_dP": 0.004224358885376541,
+      "mean_signed_dP": 0.0023893603572139035
+    },
+    {
+      "node": 10,
+      "name": "F7",
+      "mean_abs_dP": 0.004102788589618824,
+      "mean_signed_dP": -0.0025359745378847475
+    },
+    {
+      "node": 1,
+      "name": "Fp2",
+      "mean_abs_dP": 0.0038562604674586545,
+      "mean_signed_dP": -0.0025594642868748416
+    },
+    {
+      "node": 6,
+      "name": "P3",
+      "mean_abs_dP": 0.003763353107152162,
+      "mean_signed_dP": 0.001248573539433656
+    },
+    {
+      "node": 13,
+      "name": "T4",
+      "mean_abs_dP": 0.0036715901008358707,
+      "mean_signed_dP": 0.0029803119875766613
+    },
+    {
+      "node": 14,
+      "name": "T5",
+      "mean_abs_dP": 0.003668612352123967,
+      "mean_signed_dP": 0.0015942040416929456
+    },
+    {
+      "node": 5,
+      "name": "C4",
+      "mean_abs_dP": 0.0027122596899668374,
+      "mean_signed_dP": 0.002021837013739127
+    },
+    {
+      "node": 15,
+      "name": "T6",
+      "mean_abs_dP": 0.0024195956411185086,
+      "mean_signed_dP": 0.0016830202054094385
+    },
+    {
+      "node": 3,
+      "name": "F4",
+      "mean_abs_dP": 0.002244951272452319,
+      "mean_signed_dP": 0.001142834899602113
+    }
+  ],
+  "strongest_edges": [
+    {
+      "index": 94,
+      "edge": "Pz->Fz",
+      "weight": 0.4907658100128174,
+      "mean_abs_dP": 0.016280989680025313,
+      "mean_signed_dP": 0.013732495959158297,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 59,
+      "edge": "F8->Fp2",
+      "weight": 0.46392425894737244,
+      "mean_abs_dP": 0.014033891536571362,
+      "mean_signed_dP": 0.011402996601881805,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 14,
+      "edge": "F3->F7",
+      "weight": 0.5045245885848999,
+      "mean_abs_dP": 0.011899378288675237,
+      "mean_signed_dP": 0.010937948745709879,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 24,
+      "edge": "C3->O1",
+      "weight": 0.8373265266418457,
+      "mean_abs_dP": 0.007010263149385099,
+      "mean_signed_dP": 0.005342849150851921,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 31,
+      "edge": "P3->O1",
+      "weight": 0.5362432599067688,
+      "mean_abs_dP": 0.004865598623399381,
+      "mean_signed_dP": 0.0006475015370934098,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 83,
+      "edge": "Fz->Pz",
+      "weight": 0.48744669556617737,
+      "mean_abs_dP": 0.0037767431802219814,
+      "mean_signed_dP": 0.0026097637083795336,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 20,
+      "edge": "C3->T3",
+      "weight": 0.874272346496582,
+      "mean_abs_dP": 0.003508852035910995,
+      "mean_signed_dP": 0.0024643567977128207,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 18,
+      "edge": "F4->F8",
+      "weight": 0.47578659653663635,
+      "mean_abs_dP": 0.0033064625329441493,
+      "mean_signed_dP": 0.0027622434276121633,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 89,
+      "edge": "Cz->O2",
+      "weight": 0.5043043494224548,
+      "mean_abs_dP": 0.0032961398915008263,
+      "mean_signed_dP": 0.0014370688133769566,
+      "n_patients_moved": 54
+    },
+    {
+      "index": 23,
+      "edge": "C3->P4",
+      "weight": 0.8422387838363647,
+      "mean_abs_dP": 0.0032042149040434095,
+      "mean_signed_dP": 0.0022717167933781943,
+      "n_patients_moved": 54
+    }
+  ],
+  "edge_effect": {
+    "top_edge_share": 0.13232637518954138,
+    "top10_share": 0.5785475491774421,
+    "median_abs_dP": 0.0004909162720044454,
+    "n_above_1e3": 20,
+    "n_above_1e2": 3,
+    "n_real_edges": 95
+  },
+  "comparison_with_multimodal": {
+    "shared_nodes": 19,
+    "same_order": false,
+    "spearman_mean_abs_dP": 0.8228070175438595,
+    "eeg_only_order": [
+      "C3",
+      "Fp1",
+      "F8",
+      "F3",
+      "Pz",
+      "O1",
+      "T3",
+      "Fz",
+      "Cz",
+      "O2",
+      "P4",
+      "F7",
+      "Fp2",
+      "P3",
+      "T4",
+      "T5",
+      "C4",
+      "T6",
+      "F4"
+    ],
+    "other_order": [
+      "Fp1",
+      "F8",
+      "F3",
+      "Pz",
+      "C3",
+      "F7",
+      "O1",
+      "Fz",
+      "Fp2",
+      "C4",
+      "T3",
+      "P4",
+      "O2",
+      "P3",
+      "T5",
+      "Cz",
+      "T4",
+      "T6",
+      "F4"
+    ],
+    "source": "approach_b_v2/reports/occlusion_gat_eeg_ecg_s42.json",
+    "multimodal_node_ranking": [
+      "ECG",
+      "Fp1",
+      "F8",
+      "F3",
+      "Pz",
+      "C3",
+      "F7",
+      "O1",
+      "Fz",
+      "Fp2",
+      "C4",
+      "T3",
+      "P4",
+      "O2",
+      "P3",
+      "T5",
+      "Cz",
+      "T4",
+      "T6",
+      "F4"
+    ],
+    "multimodal_top_edge": "F8->Fp2"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "tool": "rf_tuning",
+  "model": "rf",
+  "study_name": "rf_cv",
+  "seed": 42,
+  "n_trials": 50,
+  "n_folds": 10,
+  "best_params": {
+    "n_estimators": 400,
+    "max_depth": 14,
+    "min_samples_leaf": 1,
+    "min_samples_split": 4,
+    "max_features": 0.3
+  },
+  "mean_auc": 0.6831425518925519,
+  "std_auc": 0.08792955758295473,
+  "fold_aucs": {
+    "1": 0.6837606837606838,
+    "2": 0.6696428571428572,
+    "3": 0.8571428571428571,
+    "4": 0.6160714285714286,
+    "5": 0.8125,
+    "6": 0.6346153846153846,
+    "7": 0.6923076923076924,
+    "8": 0.701923076923077,
+    "9": 0.6153846153846154,
+    "10": 0.5480769230769231
+  },
+  "untuned_baseline": {
+    "holdout_auc": 0.8132352941176471,
+    "cv_mean_auc": 0.6520222832722833,
+    "source": "results/reports/holdout_rf_eeg_ecg_s42.json (holdout), results/reports/cv_rf_eeg_ecg_s42.json (10-fold mean)"
+  },
+  "tuned_minus_untuned_cv_mean": 0.03112026862026862,
+  "selection_rule": "max mean patient-level validation AUC across the plan folds (study.best_trial)",
+  "objective": "mean val AUC over the plan folds; RF random_state for fold k in trial n = seed + 1000*k + n",
+  "budget_source": "hpo.CV_TRIALS_DEFAULT / hpo.CV_FOLDS_DEFAULT",
+  "search_space": {
+    "n_estimators": {
+      "type": "int",
+      "low": 100,
+      "high": 600,
+      "step": 100
+    },
+    "max_depth": {
+      "type": "int",
+      "low": 3,
+      "high": 30
+    },
+    "min_samples_leaf": {
+      "type": "int",
+      "low": 1,
+      "high": 20,
+      "log": true
+    },
+    "min_samples_split": {
+      "type": "int",
+      "low": 2,
+      "high": 20,
+      "log": true
+    },
+    "max_features": {
+      "type": "categorical",
+      "choices": [
+        "sqrt",
+        "log2",
+        0.3,
+        0.6
+      ]
+    }
+  },
+  "feature_scope": "late_window_union",
+  "design_rows": 16140,
+  "design_columns": 160
+}

@@ -1,0 +1,4 @@
+Patient: 0525
+Outcome: Good
+Outcome Probability: 0.4846
+CPC: 2.94

@@ -1,0 +1,4 @@
+Patient: 0928
+Hospital: I_CARE_COHORT
+Outcome: Good
+CPC: 1.000

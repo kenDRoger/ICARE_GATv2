@@ -1,0 +1,33 @@
+{
+  "sample_definition": {
+    "all_zero_patients": [],
+    "random_from_other_degenerate": [],
+    "patients": 0,
+    "cap": 60,
+    "seed": 42,
+    "source": "cached matrices of the analysis cohort; counts asserted against te_distribution_s42.json"
+  },
+  "params": {
+    "q": 3,
+    "k": 1,
+    "l": 1,
+    "stride": 4,
+    "min_run": 16,
+    "epoch_seconds": 10,
+    "fs": 256,
+    "near_zero_threshold": 1e-08
+  },
+  "counts": {
+    "sampled": 0,
+    "whole_window_zero": 0,
+    "all_sub_epochs_zero": 0,
+    "whole_window_non_zero": 0,
+    "any_non_zero_sub_epoch": 0,
+    "mean_nonzero_epoch_fraction": null,
+    "mean_epoch_te_over_sample": null
+  },
+  "runtime_seconds": 0.1,
+  "adjustment": null,
+  "verdict": "No all-zero or degenerate-window patients exist in this cohort, so there is no zero sample to test under sub-epoch re-estimation.",
+  "per_patient": []
+}

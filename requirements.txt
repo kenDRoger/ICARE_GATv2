@@ -1,0 +1,28 @@
+# ICARE Thesis — Modelling dependencies
+# Install with:  uv pip install -r requirements.txt
+# Or:            uv sync  (uses pyproject.toml)
+#
+# GPU (CUDA 13.0): torch needs the PyTorch index.
+#   uv pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cu130
+# CPU only:
+#   uv pip install -r requirements.txt
+
+# --- core ML ---------------------------------------------------------------
+torch>=2.4.0
+torch-geometric>=2.6.0
+
+# --- data / numerics -------------------------------------------------------
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+pyarrow>=17.0.0
+
+# --- HPO -------------------------------------------------------------------
+optuna>=4.0.0
+
+# --- figures (lazy import in interpret.py) --------------------------------
+matplotlib>=3.9.0
+
+# --- preprocessing (Member 1, run_pipeline.py) ----------------------------
+wfdb>=4.2.0

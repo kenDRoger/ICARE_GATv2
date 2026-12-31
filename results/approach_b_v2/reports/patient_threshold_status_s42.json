@@ -1,0 +1,478 @@
+{
+  "tool": "build_patient_threshold_table",
+  "source": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz",
+  "model": "gat",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "positive_class": "poor outcome (CPC 3-5)",
+  "threshold_050": 0.5,
+  "threshold_selected": 0.60858,
+  "threshold_selected_exact": 0.6085795149207115,
+  "verified_against": {
+    "0.50": "results/approach_b_v2/reports/confusion_counts_s42.json",
+    "0.60858": "results/approach_b_v2/reports/eval_gat_eeg_ecg_s42.json (clinical.op_3.test)"
+  },
+  "counts": {
+    "0.50": {
+      "tp": 25,
+      "fp": 9,
+      "tn": 11,
+      "fn": 9
+    },
+    "0.60858": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 20,
+      "fn": 34
+    }
+  },
+  "false_negative_clustering": {
+    "n": 34,
+    "median_gap": 0.0781,
+    "max_gap": 0.1967,
+    "within": {
+      "0.01": 0,
+      "0.05": 8,
+      "0.1": 24
+    }
+  },
+  "margins": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "patients": [
+    {
+      "patient_id": "0893",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5952,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0845",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5772,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0683",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5768,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0928",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5767,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0732",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5708,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0711",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5704,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0382",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5679,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0446",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.565,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0593",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.562,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0678",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5569,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0493",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5505,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0505",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5503,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0410",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5433,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0875",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5418,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0632",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5413,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "1015",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5409,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0521",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5398,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0724",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5366,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0999",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5359,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0894",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5335,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0434",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5327,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0891",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5318,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0358",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5292,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0286",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5285,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0737",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5267,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "1008",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5254,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0442",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5247,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0855",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5223,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0344",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5194,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0750",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5169,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0910",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5145,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "1012",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5113,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0615",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.5098,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0536",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.5046,
+      "class_050": 1,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0391",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4981,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "1003",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4936,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0600",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4927,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0486",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4911,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0485",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4904,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0674",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4817,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0525",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4751,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0953",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4749,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0387",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4745,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0730",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4686,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0884",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4496,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0882",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4474,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0395",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4445,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0303",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.442,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0877",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4406,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0745",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4385,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0354",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.4195,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0829",
+      "outcome": 1,
+      "outcome_label": "Poor",
+      "probability": 0.4119,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0754",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.3959,
+      "class_050": 0,
+      "class_selected": 0
+    },
+    {
+      "patient_id": "0598",
+      "outcome": 0,
+      "outcome_label": "Good",
+      "probability": 0.371,
+      "class_050": 0,
+      "class_selected": 0
+    }
+  ]
+}

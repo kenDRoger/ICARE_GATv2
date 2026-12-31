@@ -1,0 +1,167 @@
+{
+  "tool": "holdout_auc_ci",
+  "source": "results/approach_b_v2/predictions/holdout_*_s42.npz (keys: patient_id, outcome, prob)",
+  "method": "95% percentile bootstrap of the patient-level AUC (2.5th and 97.5th percentiles)",
+  "resampling": "stratified per class: each draw samples the 34 Poor and 20 Good holdout patients with replacement; the same method, seed and draw count are used for all eight arms",
+  "bootstrap_implementation": "src/stats.py::bootstrap_auc_ci",
+  "confidence_level": 0.95,
+  "n_boot": 1000,
+  "seed": 42,
+  "degenerate_resample_rule": "an all-one-class draw is redrawn and never counted; stratified draws always contain both classes, so no redraw was needed (degenerate_redraws = 0 for every arm)",
+  "models": {
+    "Multimodal GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_gat_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.7102941176470589,
+      "ci95": [
+        0.5676102941176471,
+        0.8573897058823529
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.7102941176470589,
+      "published_auc_match": true
+    },
+    "EEG-only GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_gat_eeg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.7397058823529412,
+      "ci95": [
+        0.5823161764705883,
+        0.8838970588235293
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.7397058823529412,
+      "published_auc_match": true
+    },
+    "ECG-only GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_gat_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.5323529411764706,
+      "ci95": [
+        0.3646691176470588,
+        0.7058823529411765
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.5323529411764706,
+      "published_auc_match": true
+    },
+    "Random Forest": {
+      "predictions": "results/approach_b_v2/predictions/holdout_rf_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_rf_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.8132352941176471,
+      "ci95": [
+        0.6867279411764706,
+        0.9132720588235294
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.8132352941176471,
+      "published_auc_match": true
+    },
+    "1-D ResNet": {
+      "predictions": "results/approach_b_v2/predictions/holdout_resnet_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_resnet_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.6838235294117647,
+      "ci95": [
+        0.529375,
+        0.8176838235294117
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.6838235294117647,
+      "published_auc_match": true
+    },
+    "Tuned 1-D ResNet": {
+      "predictions": "results/approach_b_v2/predictions/holdout_resnet_tuned_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_resnet_tuned_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.6411764705882352,
+      "ci95": [
+        0.48970588235294116,
+        0.7868382352941176
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.6411764705882352,
+      "published_auc_match": true
+    },
+    "Tuned Random Forest": {
+      "predictions": "results/approach_b_v2/predictions/holdout_rf_tuned_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_rf_tuned_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.7838235294117647,
+      "ci95": [
+        0.6470220588235295,
+        0.8955882352941177
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.7838235294117647,
+      "published_auc_match": true
+    },
+    "Default Configuration GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_default_gat_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/default_gat_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "auc": 0.6941176470588235,
+      "ci95": [
+        0.5367647058823529,
+        0.8441176470588235
+      ],
+      "n_boot": 1000,
+      "seed": 42,
+      "degenerate_redraws": 0,
+      "published_auc": 0.6941176470588235,
+      "published_auc_match": true
+    }
+  },
+  "published_ci_comparison": {
+    "Multimodal GAT": {
+      "stats_report": "results/approach_b_v2/reports/stats_gat_eeg_ecg_s42.json",
+      "key": "hypothesis2/test_auc_ci95",
+      "published_ci95": [
+        0.5676102941176471,
+        0.8573897058823529
+      ],
+      "script_ci95": [
+        0.5676102941176471,
+        0.8573897058823529
+      ],
+      "agree": true,
+      "manuscript_prose": "0.546-0.846 (Table 4.3 narrative)",
+      "agree_at_3dp": true
+    }
+  },
+  "auc_disagreements": []
+}

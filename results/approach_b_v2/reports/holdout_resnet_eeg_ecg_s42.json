@@ -1,0 +1,15 @@
+{
+  "model": "resnet",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "n_patients": 54,
+  "n_good": 20,
+  "n_poor": 34,
+  "auc": 0.6838235294117647,
+  "auprc": 0.8295015976803939,
+  "balanced_accuracy": 0.6367647058823529,
+  "sensitivity": 0.3235294117647059,
+  "specificity": 0.95,
+  "f1": 0.4782608695652174,
+  "n_pool_train": 12900
+}

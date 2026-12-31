@@ -1,0 +1,4 @@
+Patient: 0953
+Outcome: Good
+Outcome Probability: 0.4376
+CPC: 2.75

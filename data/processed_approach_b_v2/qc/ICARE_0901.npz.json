@@ -1,0 +1,69 @@
+{
+  "patient_id": "0901",
+  "window": "early",
+  "outcome_label": 1,
+  "selection_status": "selected",
+  "integrity_status": "passed",
+  "signal_qc_status": "candidate",
+  "artifact_status": "unresolved",
+  "diagnostic_warnings": [
+    "high_ECG_missingness_provisional_gt_30_percent"
+  ],
+  "temporal_warnings": [],
+  "downstream_permission": "candidate_pending_policy_approval",
+  "preprocessing_version": "approach-b-v1",
+  "policy_version": "qc-v0.1-proposed",
+  "source": {
+    "eeg": "0901_001_022_EEG",
+    "ecg": "0901_001_022_ECG",
+    "eeg_path": "D:\\icare_thesis\\data\\raw\\training\\0901\\0901_001_022_EEG",
+    "ecg_path": "D:\\icare_thesis\\data\\raw\\training\\0901\\0901_001_022_ECG",
+    "start": 0,
+    "end": 153600,
+    "fs": 512
+  },
+  "reason_codes": [],
+  "std": [
+    1.9166969770885762,
+    1.8519224914260246,
+    2.659228098787232,
+    2.398262343628616,
+    1.9590421112410867,
+    1.930281020479716,
+    46.75912838018843,
+    2.025740804167097,
+    5.767572481730796,
+    2.2116781780746315,
+    1.9637210750884784,
+    8.860836508692184,
+    1.8970775039415493,
+    2.084655088414548,
+    2.1699638743605556,
+    2.2700451916581588,
+    14.133407194156693,
+    6.7647278821186925,
+    4.097202796622927
+  ],
+  "negligible_channels": [],
+  "near_pairs": [],
+  "numerical_rank": 19,
+  "effective_rank": 1.8094342885655863,
+  "rank_tolerance": 2.2105863117744115e-07,
+  "EEG_missing_ratio": 0.29301192434210527,
+  "ECG_missing_ratio": 0.3052734375,
+  "ECG_downstream_permission": "pending_modality_specific_review",
+  "ICA_comparison": "not_performed",
+  "threshold_provenance": "provisional engineering diagnostics: std<1e-6, abs(r)>0.9999; no clinical effective-rank cutoff",
+  "native_EEG_counts": {
+    "total": 2918400,
+    "missing": 855164,
+    "fraction": 0.2930249451754386
+  },
+  "native_ECG_counts": {
+    "total": 153600,
+    "missing": 46905,
+    "fraction": 0.30537109375
+  },
+  "output_sha256": "b3c93cd72e04ecac1dd9880e6cf21099cdd995587dd9f7e2240a8330d0c409e4",
+  "output": "data\\processed_approach_b_v2\\ICARE_0901.npz"
+}

@@ -1,0 +1,585 @@
+{
+  "tool": "scripts/diagnose_eeg_only_collapse.py",
+  "seed": 42,
+  "head": {
+    "commit": "01b2461b85302dccce9d7028f2db17cab2f25903",
+    "short": "01b2461",
+    "date": "2026-12-15",
+    "subject": "docs: correct the compliance register from the 119 clause-verification reports"
+  },
+  "searched": {
+    "filesystem": [
+      "results/predictions",
+      "results/reports",
+      "results/reports/histories",
+      "results/models",
+      "backups",
+      "handoff",
+      "logs",
+      "scripts",
+      "docs",
+      "git history under results/predictions, results/reports, results/models"
+    ],
+    "git_revisions": [
+      {
+        "commit": "1c21ae7",
+        "short": "1c21ae7",
+        "date": "2026-10-27",
+        "subject": "results: GAT HPO + ablation + RF snapshot (seed 42)"
+      },
+      {
+        "commit": "e36bdb7",
+        "short": "e36bdb7",
+        "date": "2026-11-03",
+        "subject": "results(late-window): completed seed-42 late-window pipeline (GAT HPO+merge+refit, ablation, RF, ResNet, eval, stats, interpret, physionet)"
+      },
+      {
+        "commit": "9f2ff55",
+        "short": "9f2ff55",
+        "date": "2026-11-06",
+        "subject": "results(gat-eeg-ecg): topology-hpo pass DECLINED \u2014 S8 flat stop (3/3)"
+      },
+      {
+        "commit": "5fd1d37",
+        "short": "5fd1d37",
+        "date": "2026-11-11",
+        "subject": "results(ablation): eeg-only/ecg-only singles on the canon 10-fold geometry \u2014 pooled 0.6356 / 0.5415 vs multimodal plain 0.6578"
+      },
+      {
+        "commit": "a728bf9",
+        "short": "a728bf9",
+        "date": "2026-11-17",
+        "subject": "results: publish completed 80-20 pipeline outputs"
+      },
+      {
+        "commit": "0a7684d",
+        "short": "0a7684d",
+        "date": "2026-11-23",
+        "subject": "added default configs results"
+      },
+      {
+        "commit": "0aecda2",
+        "short": "0aecda2",
+        "date": "2026-12-07",
+        "subject": "chore(results): snapshot model checkpoints before regeneration"
+      },
+      {
+        "commit": "0f29544",
+        "short": "0f29544",
+        "date": "2026-12-08",
+        "subject": "chore(results): snapshot the self-loop topology run before re-running it"
+      },
+      {
+        "commit": "ba13c06",
+        "short": "ba13c06",
+        "date": "2026-12-08",
+        "subject": "chore: retrain on the corrected TE caches, drop the superseded generation"
+      },
+      {
+        "commit": "bca447d",
+        "short": "bca447d",
+        "date": "2026-12-08",
+        "subject": "chore: snapshot the pre-fix run before retraining on corrected TE"
+      },
+      {
+        "commit": "fff14e4",
+        "short": "fff14e4",
+        "date": "2026-12-09",
+        "subject": "chore(results): snapshot on workflow fault at 09:57:42"
+      },
+      {
+        "commit": "HEAD",
+        "short": "01b2461",
+        "date": "2026-12-15",
+        "subject": "docs: correct the compliance register from the 119 clause-verification reports"
+      }
+    ],
+    "notes": "No untracked historical prediction arrays or checkpoints were found on disk; current results/predictions and results/models hold only the post-regeneration HEAD artefacts. Historical arrays and checkpoints survive as git blobs."
+  },
+  "found": {
+    "primary_near_constant_54_patient_prediction": {
+      "path": "results/predictions/holdout_gat_eeg_s42.npz",
+      "git_blob": "da53d79ebd1a6ddba2d83618853c80b799fc862c",
+      "n": 54,
+      "outcomes_0_good": 20,
+      "outcomes_1_poor": 34,
+      "min": 0.5034970472256343,
+      "max": 0.5035871247450511,
+      "span": 9.007751941680908e-05,
+      "mean": 0.5035211932328012,
+      "std": 1.6398468516523342e-05,
+      "distinct_values": 53,
+      "threshold_0_5": {
+        "predicted_positive": 54,
+        "accuracy": 0.6296296296296297,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "balanced_accuracy": 0.5
+      },
+      "best_single_threshold": {
+        "threshold": 0.5035104980071385,
+        "accuracy": 0.7592592592592593,
+        "predicted_positive": 43
+      },
+      "all_positive_accuracy": 0.6296296296296297,
+      "all_negative_accuracy": 0.37037037037037035,
+      "near_constant": true
+    },
+    "primary_blob_containing_commits": [
+      {
+        "commit": "a728bf9b39fa91f3461430971d9210ce224835d6",
+        "short": "a728bf9",
+        "date": "2026-11-17",
+        "subject": "results: publish completed 80-20 pipeline outputs"
+      }
+    ],
+    "earlier_near_constant_28_patient_predictions": [
+      {
+        "path": "results/predictions/holdout_gat_eeg_s42.npz",
+        "git_blob": "bd26639735a7e90aae8b784fea2c30074a75c5e8",
+        "n": 28,
+        "outcomes_0_good": 10,
+        "outcomes_1_poor": 18,
+        "min": 0.4999829590320587,
+        "max": 0.5000355839729309,
+        "span": 5.262494087221459e-05,
+        "mean": 0.5000049558423815,
+        "std": 1.7904538116384223e-05,
+        "distinct_values": 27,
+        "threshold_0_5": {
+          "predicted_positive": 11,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.5,
+          "balanced_accuracy": 0.41666666666666663
+        },
+        "best_single_threshold": {
+          "threshold": 0.4999829590320587,
+          "accuracy": 0.6428571428571429,
+          "predicted_positive": 28
+        },
+        "all_positive_accuracy": 0.6428571428571429,
+        "all_negative_accuracy": 0.35714285714285715,
+        "near_constant": true
+      }
+    ],
+    "current_head_eeg_only_prediction": {
+      "path": "results/predictions/holdout_gat_eeg_s42.npz",
+      "git_blob": "929158047a0ae3ef5f6b341f11f20aec2c310c91",
+      "n": 54,
+      "outcomes_0_good": 20,
+      "outcomes_1_poor": 34,
+      "min": 0.20832423375298578,
+      "max": 0.8286769350369771,
+      "span": 0.6203527012839913,
+      "mean": 0.49329144018633037,
+      "std": 0.11856559371149676,
+      "distinct_values": 54,
+      "threshold_0_5": {
+        "predicted_positive": 21,
+        "accuracy": 0.5740740740740741,
+        "sensitivity": 0.47058823529411764,
+        "specificity": 0.75,
+        "balanced_accuracy": 0.6102941176470589
+      },
+      "best_single_threshold": {
+        "threshold": 0.4140769727528095,
+        "accuracy": 0.7407407407407407,
+        "predicted_positive": 40
+      },
+      "all_positive_accuracy": 0.6296296296296297,
+      "all_negative_accuracy": 0.37037037037037035,
+      "near_constant": false
+    },
+    "all_committed_holdout_eeg_only_prediction_blobs": [
+      {
+        "path": "results/predictions/holdout_gat_eeg_s42.npz",
+        "git_blob": "929158047a0ae3ef5f6b341f11f20aec2c310c91",
+        "n": 54,
+        "outcomes_0_good": 20,
+        "outcomes_1_poor": 34,
+        "min": 0.20832423375298578,
+        "max": 0.8286769350369771,
+        "span": 0.6203527012839913,
+        "mean": 0.49329144018633037,
+        "std": 0.11856559371149676,
+        "distinct_values": 54,
+        "threshold_0_5": {
+          "predicted_positive": 21,
+          "accuracy": 0.5740740740740741,
+          "sensitivity": 0.47058823529411764,
+          "specificity": 0.75,
+          "balanced_accuracy": 0.6102941176470589
+        },
+        "best_single_threshold": {
+          "threshold": 0.4140769727528095,
+          "accuracy": 0.7407407407407407,
+          "predicted_positive": 40
+        },
+        "all_positive_accuracy": 0.6296296296296297,
+        "all_negative_accuracy": 0.37037037037037035,
+        "near_constant": false
+      },
+      {
+        "path": "results/predictions/holdout_gat_eeg_s42.npz",
+        "git_blob": "da53d79ebd1a6ddba2d83618853c80b799fc862c",
+        "n": 54,
+        "outcomes_0_good": 20,
+        "outcomes_1_poor": 34,
+        "min": 0.5034970472256343,
+        "max": 0.5035871247450511,
+        "span": 9.007751941680908e-05,
+        "mean": 0.5035211932328012,
+        "std": 1.6398468516523342e-05,
+        "distinct_values": 53,
+        "threshold_0_5": {
+          "predicted_positive": 54,
+          "accuracy": 0.6296296296296297,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "balanced_accuracy": 0.5
+        },
+        "best_single_threshold": {
+          "threshold": 0.5035104980071385,
+          "accuracy": 0.7592592592592593,
+          "predicted_positive": 43
+        },
+        "all_positive_accuracy": 0.6296296296296297,
+        "all_negative_accuracy": 0.37037037037037035,
+        "near_constant": true
+      },
+      {
+        "path": "results/predictions/holdout_gat_eeg_s42.npz",
+        "git_blob": "e0fe8078b0fcd73b2ceb70819fe88f27597f605c",
+        "n": 28,
+        "outcomes_0_good": 10,
+        "outcomes_1_poor": 18,
+        "min": 0.37145544240872064,
+        "max": 0.5896510154008865,
+        "span": 0.21819557299216585,
+        "mean": 0.5172721168824604,
+        "std": 0.05121271714781148,
+        "distinct_values": 28,
+        "threshold_0_5": {
+          "predicted_positive": 20,
+          "accuracy": 0.5714285714285714,
+          "sensitivity": 0.7222222222222222,
+          "specificity": 0.3,
+          "balanced_accuracy": 0.5111111111111111
+        },
+        "best_single_threshold": {
+          "threshold": 0.4787842586636543,
+          "accuracy": 0.75,
+          "predicted_positive": 25
+        },
+        "all_positive_accuracy": 0.6428571428571429,
+        "all_negative_accuracy": 0.35714285714285715,
+        "near_constant": false
+      },
+      {
+        "path": "results/predictions/holdout_gat_eeg_s42.npz",
+        "git_blob": "bd26639735a7e90aae8b784fea2c30074a75c5e8",
+        "n": 28,
+        "outcomes_0_good": 10,
+        "outcomes_1_poor": 18,
+        "min": 0.4999829590320587,
+        "max": 0.5000355839729309,
+        "span": 5.262494087221459e-05,
+        "mean": 0.5000049558423815,
+        "std": 1.7904538116384223e-05,
+        "distinct_values": 27,
+        "threshold_0_5": {
+          "predicted_positive": 11,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.5,
+          "balanced_accuracy": 0.41666666666666663
+        },
+        "best_single_threshold": {
+          "threshold": 0.4999829590320587,
+          "accuracy": 0.6428571428571429,
+          "predicted_positive": 28
+        },
+        "all_positive_accuracy": 0.6428571428571429,
+        "all_negative_accuracy": 0.35714285714285715,
+        "near_constant": true
+      },
+      {
+        "path": "results/predictions/holdout_gat_eeg_s42.npz",
+        "git_blob": "d872c07345e508f538b3f583133c4c214c602b6d",
+        "n": 28,
+        "outcomes_0_good": 10,
+        "outcomes_1_poor": 18,
+        "min": 0.3592457522948583,
+        "max": 0.7135027478138606,
+        "span": 0.3542569955190023,
+        "mean": 0.5650139882451012,
+        "std": 0.07263142158491967,
+        "distinct_values": 28,
+        "threshold_0_5": {
+          "predicted_positive": 25,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.9444444444444444,
+          "specificity": 0.2,
+          "balanced_accuracy": 0.5722222222222222
+        },
+        "best_single_threshold": {
+          "threshold": 0.5011993472774824,
+          "accuracy": 0.7142857142857143,
+          "predicted_positive": 24
+        },
+        "all_positive_accuracy": 0.6428571428571429,
+        "all_negative_accuracy": 0.35714285714285715,
+        "near_constant": false
+      },
+      {
+        "path": "results/predictions/holdout_gat_f8_eeg_s42.npz",
+        "git_blob": "2b1e3bfd66bfef645bd068e1ae89e91c39032472",
+        "n": 28,
+        "outcomes_0_good": 10,
+        "outcomes_1_poor": 18,
+        "min": 0.34099721871316435,
+        "max": 0.6533853580554326,
+        "span": 0.3123881393422683,
+        "mean": 0.5279421985903311,
+        "std": 0.07194370854705824,
+        "distinct_values": 28,
+        "threshold_0_5": {
+          "predicted_positive": 16,
+          "accuracy": 0.5,
+          "sensitivity": 0.5555555555555556,
+          "specificity": 0.4,
+          "balanced_accuracy": 0.4777777777777778
+        },
+        "best_single_threshold": {
+          "threshold": 0.46648321201403936,
+          "accuracy": 0.75,
+          "predicted_positive": 25
+        },
+        "all_positive_accuracy": 0.6428571428571429,
+        "all_negative_accuracy": 0.35714285714285715,
+        "near_constant": false
+      },
+      {
+        "path": "results/predictions/holdout_gat_f8_eeg_s42.npz",
+        "git_blob": "277ab264113d027edbe32c81c0d5120bd57080d4",
+        "n": 28,
+        "outcomes_0_good": 10,
+        "outcomes_1_poor": 18,
+        "min": 0.38379029035568235,
+        "max": 0.6645511627197266,
+        "span": 0.28076087236404423,
+        "mean": 0.5664543793847163,
+        "std": 0.054161281448323266,
+        "distinct_values": 28,
+        "threshold_0_5": {
+          "predicted_positive": 26,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 1.0,
+          "specificity": 0.2,
+          "balanced_accuracy": 0.6
+        },
+        "best_single_threshold": {
+          "threshold": 0.5305654833714167,
+          "accuracy": 0.75,
+          "predicted_positive": 25
+        },
+        "all_positive_accuracy": 0.6428571428571429,
+        "all_negative_accuracy": 0.35714285714285715,
+        "near_constant": false
+      }
+    ],
+    "checkpoints": {
+      "old_snapshot_commit": "0aecda2",
+      "old_eeg_only_checkpoint_paths": [
+        "results/models/gat_eeg_ecg_final_s42.pt",
+        "results/models/gat_eeg_ecg_fold10_s42.pt",
+        "results/models/gat_eeg_ecg_fold1_s42.pt",
+        "results/models/gat_eeg_ecg_fold2_s42.pt",
+        "results/models/gat_eeg_ecg_fold3_s42.pt",
+        "results/models/gat_eeg_ecg_fold4_s42.pt",
+        "results/models/gat_eeg_ecg_fold5_s42.pt",
+        "results/models/gat_eeg_ecg_fold6_s42.pt",
+        "results/models/gat_eeg_ecg_fold7_s42.pt",
+        "results/models/gat_eeg_ecg_fold8_s42.pt",
+        "results/models/gat_eeg_ecg_fold9_s42.pt",
+        "results/models/gat_eeg_final_s42.pt",
+        "results/models/gat_eeg_fold10_s42.pt",
+        "results/models/gat_eeg_fold1_s42.pt",
+        "results/models/gat_eeg_fold2_s42.pt",
+        "results/models/gat_eeg_fold3_s42.pt",
+        "results/models/gat_eeg_fold4_s42.pt",
+        "results/models/gat_eeg_fold5_s42.pt",
+        "results/models/gat_eeg_fold6_s42.pt",
+        "results/models/gat_eeg_fold7_s42.pt",
+        "results/models/gat_eeg_fold8_s42.pt",
+        "results/models/gat_eeg_fold9_s42.pt"
+      ],
+      "old_final_checkpoint": {
+        "ref": "0aecda2:results/models/gat_eeg_final_s42.pt",
+        "bytes": 33749633,
+        "state_dict_keys": 14,
+        "convs_0_bias_shape": [
+          2048
+        ],
+        "classifier_weight_shape": [
+          1,
+          128
+        ],
+        "classifier_bias": 0.004936601966619492,
+        "commit": "0aecda2",
+        "short": "0aecda2",
+        "date": "2026-12-07",
+        "subject": "chore(results): snapshot model checkpoints before regeneration"
+      },
+      "current_final_checkpoint": {
+        "ref": "HEAD:results/models/gat_eeg_final_s42.pt",
+        "bytes": 4257707,
+        "state_dict_keys": 20,
+        "convs_0_bias_shape": [
+          512
+        ],
+        "classifier_weight_shape": [
+          1,
+          64
+        ],
+        "classifier_bias": 0.027890516445040703,
+        "commit": "HEAD",
+        "short": "01b2461",
+        "date": "2026-12-15",
+        "subject": "docs: correct the compliance register from the 119 clause-verification reports"
+      }
+    }
+  },
+  "configuration_comparison": {
+    "old_reference_commit": {
+      "commit": "a728bf9b39fa91f3461430971d9210ce224835d6",
+      "short": "a728bf9",
+      "date": "2026-11-17",
+      "subject": "results: publish completed 80-20 pipeline outputs"
+    },
+    "old_cv_report": {
+      "mean_auc": 0.6490842490842491,
+      "std_auc": 0.15269013116193425,
+      "unique_fold_configs": 10,
+      "holdout_reference_fold_config": {
+        "hidden": 128,
+        "n_layers": 2,
+        "n_heads": 16,
+        "dropout": 0.29090909806409604,
+        "batch_size": 16,
+        "max_epochs": 144,
+        "lr": 0.0003092459881422534,
+        "weight_decay": 1.766642976345287e-05,
+        "artificial_mask_prob": 0.2
+      },
+      "holdout_reference_fold_auc": 0.8974358974358976,
+      "holdout_reference_best_epoch": 17,
+      "holdout_report": {
+        "model": "gat",
+        "modality": "eeg",
+        "seed": 42,
+        "n_patients": 54,
+        "n_good": 20,
+        "n_poor": 34,
+        "auc": 0.7272058823529411,
+        "auprc": 0.7879021190483807,
+        "balanced_accuracy": 0.5,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "f1": 0.7727272727272727,
+        "best_fold": 1,
+        "best_fold_auc": 0.8974358974358976,
+        "best_epoch": 17
+      }
+    },
+    "current_cv_report": {
+      "mean_auc": 0.6766483516483517,
+      "std_auc": 0.12069471135819072,
+      "unique_fold_configs": 1,
+      "shared_fold_config": {
+        "artificial_mask_prob": 0.0,
+        "batch_size": 16,
+        "dropout": 0.1337159998664777,
+        "hidden": 64,
+        "lr": 0.000309105304227052,
+        "max_epochs": 90,
+        "n_heads": 8,
+        "n_layers": 3,
+        "weight_decay": 1.9296063545918805e-05
+      },
+      "holdout_report": {
+        "model": "gat",
+        "modality": "eeg",
+        "seed": 42,
+        "n_patients": 54,
+        "n_good": 20,
+        "n_poor": 34,
+        "auc": 0.6926470588235294,
+        "auprc": 0.7888892101411696,
+        "balanced_accuracy": 0.6102941176470589,
+        "sensitivity": 0.47058823529411764,
+        "specificity": 0.75,
+        "f1": 0.5818181818181818,
+        "best_fold": 3,
+        "best_fold_auc": 0.9107142857142857,
+        "best_epoch": 35,
+        "n_pool_train": 215
+      }
+    },
+    "named_mechanism_checks_old": {
+      "class_weighted_sampler_in_train": true,
+      "global_mean_pool_in_gat": true,
+      "batchnorm_in_gat": false,
+      "eval_mode_in_runner": true,
+      "early_stopping_patience_in_train": true,
+      "train_only_signal_scaler_in_dataset": true
+    },
+    "named_mechanism_checks_current": {
+      "class_weighted_sampler_in_train": true,
+      "global_mean_pool_in_gat": true,
+      "batchnorm_in_gat": false,
+      "eval_mode_in_runner": true,
+      "early_stopping_patience_in_train": true,
+      "train_only_signal_scaler_in_dataset": true
+    },
+    "source_changes_between_old_and_head": [
+      {
+        "commit": "1b45f41",
+        "short": "1b45f41",
+        "date": "2026-12-08",
+        "subject": "fix(graph): remove fabricated self-loops, normalise weights, estimate TE per window"
+      },
+      {
+        "commit": "d20d6e0",
+        "short": "d20d6e0",
+        "date": "2026-12-08",
+        "subject": "fix(graph): carry a self-loop on every node, the GATv2 convention"
+      },
+      {
+        "commit": "73e523b",
+        "short": "73e523b",
+        "date": "2026-12-08",
+        "subject": "fix(graph): finish the per-node self-loop flow across docs, tests and comments"
+      },
+      {
+        "commit": "c3d4188",
+        "short": "c3d4188",
+        "date": "2026-12-08",
+        "subject": "fix(features): derive EEG observation bits from the missingness mask"
+      },
+      {
+        "commit": "3d34a01",
+        "short": "3d34a01",
+        "date": "2026-12-08",
+        "subject": "fix(graph)!: never average a degenerate transfer-entropy window"
+      }
+    ],
+    "finding": "The saved near-constant generation used independently selected per-fold HPO configurations (10 distinct fold configs) and refit the holdout from fold 1's config (hidden=128, n_layers=2, n_heads=16, dropout=0.2909, batch_size=16, max_epochs=144, artificial_mask_prob=0.2); the current EEG-only arm uses one shared configuration across all folds (hidden=64, n_layers=3, n_heads=8, dropout=0.1337, batch_size=16, max_epochs=90, artificial_mask_prob=0.0) and refit the holdout from fold 3. Class weighting, mean pooling, absence of BatchNorm layers, early stopping (patience 10) and train-only feature scaling are unchanged between the two revisions. Post-Nov-17 source changes also affect the EEG graph/features (self-loop and edge-weight normalisation, per-window TE and degenerate-window skip, mask-derived EEG observation bits). The old final checkpoint's shapes match fold 1's config and its classifier bias is near zero, consistent with the near-constant logits; causation is not isolated by saved artefacts alone because multiple config/code differences changed together."
+  },
+  "verdict": {
+    "status": "recoverable",
+    "evidence": "Primary near-constant 54-patient array survives as git blob da53d79ebd1a6ddba2d83618853c80b799fc862c at results/predictions/holdout_gat_eeg_s42.npz in commits a728bf9, and the pre-fix EEG-only checkpoints survive at commit 0aecda2. Recovery is a read-only git checkout/show of those blobs; no array or checkpoint was modified by this diagnosis.",
+    "recovery_command": "git show da53d79ebd1a6ddba2d83618853c80b799fc862c > /tmp/holdout_gat_eeg_s42_historical.npz"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "source": "results/approach_b_v2/reports/eval_gat_eeg_ecg_s42.json",
+  "method": "clopper-pearson",
+  "interval_definition": "beta-quantile (scipy.stats.beta)",
+  "confidence_level": 0.95,
+  "alpha": 0.05,
+  "operating_points": {
+    "op_0": {
+      "threshold": 0.6432205498218536,
+      "target_fpr": 0.0,
+      "val": {
+        "counts": {
+          "tp": 8,
+          "fp": 0,
+          "tn": 81,
+          "fn": 126
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 81,
+          "point_estimate": 0.0,
+          "point_estimate_pct": 0.0,
+          "ci95": [
+            0.0,
+            0.04452026245632174
+          ],
+          "ci95_pct": [
+            0.0,
+            4.45
+          ]
+        },
+        "sensitivity": {
+          "numerator": 8,
+          "denominator": 134,
+          "point_estimate": 0.05970149253731343,
+          "point_estimate_pct": 5.97,
+          "ci95": [
+            0.0261244876607486,
+            0.11424684023814807
+          ],
+          "ci95_pct": [
+            2.61,
+            11.42
+          ]
+        }
+      },
+      "test": {
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 20,
+          "fn": 34
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 20,
+          "point_estimate": 0.0,
+          "point_estimate_pct": 0.0,
+          "ci95": [
+            0.0,
+            0.1684334709830853
+          ],
+          "ci95_pct": [
+            0.0,
+            16.84
+          ]
+        },
+        "sensitivity": {
+          "numerator": 0,
+          "denominator": 34,
+          "point_estimate": 0.0,
+          "point_estimate_pct": 0.0,
+          "ci95": [
+            0.0,
+            0.10281792425901262
+          ],
+          "ci95_pct": [
+            0.0,
+            10.28
+          ]
+        }
+      }
+    },
+    "op_3": {
+      "threshold": 0.6085795149207115,
+      "target_fpr": 0.03,
+      "val": {
+        "counts": {
+          "tp": 15,
+          "fp": 2,
+          "tn": 79,
+          "fn": 119
+        },
+        "false_positive_rate": {
+          "numerator": 2,
+          "denominator": 81,
+          "point_estimate": 0.024691358024691357,
+          "point_estimate_pct": 2.47,
+          "ci95": [
+            0.0030043515157327527,
+            0.08636286794588804
+          ],
+          "ci95_pct": [
+            0.3,
+            8.64
+          ]
+        },
+        "sensitivity": {
+          "numerator": 15,
+          "denominator": 134,
+          "point_estimate": 0.11194029850746269,
+          "point_estimate_pct": 11.19,
+          "ci95": [
+            0.0640224861871434,
+            0.17790108785216063
+          ],
+          "ci95_pct": [
+            6.4,
+            17.79
+          ]
+        }
+      },
+      "test": {
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 20,
+          "fn": 34
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 20,
+          "point_estimate": 0.0,
+          "point_estimate_pct": 0.0,
+          "ci95": [
+            0.0,
+            0.1684334709830853
+          ],
+          "ci95_pct": [
+            0.0,
+            16.84
+          ]
+        },
+        "sensitivity": {
+          "numerator": 0,
+          "denominator": 34,
+          "point_estimate": 0.0,
+          "point_estimate_pct": 0.0,
+          "ci95": [
+            0.0,
+            0.10281792425901262
+          ],
+          "ci95_pct": [
+            0.0,
+            10.28
+          ]
+        }
+      }
+    },
+    "op_5": {
+      "threshold": 0.5796691457430522,
+      "target_fpr": 0.05,
+      "val": {
+        "counts": {
+          "tp": 22,
+          "fp": 4,
+          "tn": 77,
+          "fn": 112
+        },
+        "false_positive_rate": {
+          "numerator": 4,
+          "denominator": 81,
+          "point_estimate": 0.04938271604938271,
+          "point_estimate_pct": 4.94,
+          "ci95": [
+            0.013617087088063171,
+            0.12163813948651114
+          ],
+          "ci95_pct": [
+            1.36,
+            12.16
+          ]
+        },
+        "sensitivity": {
+          "numerator": 22,
+          "denominator": 134,
+          "point_estimate": 0.16417910447761194,
+          "point_estimate_pct": 16.42,
+          "ci95": [
+            0.10584350697709567,
+            0.2379512719552829
+          ],
+          "ci95_pct": [
+            10.58,
+            23.8
+          ]
+        }
+      },
+      "test": {
+        "counts": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 20,
+          "fn": 33
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 20,
+          "point_estimate": 0.0,
+          "point_estimate_pct": 0.0,
+          "ci95": [
+            0.0,
+            0.1684334709830853
+          ],
+          "ci95_pct": [
+            0.0,
+            16.84
+          ]
+        },
+        "sensitivity": {
+          "numerator": 1,
+          "denominator": 34,
+          "point_estimate": 0.029411764705882353,
+          "point_estimate_pct": 2.94,
+          "ci95": [
+            0.0007443642346902602,
+            0.15326766956031768
+          ],
+          "ci95_pct": [
+            0.07,
+            15.33
+          ]
+        }
+      }
+    }
+  }
+}

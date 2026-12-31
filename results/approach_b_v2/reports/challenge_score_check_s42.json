@@ -1,0 +1,15 @@
+{
+  "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz",
+  "rule": ">= exact threshold (strictly above the second-highest negative score); highest threshold with FPR <= 0.05",
+  "max_fpr": 0.05,
+  "n_negative": 20,
+  "n_positive": 34,
+  "threshold": 0.5568792144467499,
+  "threshold_rounded_6dp": 0.556879,
+  "tp": 8,
+  "fp": 1,
+  "fpr": 0.05,
+  "challenge_score": 0.2353,
+  "recorded_scores_csv": 0.206,
+  "matches_recorded": false
+}

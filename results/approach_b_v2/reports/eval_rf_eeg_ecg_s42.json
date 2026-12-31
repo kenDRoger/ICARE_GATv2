@@ -1,0 +1,193 @@
+{
+  "model": "rf",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "n_boot": 1000,
+  "boot_seed": 42,
+  "val_thresh": "raw",
+  "input_files": {
+    "val": "val_rf_eeg_ecg_s42.npz",
+    "test": "holdout_rf_eeg_ecg_s42.npz"
+  },
+  "val_patients": 215,
+  "val_good": 81,
+  "val_poor": 134,
+  "test_patients": 54,
+  "test_good": 20,
+  "test_poor": 34,
+  "patient_metrics_test": {
+    "auc": 0.8132352941176471,
+    "auprc": 0.8834345274848215,
+    "accuracy": 0.7592592592592593,
+    "balanced_accuracy": 0.7161764705882353,
+    "sensitivity": 0.8823529411764706,
+    "specificity": 0.55,
+    "precision": 0.7692307692307693,
+    "recall": 0.8823529411764706,
+    "f1": 0.821917808219178
+  },
+  "patient_metrics_val": {
+    "auc": 0.6528468767274738,
+    "auprc": 0.7390211812473511,
+    "accuracy": 0.6465116279069767,
+    "balanced_accuracy": 0.5796941219826792,
+    "sensitivity": 0.8507462686567164,
+    "specificity": 0.30864197530864196,
+    "precision": 0.6705882352941176,
+    "recall": 0.8507462686567164,
+    "f1": 0.75
+  },
+  "clinical": {
+    "op_3": {
+      "name": "op_3",
+      "target_fpr": 0.03,
+      "threshold": 0.7615886715118028,
+      "val": {
+        "threshold": 0.7615886715118028,
+        "n": 215,
+        "n_negative": 81,
+        "n_positive": 134,
+        "tp": 13,
+        "fp": 2,
+        "fn": 121,
+        "tn": 79,
+        "fpr": 0.024691358024691357,
+        "specificity": 0.9753086419753086,
+        "recall": 0.09701492537313433,
+        "tpr": 0.09701492537313433,
+        "precision": 0.8666666666666667,
+        "accuracy": 0.42790697674418604,
+        "f1": 0.174496644295302
+      },
+      "test": {
+        "threshold": 0.7615886715118028,
+        "n": 54,
+        "n_negative": 20,
+        "n_positive": 34,
+        "tp": 3,
+        "fp": 0,
+        "fn": 31,
+        "tn": 20,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.08823529411764706,
+        "tpr": 0.08823529411764706,
+        "precision": 1.0,
+        "accuracy": 0.42592592592592593,
+        "f1": 0.16216216216216217
+      },
+      "test_fpr_ci95": [
+        0.0,
+        0.0
+      ],
+      "test_recall_ci95": [
+        0.0,
+        0.17647058823529413
+      ]
+    },
+    "op_5": {
+      "name": "op_5",
+      "target_fpr": 0.05,
+      "threshold": 0.7317777777777777,
+      "val": {
+        "threshold": 0.7317777777777777,
+        "n": 215,
+        "n_negative": 81,
+        "n_positive": 134,
+        "tp": 22,
+        "fp": 4,
+        "fn": 112,
+        "tn": 77,
+        "fpr": 0.04938271604938271,
+        "specificity": 0.9506172839506173,
+        "recall": 0.16417910447761194,
+        "tpr": 0.16417910447761194,
+        "precision": 0.8461538461538461,
+        "accuracy": 0.4604651162790698,
+        "f1": 0.275
+      },
+      "test": {
+        "threshold": 0.7317777777777777,
+        "n": 54,
+        "n_negative": 20,
+        "n_positive": 34,
+        "tp": 5,
+        "fp": 0,
+        "fn": 29,
+        "tn": 20,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.14705882352941177,
+        "tpr": 0.14705882352941177,
+        "precision": 1.0,
+        "accuracy": 0.46296296296296297,
+        "f1": 0.2564102564102564
+      },
+      "test_fpr_ci95": [
+        0.0,
+        0.0
+      ],
+      "test_recall_ci95": [
+        0.029411764705882353,
+        0.2647058823529412
+      ]
+    },
+    "op_0": {
+      "name": "op_0",
+      "target_fpr": 0.0,
+      "threshold": 0.8106666666666668,
+      "val": {
+        "threshold": 0.8106666666666668,
+        "n": 215,
+        "n_negative": 81,
+        "n_positive": 134,
+        "tp": 3,
+        "fp": 0,
+        "fn": 131,
+        "tn": 81,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.022388059701492536,
+        "tpr": 0.022388059701492536,
+        "precision": 1.0,
+        "accuracy": 0.39069767441860465,
+        "f1": 0.043795620437956206
+      },
+      "test": {
+        "threshold": 0.8106666666666668,
+        "n": 54,
+        "n_negative": 20,
+        "n_positive": 34,
+        "tp": 0,
+        "fp": 0,
+        "fn": 34,
+        "tn": 20,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.0,
+        "tpr": 0.0,
+        "precision": 0.0,
+        "accuracy": 0.37037037037037035,
+        "f1": 0.0
+      },
+      "test_fpr_ci95": [
+        0.0,
+        0.0
+      ],
+      "test_recall_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "criterion_checks": {
+    "rajajee_fpr_le_3_on_test": true,
+    "rajajee_fpr_ci_upper_le_10": true,
+    "recall_ge_50_at_op3": false,
+    "auc_gt_0_80_on_test": true,
+    "auc_gt_0_70_on_test": true,
+    "sandroni_fpr_zero_on_test": true,
+    "tpr_at_fpr_5": 0.14705882352941177,
+    "rajajee_reliable_h2": true
+  }
+}

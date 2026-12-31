@@ -1,0 +1,145 @@
+{
+  "model": "gat",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "calibration_method": "rank",
+  "fit_on": "cv_pool_val_215_patients",
+  "input": {
+    "val": "val_gat_eeg_ecg_s42.npz",
+    "test": "holdout_gat_eeg_ecg_s42.npz"
+  },
+  "auc": {
+    "val_before": 0.6358024691358025,
+    "val_after": 0.6358024691358025,
+    "test_before": 0.7102941176470589,
+    "test_after": 0.7095588235294118,
+    "invariance_note": "monotone transform \u2014 AUC unchanged up to ties"
+  },
+  "clinical": {
+    "op_3": {
+      "name": "op_3",
+      "target_fpr": 0.03,
+      "threshold": 0.9212962962962963,
+      "val": {
+        "threshold": 0.9212962962962963,
+        "n": 215,
+        "n_negative": 81,
+        "n_positive": 134,
+        "tp": 15,
+        "fp": 2,
+        "fn": 119,
+        "tn": 79,
+        "fpr": 0.024691358024691357,
+        "specificity": 0.9753086419753086,
+        "recall": 0.11194029850746269,
+        "tpr": 0.11194029850746269,
+        "precision": 0.8823529411764706,
+        "accuracy": 0.4372093023255814,
+        "f1": 0.1986754966887417
+      },
+      "test": {
+        "threshold": 0.9212962962962963,
+        "n": 54,
+        "n_negative": 20,
+        "n_positive": 34,
+        "tp": 0,
+        "fp": 0,
+        "fn": 34,
+        "tn": 20,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.0,
+        "tpr": 0.0,
+        "precision": 0.0,
+        "accuracy": 0.37037037037037035,
+        "f1": 0.0
+      }
+    },
+    "op_5": {
+      "name": "op_5",
+      "target_fpr": 0.05,
+      "threshold": 0.8796296296296297,
+      "val": {
+        "threshold": 0.8796296296296297,
+        "n": 215,
+        "n_negative": 81,
+        "n_positive": 134,
+        "tp": 22,
+        "fp": 4,
+        "fn": 112,
+        "tn": 77,
+        "fpr": 0.04938271604938271,
+        "specificity": 0.9506172839506173,
+        "recall": 0.16417910447761194,
+        "tpr": 0.16417910447761194,
+        "precision": 0.8461538461538461,
+        "accuracy": 0.4604651162790698,
+        "f1": 0.275
+      },
+      "test": {
+        "threshold": 0.8796296296296297,
+        "n": 54,
+        "n_negative": 20,
+        "n_positive": 34,
+        "tp": 1,
+        "fp": 0,
+        "fn": 33,
+        "tn": 20,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.029411764705882353,
+        "tpr": 0.029411764705882353,
+        "precision": 1.0,
+        "accuracy": 0.3888888888888889,
+        "f1": 0.05714285714285714
+      }
+    },
+    "op_0": {
+      "name": "op_0",
+      "target_fpr": 0.0,
+      "threshold": 0.9629629629629629,
+      "val": {
+        "threshold": 0.9629629629629629,
+        "n": 215,
+        "n_negative": 81,
+        "n_positive": 134,
+        "tp": 8,
+        "fp": 0,
+        "fn": 126,
+        "tn": 81,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.05970149253731343,
+        "tpr": 0.05970149253731343,
+        "precision": 1.0,
+        "accuracy": 0.413953488372093,
+        "f1": 0.11267605633802817
+      },
+      "test": {
+        "threshold": 0.9629629629629629,
+        "n": 54,
+        "n_negative": 20,
+        "n_positive": 34,
+        "tp": 0,
+        "fp": 0,
+        "fn": 34,
+        "tn": 20,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "recall": 0.0,
+        "tpr": 0.0,
+        "precision": 0.0,
+        "accuracy": 0.37037037037037035,
+        "f1": 0.0
+      }
+    }
+  },
+  "criterion_checks": {
+    "rajajee_fpr_le_3_on_test": true,
+    "recall_ge_50_at_op3": false,
+    "sandroni_fpr_zero_on_test": true,
+    "auc_gt_0_80_on_test": false,
+    "auc_gt_0_70_on_test": true,
+    "rajajee_reliable_h2": false
+  }
+}

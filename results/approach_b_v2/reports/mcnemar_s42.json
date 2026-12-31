@@ -1,0 +1,58 @@
+{
+  "tool": "mcnemar_holdout",
+  "seed": 42,
+  "threshold": 0.5,
+  "method": "exact two-sided McNemar test (binomial on the discordant pairs, no continuity correction)",
+  "positive_class": "poor outcome (CPC 3-5)",
+  "source": "results/approach_b_v2/predictions/holdout_*_s42.npz (keys: patient_id, outcome, prob)",
+  "arms": {
+    "Multimodal GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "accuracy": 0.6666666666666666,
+      "n_correct": 36
+    },
+    "Random Forest": {
+      "predictions": "results/approach_b_v2/predictions/holdout_rf_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "accuracy": 0.7592592592592593,
+      "n_correct": 41
+    },
+    "Default Configuration GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_default_gat_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "accuracy": 0.6851851851851852,
+      "n_correct": 37
+    }
+  },
+  "comparisons": {
+    "Multimodal GAT vs Random Forest": {
+      "discordant_total": 17,
+      "first_arm_correct_second_wrong": 6,
+      "first_arm_wrong_second_correct": 11,
+      "p_value": 0.332305908203125,
+      "first_arm": "Multimodal GAT",
+      "second_arm": "Random Forest",
+      "n_patients": 54,
+      "first_arm_accuracy": 0.6666666666666666,
+      "second_arm_accuracy": 0.7592592592592593
+    },
+    "Multimodal GAT vs Default Configuration GAT": {
+      "discordant_total": 3,
+      "first_arm_correct_second_wrong": 1,
+      "first_arm_wrong_second_correct": 2,
+      "p_value": 1.0,
+      "first_arm": "Multimodal GAT",
+      "second_arm": "Default Configuration GAT",
+      "n_patients": 54,
+      "first_arm_accuracy": 0.6666666666666666,
+      "second_arm_accuracy": 0.6851851851851852
+    }
+  }
+}

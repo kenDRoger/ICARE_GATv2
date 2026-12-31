@@ -1,0 +1,140 @@
+{
+  "tool": "scripts/modality_probability_spread.py",
+  "seed": 42,
+  "threshold": 0.5,
+  "positive_class": "poor outcome (CPC 3-5)",
+  "source": "results/approach_b_v2/predictions/holdout_*_s42.npz (keys: patient_id, outcome, prob)",
+  "ordering": "ascending span, so a near-constant arm would appear first",
+  "near_constant_span_below": 0.01,
+  "arms": [
+    {
+      "min": 0.49042606552441914,
+      "max": 0.5422696938117345,
+      "span": 0.05184362828731537,
+      "correct_poor": 33,
+      "correct_good": 1,
+      "n_poor": 34,
+      "n_good": 20,
+      "arm": "ECG-only GAT",
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_ecg_s42.npz",
+      "n_patients": 54,
+      "near_constant": false
+    },
+    {
+      "min": 0.36061249126990635,
+      "max": 0.5669295623898506,
+      "span": 0.20631707111994424,
+      "correct_poor": 2,
+      "correct_good": 20,
+      "n_poor": 34,
+      "n_good": 20,
+      "arm": "Tuned 1-D ResNet",
+      "predictions": "results/approach_b_v2/predictions/holdout_resnet_tuned_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "near_constant": false
+    },
+    {
+      "min": 0.3709607596198718,
+      "max": 0.5951689382394155,
+      "span": 0.22420817861954373,
+      "correct_poor": 25,
+      "correct_good": 11,
+      "n_poor": 34,
+      "n_good": 20,
+      "arm": "Multimodal GAT",
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "near_constant": false
+    },
+    {
+      "min": 0.32373759349187214,
+      "max": 0.6842383821805318,
+      "span": 0.36050078868865965,
+      "correct_poor": 27,
+      "correct_good": 10,
+      "n_poor": 34,
+      "n_good": 20,
+      "arm": "Default Configuration GAT",
+      "predictions": "results/approach_b_v2/predictions/holdout_default_gat_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "near_constant": false
+    },
+    {
+      "min": 0.22035185818870862,
+      "max": 0.7203321163853009,
+      "span": 0.4999802581965923,
+      "correct_poor": 18,
+      "correct_good": 14,
+      "n_poor": 34,
+      "n_good": 20,
+      "arm": "EEG-only GAT",
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_s42.npz",
+      "n_patients": 54,
+      "near_constant": false
+    },
+    {
+      "min": 0.28677777777777785,
+      "max": 0.7982222222222222,
+      "span": 0.5114444444444444,
+      "correct_poor": 30,
+      "correct_good": 11,
+      "n_poor": 34,
+      "n_good": 20,
+      "arm": "Random Forest",
+      "predictions": "results/approach_b_v2/predictions/holdout_rf_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "near_constant": false
+    },
+    {
+      "min": 0.16839155182242393,
+      "max": 0.7154941866795222,
+      "span": 0.5471026348570983,
+      "correct_poor": 11,
+      "correct_good": 19,
+      "n_poor": 34,
+      "n_good": 20,
+      "arm": "1-D ResNet",
+      "predictions": "results/approach_b_v2/predictions/holdout_resnet_eeg_ecg_s42.npz",
+      "n_patients": 54,
+      "near_constant": false
+    }
+  ],
+  "arms_below_0_01_span": [],
+  "earlier_claim_check": {
+    "checked": "every stored probability array under results/approach_b_v2/predictions, plus the artifacts the earlier claim cites",
+    "stored_files_scanned": 35,
+    "narrowest_stored_band": {
+      "file": "results/approach_b_v2/predictions/holdout_gat_ecg_s42.npz",
+      "n": 54,
+      "min": 0.49042606552441914,
+      "max": 0.5422696938117345,
+      "span": 0.05184362828731537
+    },
+    "cited_artifacts": [
+      {
+        "file": "results/approach_b_v2/predictions/patients_gat_eeg_s42.csv",
+        "present": true
+      },
+      {
+        "file": "results/approach_b_v2/predictions/patients_gat_ecg_s42.csv",
+        "present": true
+      },
+      {
+        "file": "results/approach_b_v2/reports/eval_gat_eeg_s42.json",
+        "present": true
+      },
+      {
+        "file": "results/approach_b_v2/reports/eval_gat_ecg_s42.json",
+        "present": true
+      }
+    ],
+    "supported_by_stored_file": false,
+    "supporting_files": [],
+    "number_reported": null,
+    "note": "No stored prediction file carries the earlier collapsed band, so the earlier span is not repeated here."
+  },
+  "published_counts_check": {
+    "available": true,
+    "disagreements": []
+  }
+}

@@ -1,0 +1,4 @@
+Patient: 0877
+Outcome: Good
+Outcome Probability: 0.4300
+CPC: 2.72

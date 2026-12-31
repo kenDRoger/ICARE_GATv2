@@ -1,0 +1,41 @@
+{
+  "_comment": "Optuna search space, budget and durable study storage for the tuned 1-D ResNet arm (pre-registration S3/S4/S6/S13). The study is persisted in the SQLite file named by study.storage, so a killed process resumes the same study and its TPE posterior; the search log listed under artifacts is rewritten after every completed trial and finally replaced by the full log. The file keeps its historical name (only source/lib/run_tuned_resnet.py reads it) but now describes ONE Optuna study instead of a grid: TPE sampler seeded 42, 25 trials, objective = mean patient-level validation AUC across the ten development folds, median pruner with 5 startup trials and pruning permitted from the second fold. Capacity is FIXED and never sampled; only lr, dropout and weight_decay vary. `artifacts` lists EXACTLY the five paths a successful run writes (S6).",
+  "model": "resnet_tuned",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "capacity": {
+    "channels": 32,
+    "depth": 3,
+    "kernel": 7,
+    "batch_size": 32,
+    "epochs": 100,
+    "patience": 10
+  },
+  "study": {
+    "sampler": "tpe",
+    "direction": "maximize",
+    "study_name": "resnet_tuned_cv",
+    "storage": "results/hpo/resnet_tuned_s{seed}.db",
+    "n_trials": 25,
+    "n_folds": 10,
+    "objective": "mean patient-level validation AUC across the ten development folds",
+    "pruner": {
+      "type": "median",
+      "n_startup_trials": 5,
+      "n_warmup_steps": 1
+    }
+  },
+  "search_space": [
+    {"name": "lr", "type": "float", "low": 0.0005, "high": 0.003, "log": true},
+    {"name": "dropout", "type": "float", "low": 0.1, "high": 0.3, "log": false},
+    {"name": "weight_decay", "type": "categorical", "choices": [0.0, 0.0001, 0.001]}
+  ],
+  "artifacts": {
+    "holdout_predictions": "results/predictions/holdout_resnet_tuned_eeg_ecg_s{seed}.npz",
+    "val_predictions": "results/predictions/val_resnet_tuned_eeg_ecg_s{seed}.npz",
+    "holdout_report": "results/reports/holdout_resnet_tuned_eeg_ecg_s{seed}.json",
+    "val_report": "results/reports/val_resnet_tuned_eeg_ecg_s{seed}.json",
+    "search_log": "results/hpo/resnet_tuned_s{seed}.json"
+  },
+  "second_entry_point": "results/reports/repeated_cv_resnet_tuned_s{seed}.json"
+}

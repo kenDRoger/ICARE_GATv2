@@ -1,0 +1,264 @@
+{
+  "threshold": 0.5,
+  "positive_class": "poor outcome (CPC 3-5)",
+  "source": "results/approach_b_v2/predictions/holdout_*_s42.npz (keys: patient_id, outcome, prob)",
+  "models": {
+    "Multimodal GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_gat_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 25,
+        "fp": 9,
+        "tn": 11,
+        "fn": 9
+      },
+      "accuracy": 0.6667,
+      "balanced_accuracy": 0.6426,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.7352941176470589,
+          "counts_derived": 0.7353,
+          "match": true
+        },
+        "specificity": {
+          "published": 0.55,
+          "counts_derived": 0.55,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.6426470588235295,
+          "counts_derived": 0.6426,
+          "match": true
+        }
+      }
+    },
+    "EEG-only GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_eeg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_gat_eeg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 18,
+        "fp": 6,
+        "tn": 14,
+        "fn": 16
+      },
+      "accuracy": 0.5926,
+      "balanced_accuracy": 0.6147,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.5294117647058824,
+          "counts_derived": 0.5294,
+          "match": true
+        },
+        "specificity": {
+          "published": 0.7,
+          "counts_derived": 0.7,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.6147058823529412,
+          "counts_derived": 0.6147,
+          "match": true
+        }
+      }
+    },
+    "ECG-only GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_gat_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_gat_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 33,
+        "fp": 19,
+        "tn": 1,
+        "fn": 1
+      },
+      "accuracy": 0.6296,
+      "balanced_accuracy": 0.5103,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.9705882352941176,
+          "counts_derived": 0.9706,
+          "match": true
+        },
+        "specificity": {
+          "published": 0.05,
+          "counts_derived": 0.05,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.5102941176470588,
+          "counts_derived": 0.5103,
+          "match": true
+        }
+      }
+    },
+    "Random Forest": {
+      "predictions": "results/approach_b_v2/predictions/holdout_rf_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_rf_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 30,
+        "fp": 9,
+        "tn": 11,
+        "fn": 4
+      },
+      "accuracy": 0.7593,
+      "balanced_accuracy": 0.7162,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.8823529411764706,
+          "counts_derived": 0.8824,
+          "match": true
+        },
+        "specificity": {
+          "published": 0.55,
+          "counts_derived": 0.55,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.7161764705882353,
+          "counts_derived": 0.7162,
+          "match": true
+        }
+      }
+    },
+    "1-D ResNet": {
+      "predictions": "results/approach_b_v2/predictions/holdout_resnet_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_resnet_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 19,
+        "fn": 23
+      },
+      "accuracy": 0.5556,
+      "balanced_accuracy": 0.6368,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.3235294117647059,
+          "counts_derived": 0.3235,
+          "match": true
+        },
+        "specificity": {
+          "published": 0.95,
+          "counts_derived": 0.95,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.6367647058823529,
+          "counts_derived": 0.6368,
+          "match": true
+        }
+      }
+    },
+    "Tuned 1-D ResNet": {
+      "predictions": "results/approach_b_v2/predictions/holdout_resnet_tuned_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_resnet_tuned_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 20,
+        "fn": 32
+      },
+      "accuracy": 0.4074,
+      "balanced_accuracy": 0.5294,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.058823529411764705,
+          "counts_derived": 0.0588,
+          "match": true
+        },
+        "specificity": {
+          "published": 1.0,
+          "counts_derived": 1.0,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.5294117647058824,
+          "counts_derived": 0.5294,
+          "match": true
+        }
+      }
+    },
+    "Tuned Random Forest": {
+      "predictions": "results/approach_b_v2/predictions/holdout_rf_tuned_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/holdout_rf_tuned_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 26,
+        "fp": 7,
+        "tn": 13,
+        "fn": 8
+      },
+      "accuracy": 0.7222,
+      "balanced_accuracy": 0.7074,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.7647058823529411,
+          "counts_derived": 0.7647,
+          "match": true
+        },
+        "specificity": {
+          "published": 0.65,
+          "counts_derived": 0.65,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.7073529411764705,
+          "counts_derived": 0.7074,
+          "match": true
+        }
+      }
+    },
+    "Default Configuration GAT": {
+      "predictions": "results/approach_b_v2/predictions/holdout_default_gat_eeg_ecg_s42.npz",
+      "report": "results/approach_b_v2/reports/default_gat_eeg_ecg_s42.json",
+      "n_patients": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "counts": {
+        "tp": 27,
+        "fp": 10,
+        "tn": 10,
+        "fn": 7
+      },
+      "accuracy": 0.6852,
+      "balanced_accuracy": 0.6471,
+      "published_check": {
+        "sensitivity": {
+          "published": 0.7941176470588235,
+          "counts_derived": 0.7941,
+          "match": true
+        },
+        "specificity": {
+          "published": 0.5,
+          "counts_derived": 0.5,
+          "match": true
+        },
+        "balanced_accuracy": {
+          "published": 0.6470588235294117,
+          "counts_derived": 0.6471,
+          "match": true
+        }
+      }
+    }
+  },
+  "disagreements": []
+}

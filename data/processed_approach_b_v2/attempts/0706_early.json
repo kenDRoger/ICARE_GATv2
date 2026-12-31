@@ -1,0 +1,15 @@
+{
+  "patient_id": "0706",
+  "window": "early",
+  "outcome_label": 1,
+  "selection_status": "no_eligible_window",
+  "integrity_status": "not_assessed",
+  "signal_qc_status": "not_assessable",
+  "artifact_status": "unresolved",
+  "diagnostic_warnings": [],
+  "temporal_warnings": [],
+  "downstream_permission": "not_authorized",
+  "preprocessing_version": "approach-b-v1",
+  "policy_version": "qc-v0.1-proposed",
+  "source": null
+}

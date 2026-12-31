@@ -1,0 +1,79 @@
+{
+  "patient_id": "0748",
+  "window": "early",
+  "outcome_label": 1,
+  "selection_status": "selected",
+  "integrity_status": "passed",
+  "signal_qc_status": "review_required",
+  "artifact_status": "unresolved",
+  "diagnostic_warnings": [
+    "high_ECG_missingness_provisional_gt_30_percent"
+  ],
+  "temporal_warnings": [],
+  "downstream_permission": "hold_pending_review",
+  "preprocessing_version": "approach-b-v1",
+  "policy_version": "qc-v0.1-proposed",
+  "source": {
+    "eeg": "0748_001_012_EEG",
+    "ecg": "0748_001_012_ECG",
+    "eeg_path": "D:\\icare_thesis\\data\\raw\\training\\0748\\0748_001_012_EEG",
+    "ecg_path": "D:\\icare_thesis\\data\\raw\\training\\0748\\0748_001_012_ECG",
+    "start": 0,
+    "end": 76800,
+    "fs": 256
+  },
+  "reason_codes": [
+    "B_channel_redundancy"
+  ],
+  "std": [
+    58.29216652238773,
+    53.19286699606494,
+    109.34915534841973,
+    75.99402000314348,
+    55.742612653490106,
+    31.36990694028237,
+    28.44921236151269,
+    30.57168360457972,
+    51.7976067753605,
+    44.53591636613145,
+    86.16706643843082,
+    52.661136401724846,
+    102.1906108244348,
+    41.841889110732836,
+    48.67610339362483,
+    37.82509873729641,
+    126.42571659408004,
+    37.176602767783855,
+    127.39338780243278
+  ],
+  "negligible_channels": [],
+  "near_pairs": [
+    {
+      "channels": [
+        "Fz",
+        "Pz"
+      ],
+      "r": 0.9999999181734052
+    }
+  ],
+  "numerical_rank": 19,
+  "effective_rank": 4.029330434539623,
+  "rank_tolerance": 1.0291554983133213e-06,
+  "EEG_missing_ratio": 0.019320860745614035,
+  "ECG_missing_ratio": 0.3913802083333333,
+  "ECG_downstream_permission": "pending_modality_specific_review",
+  "ICA_comparison": "not_performed",
+  "threshold_provenance": "provisional engineering diagnostics: std<1e-6, abs(r)>0.9999; no clinical effective-rank cutoff",
+  "native_EEG_counts": {
+    "total": 1459200,
+    "missing": 28193,
+    "fraction": 0.019320860745614035
+  },
+  "native_ECG_counts": {
+    "total": 76800,
+    "missing": 30058,
+    "fraction": 0.3913802083333333
+  },
+  "output_sha256": "b33cbdebd584b4806b4aa19e8724eef5596b02adf14adabccb98fc1caec8b664",
+  "output": "data\\processed_approach_b_v2\\ICARE_0748.npz"
+}

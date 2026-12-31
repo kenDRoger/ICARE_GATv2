@@ -1,0 +1,999 @@
+{
+  "tool": "investigate_ecg_gap",
+  "clause": "34.2",
+  "seed": 42,
+  "subject": "ECG-only GAT (modality=ecg, shared eeg_ecg winner config, Approach-B v2)",
+  "generated_by": "scripts/investigate_ecg_gap.py",
+  "environment": {
+    "ICARE_SIGNAL_DIR": "/home/ken/Documents/Github/ICARE_Thesis/data/processed_approach_b_v2",
+    "ICARE_SIGNAL_SOURCE": "approach_b_v2",
+    "ICARE_RESULTS_DIR": "results/approach_b_v2",
+    "ICARE_CONNECTIVITY_DIR": "/home/ken/Documents/Github/ICARE_Thesis/results/connectivity"
+  },
+  "artifacts": {
+    "val_predictions": "results/approach_b_v2/predictions/val_gat_ecg_s42.npz",
+    "holdout_predictions": "results/approach_b_v2/predictions/holdout_gat_ecg_s42.npz",
+    "cv_report": "results/approach_b_v2/reports/cv_gat_ecg_s42.json",
+    "eval_report": "results/approach_b_v2/reports/eval_gat_ecg_s42.json",
+    "cv_plan": "results/reports/cv_plan_42.json",
+    "feature_parquet": "data/processed/processed_data_v2.parquet",
+    "fold_histories": "results/approach_b_v2/reports/gat_ecg_fold{1..10}_history_s42.json",
+    "fold_models": "results/approach_b_v2/models/gat_ecg_fold{1..10}_s42.pt",
+    "shared_config_source": "results/approach_b_v2/reports/cv_gat_eeg_ecg_s42.json best_params"
+  },
+  "gap": {
+    "development_auc": 0.6908806471306471,
+    "development_definition": "mean of the 10 per-fold patient-level validation AUCs (val_gat_ecg_s42.npz grouped by fold)",
+    "holdout_auc": 0.5323529411764706,
+    "holdout_definition": "patient-level AUC on the 54 holdout patients (holdout_gat_ecg_s42.npz)",
+    "pooled_oof_auc": 0.5676709047355812,
+    "pooled_oof_definition": "patient-level AUC over all 215 out-of-fold validation predictions pooled (matches eval_gat_ecg_s42.json patient_metrics_val.auc)",
+    "gap": 0.15852770595417653,
+    "fold_mean_minus_pooled_oof": 0.12320974239506588,
+    "pooled_oof_minus_holdout": 0.035317963559110654,
+    "share_from_fold_scale_misalignment": 0.7772126749293935,
+    "components_sum_error": 0.0
+  },
+  "definitions": {
+    "auc": "sklearn roc_auc_score via utils.compute_metrics on one mean clip probability per patient",
+    "brier": "mean((p - y)^2)",
+    "ece": "sum over 10 equal-width bins of (n_b/n)*|mean_p_b - mean_y_b|; bin index = np.digitize(p, [0.1..0.9]) so bin b covers [b/10,(b+1)/10) except the last [0.9,1.0]; empty bins contribute nothing",
+    "calibration_slope_intercept": "Newton-Raphson MLE of logit(y) = intercept + slope*logit(clip(p,1e-6,1-1e-6)) with ridge 1e-6 on the coefficients - the same estimator as calibration.fit_platt (cross-checked in src/test/test_investigate_ecg_gap.py). Absolute slopes are large because per-fold probabilities barely spread around 0.5; compare them across folds/holdout rather than against 1",
+    "fold_mean_auc": "arithmetic mean of the 10 fold AUCs",
+    "sd": "sample standard deviation across the 10 folds (ddof=1)",
+    "spearman": "scipy.stats.spearmanr, two-sided asymptotic p (n=10 folds, low power)"
+  },
+  "cause1_hrv_imputation": {
+    "source": "data/processed/processed_data_v2.parquet read through features.parquet_loader.load_validity: True = measured by the recording, False = imputed cell",
+    "imputation_mechanism": "computed ONCE before any split, so no fold-specific fill values exist: patient-median fill (src/features/parquet_loader.py:152) then a fallback median restricted to reference_patients = the 215-patient CV pool (src/features/parquet_loader.py:157-164; source/train_ecg_only_gat.py:226). Holdout patients are excluded from the fallback reference.",
+    "plan_consistency": {
+      "cv_plan_file": "results/reports/cv_plan_42.json",
+      "val_npz_folds_match_cv_plan_val_lists": true,
+      "holdout_npz_matches_cv_plan_holdout": true
+    },
+    "folds": {
+      "1": {
+        "patients": 22,
+        "clip_rows": 1320,
+        "hrv_cells": 5280,
+        "observed_cells": 4766,
+        "imputed_cells": 514,
+        "observed_fraction": 0.9026515151515152,
+        "imputed_fraction": 0.09734848484848485,
+        "per_feature_observed": {
+          "SDNN": 1192,
+          "RMSSD": 1192,
+          "LF": 1191,
+          "HF": 1191
+        },
+        "fully_imputed_rows": 128,
+        "patients_fully_imputed": [
+          "0348",
+          "0431",
+          "0590",
+          "0658",
+          "0717",
+          "0868",
+          "0873",
+          "0943",
+          "0957",
+          "0974"
+        ],
+        "validation_auc": 0.5811965811965812
+      },
+      "2": {
+        "patients": 22,
+        "clip_rows": 1320,
+        "hrv_cells": 5280,
+        "observed_cells": 4830,
+        "imputed_cells": 450,
+        "observed_fraction": 0.9147727272727273,
+        "imputed_fraction": 0.08522727272727272,
+        "per_feature_observed": {
+          "SDNN": 1210,
+          "RMSSD": 1210,
+          "LF": 1205,
+          "HF": 1205
+        },
+        "fully_imputed_rows": 110,
+        "patients_fully_imputed": [
+          "0376",
+          "0392",
+          "0406",
+          "0423",
+          "0475",
+          "0538",
+          "0610",
+          "0780",
+          "1011"
+        ],
+        "validation_auc": 0.7053571428571428
+      },
+      "3": {
+        "patients": 22,
+        "clip_rows": 1320,
+        "hrv_cells": 5280,
+        "observed_cells": 4806,
+        "imputed_cells": 474,
+        "observed_fraction": 0.9102272727272728,
+        "imputed_fraction": 0.08977272727272727,
+        "per_feature_observed": {
+          "SDNN": 1202,
+          "RMSSD": 1202,
+          "LF": 1201,
+          "HF": 1201
+        },
+        "fully_imputed_rows": 118,
+        "patients_fully_imputed": [
+          "0527",
+          "0699",
+          "0710",
+          "0727",
+          "0886",
+          "0917"
+        ],
+        "validation_auc": 0.7767857142857143
+      },
+      "4": {
+        "patients": 22,
+        "clip_rows": 1320,
+        "hrv_cells": 5280,
+        "observed_cells": 5036,
+        "imputed_cells": 244,
+        "observed_fraction": 0.9537878787878787,
+        "imputed_fraction": 0.04621212121212121,
+        "per_feature_observed": {
+          "SDNN": 1259,
+          "RMSSD": 1259,
+          "LF": 1259,
+          "HF": 1259
+        },
+        "fully_imputed_rows": 61,
+        "patients_fully_imputed": [
+          "0284",
+          "0713",
+          "0719",
+          "0726",
+          "0805"
+        ],
+        "validation_auc": 0.7767857142857143
+      },
+      "5": {
+        "patients": 22,
+        "clip_rows": 1320,
+        "hrv_cells": 5280,
+        "observed_cells": 4914,
+        "imputed_cells": 366,
+        "observed_fraction": 0.9306818181818182,
+        "imputed_fraction": 0.06931818181818182,
+        "per_feature_observed": {
+          "SDNN": 1229,
+          "RMSSD": 1229,
+          "LF": 1228,
+          "HF": 1228
+        },
+        "fully_imputed_rows": 91,
+        "patients_fully_imputed": [
+          "0367",
+          "0439",
+          "0611",
+          "0616",
+          "0630",
+          "0638",
+          "0691",
+          "0947"
+        ],
+        "validation_auc": 0.7946428571428571
+      },
+      "6": {
+        "patients": 21,
+        "clip_rows": 1260,
+        "hrv_cells": 5040,
+        "observed_cells": 4754,
+        "imputed_cells": 286,
+        "observed_fraction": 0.9432539682539682,
+        "imputed_fraction": 0.056746031746031746,
+        "per_feature_observed": {
+          "SDNN": 1189,
+          "RMSSD": 1189,
+          "LF": 1188,
+          "HF": 1188
+        },
+        "fully_imputed_rows": 71,
+        "patients_fully_imputed": [
+          "0377",
+          "0533",
+          "0535",
+          "0566",
+          "0690",
+          "0722",
+          "0731",
+          "0937"
+        ],
+        "validation_auc": 0.6538461538461539
+      },
+      "7": {
+        "patients": 21,
+        "clip_rows": 1260,
+        "hrv_cells": 5040,
+        "observed_cells": 4704,
+        "imputed_cells": 336,
+        "observed_fraction": 0.9333333333333333,
+        "imputed_fraction": 0.06666666666666667,
+        "per_feature_observed": {
+          "SDNN": 1176,
+          "RMSSD": 1176,
+          "LF": 1176,
+          "HF": 1176
+        },
+        "fully_imputed_rows": 84,
+        "patients_fully_imputed": [
+          "0351",
+          "0366",
+          "0399",
+          "0471",
+          "0530",
+          "0553",
+          "0789"
+        ],
+        "validation_auc": 0.6826923076923077
+      },
+      "8": {
+        "patients": 21,
+        "clip_rows": 1260,
+        "hrv_cells": 5040,
+        "observed_cells": 4708,
+        "imputed_cells": 332,
+        "observed_fraction": 0.9341269841269841,
+        "imputed_fraction": 0.06587301587301587,
+        "per_feature_observed": {
+          "SDNN": 1178,
+          "RMSSD": 1178,
+          "LF": 1176,
+          "HF": 1176
+        },
+        "fully_imputed_rows": 82,
+        "patients_fully_imputed": [
+          "0349",
+          "0397",
+          "0429",
+          "0716",
+          "0753"
+        ],
+        "validation_auc": 0.7211538461538461
+      },
+      "9": {
+        "patients": 21,
+        "clip_rows": 1260,
+        "hrv_cells": 5040,
+        "observed_cells": 4656,
+        "imputed_cells": 384,
+        "observed_fraction": 0.9238095238095239,
+        "imputed_fraction": 0.0761904761904762,
+        "per_feature_observed": {
+          "SDNN": 1164,
+          "RMSSD": 1164,
+          "LF": 1164,
+          "HF": 1164
+        },
+        "fully_imputed_rows": 96,
+        "patients_fully_imputed": [
+          "0543",
+          "0605",
+          "0624",
+          "0784",
+          "0861",
+          "0942",
+          "0985"
+        ],
+        "validation_auc": 0.6153846153846154
+      },
+      "10": {
+        "patients": 21,
+        "clip_rows": 1260,
+        "hrv_cells": 5040,
+        "observed_cells": 4632,
+        "imputed_cells": 408,
+        "observed_fraction": 0.919047619047619,
+        "imputed_fraction": 0.08095238095238096,
+        "per_feature_observed": {
+          "SDNN": 1158,
+          "RMSSD": 1158,
+          "LF": 1158,
+          "HF": 1158
+        },
+        "fully_imputed_rows": 102,
+        "patients_fully_imputed": [
+          "0473",
+          "0495",
+          "0576",
+          "0676",
+          "0682",
+          "0752",
+          "0771",
+          "0935",
+          "0954"
+        ],
+        "validation_auc": 0.6009615384615384
+      }
+    },
+    "development_pool": {
+      "patients": 215,
+      "clip_rows": 12900,
+      "hrv_cells": 51600,
+      "observed_cells": 47806,
+      "imputed_cells": 3794,
+      "observed_fraction": 0.9264728682170542,
+      "imputed_fraction": 0.07352713178294573,
+      "per_feature_observed": {
+        "SDNN": 11957,
+        "RMSSD": 11957,
+        "LF": 11946,
+        "HF": 11946
+      },
+      "fully_imputed_rows": 943,
+      "patients_fully_imputed": [
+        "0284",
+        "0348",
+        "0349",
+        "0351",
+        "0366",
+        "0367",
+        "0376",
+        "0377",
+        "0392",
+        "0397",
+        "0399",
+        "0406",
+        "0423",
+        "0429",
+        "0431",
+        "0439",
+        "0471",
+        "0473",
+        "0475",
+        "0495",
+        "0527",
+        "0530",
+        "0533",
+        "0535",
+        "0538",
+        "0543",
+        "0553",
+        "0566",
+        "0576",
+        "0590",
+        "0605",
+        "0610",
+        "0611",
+        "0616",
+        "0624",
+        "0630",
+        "0638",
+        "0658",
+        "0676",
+        "0682",
+        "0690",
+        "0691",
+        "0699",
+        "0710",
+        "0713",
+        "0716",
+        "0717",
+        "0719",
+        "0722",
+        "0726",
+        "0727",
+        "0731",
+        "0752",
+        "0753",
+        "0771",
+        "0780",
+        "0784",
+        "0789",
+        "0805",
+        "0861",
+        "0868",
+        "0873",
+        "0886",
+        "0917",
+        "0935",
+        "0937",
+        "0942",
+        "0943",
+        "0947",
+        "0954",
+        "0957",
+        "0974",
+        "0985",
+        "1011"
+      ]
+    },
+    "holdout": {
+      "patients": 54,
+      "clip_rows": 3240,
+      "hrv_cells": 12960,
+      "observed_cells": 12128,
+      "imputed_cells": 832,
+      "observed_fraction": 0.9358024691358025,
+      "imputed_fraction": 0.06419753086419754,
+      "per_feature_observed": {
+        "SDNN": 3035,
+        "RMSSD": 3035,
+        "LF": 3029,
+        "HF": 3029
+      },
+      "fully_imputed_rows": 205,
+      "patients_fully_imputed": [
+        "0286",
+        "0354",
+        "0382",
+        "0434",
+        "0446",
+        "0486",
+        "0525",
+        "0593",
+        "0598",
+        "0615",
+        "0683",
+        "0724",
+        "0875",
+        "0884",
+        "0891",
+        "0893",
+        "0928",
+        "0953",
+        "0999"
+      ]
+    },
+    "holdout_all_hrv_measured": false,
+    "association": {
+      "x": "per-fold imputed_cell_fraction (validation patients)",
+      "y": "per-fold patient-level validation AUC",
+      "rho": -0.3465061598976368,
+      "p_value_two_sided": 0.3266572580343008,
+      "n": 10,
+      "method": "scipy.stats.spearmanr, two-sided asymptotic p (n=10 folds, low power)"
+    },
+    "fold_imputed_fraction_range": {
+      "min": 0.04621212121212121,
+      "max": 0.09734848484848485,
+      "spread": 0.05113636363636364
+    },
+    "assessment": {
+      "rule": "association is called significant only when the two-sided Spearman p < 0.05; the holdout is compared against the observed_fraction range of the 10 development folds",
+      "association_p_below_0_05": false,
+      "holdout_observed_fraction": 0.9358024691358025,
+      "holdout_observed_fraction_within_fold_range": true,
+      "holdout_all_hrv_measured": false,
+      "conclusion": "per-fold imputed fraction spans 0.0462-0.0973 (spread 0.0511) with no significant association with fold AUC (Spearman rho=-0.3465, p=0.3267, n=10); the holdout observed fraction 0.9358 is within the fold observed range [0.9027, 0.9538], and holdout HRV cells are NOT all measured."
+    }
+  },
+  "cause2_calibration": {
+    "per_fold": {
+      "1": {
+        "n": 22,
+        "n_positive": 13,
+        "n_negative": 9,
+        "mean_predicted": 0.47206929019003196,
+        "observed_rate": 0.5909090909090909,
+        "brier": 0.255290067377229,
+        "ece": 0.11883980071905897,
+        "calibration_slope": 17.766862643750972,
+        "calibration_intercept": 2.3651590900042136,
+        "auc": 0.5811965811965812
+      },
+      "2": {
+        "n": 22,
+        "n_positive": 14,
+        "n_negative": 8,
+        "mean_predicted": 0.49741196887511197,
+        "observed_rate": 0.6363636363636364,
+        "brier": 0.24713799554875715,
+        "ece": 0.13895166748852442,
+        "calibration_slope": 18.064003153773598,
+        "calibration_intercept": 0.9290650982311291,
+        "auc": 0.7053571428571428
+      },
+      "3": {
+        "n": 22,
+        "n_positive": 14,
+        "n_negative": 8,
+        "mean_predicted": 0.5099280220992637,
+        "observed_rate": 0.6363636363636364,
+        "brier": 0.23974790563244153,
+        "ece": 0.12643561426437266,
+        "calibration_slope": 532.4204638016791,
+        "calibration_intercept": 11.377102552992051,
+        "auc": 0.7767857142857143
+      },
+      "4": {
+        "n": 22,
+        "n_positive": 14,
+        "n_negative": 8,
+        "mean_predicted": 0.4977188728523977,
+        "observed_rate": 0.6363636363636364,
+        "brier": 0.24949203563557196,
+        "ece": 0.13864476351123872,
+        "calibration_slope": 122.2014280001297,
+        "calibration_intercept": 2.108806212831232,
+        "auc": 0.7767857142857143
+      },
+      "5": {
+        "n": 22,
+        "n_positive": 14,
+        "n_negative": 8,
+        "mean_predicted": 0.4851437792859294,
+        "observed_rate": 0.6363636363636364,
+        "brier": 0.2531766333161942,
+        "ece": 0.15121985707770697,
+        "calibration_slope": 67.32697136024893,
+        "calibration_intercept": 4.610435349983743,
+        "auc": 0.7946428571428571
+      },
+      "6": {
+        "n": 21,
+        "n_positive": 13,
+        "n_negative": 8,
+        "mean_predicted": 0.47759262110505785,
+        "observed_rate": 0.6190476190476191,
+        "brier": 0.25526727474672684,
+        "ece": 0.14145499794256122,
+        "calibration_slope": 51.058334745084714,
+        "calibration_intercept": 5.0914003129951295,
+        "auc": 0.6538461538461539
+      },
+      "7": {
+        "n": 21,
+        "n_positive": 13,
+        "n_negative": 8,
+        "mean_predicted": 0.5023579727089594,
+        "observed_rate": 0.6190476190476191,
+        "brier": 0.24564417207824377,
+        "ece": 0.11668964633865968,
+        "calibration_slope": 19.944772749465503,
+        "calibration_intercept": 0.408840007676073,
+        "auc": 0.6826923076923077
+      },
+      "8": {
+        "n": 21,
+        "n_positive": 13,
+        "n_negative": 8,
+        "mean_predicted": 0.4948522026340166,
+        "observed_rate": 0.6190476190476191,
+        "brier": 0.24799888882538457,
+        "ece": 0.1241954164136024,
+        "calibration_slope": 141.16146505625937,
+        "calibration_intercept": 5.756483951747671,
+        "auc": 0.7211538461538461
+      },
+      "9": {
+        "n": 21,
+        "n_positive": 13,
+        "n_negative": 8,
+        "mean_predicted": 0.5145951084201299,
+        "observed_rate": 0.6190476190476191,
+        "brier": 0.24627690908877575,
+        "ece": 0.10445251062748917,
+        "calibration_slope": 83.83615890666756,
+        "calibration_intercept": -4.3515604849296645,
+        "auc": 0.6153846153846154
+      },
+      "10": {
+        "n": 21,
+        "n_positive": 13,
+        "n_negative": 8,
+        "mean_predicted": 0.5205497719229213,
+        "observed_rate": 0.6190476190476191,
+        "brier": 0.23745022631254342,
+        "ece": 0.09849784712469761,
+        "calibration_slope": 8.671213962604963,
+        "calibration_intercept": -0.04884540590193746,
+        "auc": 0.6009615384615384
+      }
+    },
+    "fold_mean_sd": {
+      "auc": {
+        "mean": 0.6908806471306471,
+        "sd": 0.07739242475759397,
+        "min": 0.5811965811965812,
+        "max": 0.7946428571428571,
+        "n": 10
+      },
+      "brier": {
+        "mean": 0.2477482108561868,
+        "sd": 0.005990778992281587,
+        "min": 0.23745022631254342,
+        "max": 0.255290067377229,
+        "n": 10
+      },
+      "ece": {
+        "mean": 0.12593821215079118,
+        "sd": 0.016880481305060608,
+        "min": 0.09849784712469761,
+        "max": 0.15121985707770697,
+        "n": 10
+      },
+      "calibration_slope": {
+        "mean": 106.24516743796644,
+        "sd": 156.60788689772792,
+        "min": 8.671213962604963,
+        "max": 532.4204638016791,
+        "n": 10
+      },
+      "calibration_intercept": {
+        "mean": 2.824688668562964,
+        "sd": 4.216043409921799,
+        "min": -4.3515604849296645,
+        "max": 11.377102552992051,
+        "n": 10
+      },
+      "mean_predicted": {
+        "mean": 0.497221961009382,
+        "sd": 0.015647451708997305,
+        "min": 0.47206929019003196,
+        "max": 0.5205497719229213,
+        "n": 10
+      },
+      "observed_rate": {
+        "mean": 0.6231601731601731,
+        "sd": 0.014228389364890355,
+        "min": 0.5909090909090909,
+        "max": 0.6363636363636364,
+        "n": 10
+      }
+    },
+    "holdout": {
+      "n": 54,
+      "n_positive": 34,
+      "n_negative": 20,
+      "mean_predicted": 0.5045209502916277,
+      "observed_rate": 0.6296296296296297,
+      "brier": 0.24833780977055162,
+      "ece": 0.12510867933800188,
+      "calibration_slope": 12.266315803739277,
+      "calibration_intercept": 0.3219256363365825,
+      "auc": 0.5323529411764706
+    },
+    "pooled_oof_215": {
+      "n": 215,
+      "n_positive": 134,
+      "n_negative": 81,
+      "mean_predicted": 0.49711108718731606,
+      "observed_rate": 0.6232558139534884,
+      "brier": 0.24777659961539267,
+      "ece": 0.12614472676617236,
+      "calibration_slope": 4.455667198891634,
+      "calibration_intercept": 0.5892185133065553,
+      "auc": 0.5676709047355812
+    },
+    "holdout_vs_fold_mean_z": {
+      "brier": 0.09841773751367419,
+      "ece": -0.049141537957251014,
+      "calibration_slope": -0.6000901582664201,
+      "calibration_intercept": -0.5936283830324234,
+      "mean_predicted": 0.46646504606553774
+    },
+    "holdout_within_fold_range": {
+      "brier": true,
+      "ece": true,
+      "calibration_slope": true,
+      "calibration_intercept": true,
+      "mean_predicted": true
+    },
+    "ece_bin_table": {
+      "holdout": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 3,
+          "lower": 0.30000000000000004,
+          "upper": 0.4,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "n": 2,
+          "mean_predicted": 0.49444654161731405,
+          "observed_rate": 0.5
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6000000000000001,
+          "n": 52,
+          "mean_predicted": 0.5049084275483321,
+          "observed_rate": 0.6346153846153846
+        },
+        {
+          "bin": 6,
+          "lower": 0.6000000000000001,
+          "upper": 0.7000000000000001,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7000000000000001,
+          "upper": 0.8,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        }
+      ],
+      "pooled_oof_215": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 3,
+          "lower": 0.30000000000000004,
+          "upper": 0.4,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "n": 154,
+          "mean_predicted": 0.4872285023428402,
+          "observed_rate": 0.6038961038961039
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6000000000000001,
+          "n": 59,
+          "mean_predicted": 0.515961101103974,
+          "observed_rate": 0.6610169491525424
+        },
+        {
+          "bin": 6,
+          "lower": 0.6000000000000001,
+          "upper": 0.7000000000000001,
+          "n": 1,
+          "mean_predicted": 0.6198001106580099,
+          "observed_rate": 1.0
+        },
+        {
+          "bin": 7,
+          "lower": 0.7000000000000001,
+          "upper": 0.8,
+          "n": 1,
+          "mean_predicted": 0.7841893086830775,
+          "observed_rate": 1.0
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "n": 0,
+          "mean_predicted": null,
+          "observed_rate": null
+        }
+      ]
+    },
+    "gap_consistency_assessment": {
+      "rule": "a holdout calibration shift counts as \"beyond fold variability\" only when a holdout metric lies outside the [min, max] range of the 10 development folds; the gap share splits the 0.1585 into an aggregation component (same OOF predictions, fold-mean vs pooled grouping = cross-fold score-scale misalignment) and a holdout component",
+      "holdout_within_10fold_range_all_metrics": true,
+      "max_abs_holdout_z_vs_fold_mean": 0.6000901582664201,
+      "dominant_gap_component": "fold_mean_minus_pooled_oof",
+      "share_fold_scale_misalignment": 0.7772126749293935,
+      "share_pooled_oof_to_holdout": 0.2227873250706065,
+      "conclusion": "holdout Brier, ECE, slope, intercept and mean prediction all lie within the 10-fold range (max |z| = 0.60), so there is no holdout-specific calibration shift beyond fold variability; 77.7% of the gap 0.1585 appears between fold-mean and pooled-OOF AUC on identical validation predictions (cross-fold score-scale misalignment) and only 22.3% between pooled-OOF and holdout."
+    }
+  },
+  "cause3_initialization": {
+    "existing_artifacts": {
+      "state_dict_file": "results/approach_b_v2/models/gat_ecg_fold1_s42.pt",
+      "state_dict_is_plain_ordered_dict": true,
+      "state_dict_tensors": 20,
+      "state_dict_keys": [
+        "convs.0.att",
+        "convs.0.bias",
+        "convs.0.lin_l.weight",
+        "convs.0.lin_l.bias",
+        "convs.0.lin_r.weight",
+        "convs.0.lin_r.bias",
+        "convs.1.att",
+        "convs.1.bias",
+        "convs.1.lin_l.weight",
+        "convs.1.lin_l.bias",
+        "convs.1.lin_r.weight",
+        "convs.1.lin_r.bias",
+        "convs.2.att",
+        "convs.2.bias",
+        "convs.2.lin_l.weight",
+        "convs.2.lin_l.bias",
+        "convs.2.lin_r.weight",
+        "convs.2.lin_r.bias",
+        "classifier.weight",
+        "classifier.bias"
+      ],
+      "holds_init_weights_or_rng_state": false,
+      "ecg_arm_checkpoint_jsons": [],
+      "default_arm_checkpoint_jsons_count": 10,
+      "fold1_history_keys": [
+        "best_auc",
+        "best_epoch",
+        "epochs_run",
+        "history"
+      ],
+      "fold1_history_records": "per-epoch train_loss/auprc/auc only; no seed, no weights, no RNG state",
+      "cv_report_sampler_seeds": {
+        "1": 1042,
+        "10": 10042,
+        "2": 2042,
+        "3": 3042,
+        "4": 4042,
+        "5": 5042,
+        "6": 6042,
+        "7": 7042,
+        "8": 8042,
+        "9": 9042
+      },
+      "best_params_identical_across_folds": true
+    },
+    "code_facts": [
+      "source/lib/run_experiments.py:346 - cfg[sampler_seed] = args.seed + 1000*k, so fold k carries its own data-order/dropout seed (1042..10042).",
+      "source/lib/run_experiments.py:1605 + :466-467 - --refit-workers defaults to 3 and shared refits with >=2 folds run in spawned workers, so production folds used the worker path.",
+      "source/lib/run_experiments.py:532 - the worker calls set_seed(args.seed + 1000*k) immediately before _refit_fold_gat.",
+      "source/lib/run_experiments.py:373 vs :377 - _refit_fold_gat builds the model (_build_gat) BEFORE calling fit(), so weight init consumes the worker seed while fit() then re-seeds.",
+      "source/lib/train.py:361 - fit() re-seeds to config[sampler_seed] (the SAME value 42+1000*k) before building the loaders, fixing data order, dropout and the epoch-level generator.",
+      "Consequence: across folds the initialization seed is identical to the data-order seed, and fold membership / early-stopping epoch vary at the same time; the saved artifacts contain no init weights or RNG states, so initialization cannot be isolated from the existing checkpoints, histories or reports."
+    ],
+    "probe": {
+      "status": "completed",
+      "init_seeds": [
+        1042,
+        1043,
+        1044
+      ],
+      "timeout_s": 1500,
+      "child_exit_code": 0,
+      "runs": [
+        {
+          "init_seed": 1042,
+          "sampler_seed": 1042,
+          "fold1_val_auc": 0.5811965811965812,
+          "fold1_val_auc_recheck": 0.5811965811965812,
+          "best_epoch": 3,
+          "epochs_run": 13,
+          "n_train": 193,
+          "n_val": 22,
+          "wall_s": 40.1
+        },
+        {
+          "init_seed": 1043,
+          "sampler_seed": 1042,
+          "fold1_val_auc": 0.5811965811965811,
+          "fold1_val_auc_recheck": 0.5811965811965811,
+          "best_epoch": 20,
+          "epochs_run": 30,
+          "n_train": 193,
+          "n_val": 22,
+          "wall_s": 85.0
+        },
+        {
+          "init_seed": 1044,
+          "sampler_seed": 1042,
+          "fold1_val_auc": 0.6153846153846154,
+          "fold1_val_auc_recheck": 0.6153846153846154,
+          "best_epoch": 5,
+          "epochs_run": 15,
+          "n_train": 193,
+          "n_val": 22,
+          "wall_s": 43.1
+        }
+      ],
+      "abort": null,
+      "error": null,
+      "setup": {
+        "setup_s": 16.2,
+        "device": "cuda",
+        "gpu": "NVIDIA GeForce GTX 1660 Ti"
+      },
+      "child_stdout_tail": [],
+      "connectivity_symlink_farm": {
+        "links": 565,
+        "purpose": "reads the existing TE caches; any cache miss would write only into the deleted temp dir"
+      },
+      "temp_dir": "/tmp/gp3KFkn6/gaYyxEXk/ecg_gap_probe_kamq0b9l",
+      "temp_dir_removed": true,
+      "fold1_val_auc_summary": {
+        "mean": 0.5925925925925926,
+        "sd": 0.019738470741525693,
+        "min": 0.5811965811965811,
+        "max": 0.6153846153846154,
+        "n": 3
+      },
+      "init_seed_1042_reproduces_production_fold1": true,
+      "production_fold1_auc_reference": 0.5811965811965812,
+      "isolation_limit": "production init seed == data-order seed (both 42+1000k), so cross-fold production variation confounds initialization with data order, fold membership and early-stopping epoch; this probe fixes data order at sampler_seed=1042 and varies only the init seed on fold 1, so it bounds init-driven AUC spread for fold 1 only, not the other folds."
+    }
+  },
+  "self_checks": {
+    "val_npz_folds_match_cv_plan": true,
+    "per_fold_auc_match_cv_report": true,
+    "fold_mean_auc_matches_cv_report": true,
+    "pooled_oof_auc_matches_eval_report": true,
+    "holdout_auc_matches_eval_report": true,
+    "gap_components_sum": true,
+    "hrv_cells_partition": true,
+    "rates_in_unit_interval": true
+  }
+}

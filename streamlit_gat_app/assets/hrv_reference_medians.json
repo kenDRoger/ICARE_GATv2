@@ -1,0 +1,9 @@
+{
+  "provenance": "Development-pool (CV pool, 215 patients, seed 42) HRV medians from data/processed/processed_data_v2.parquet after per-patient median imputation, matching src/features/parquet_loader.py load_features(reference_patients=plan.cv_pool_patients) used by the training holdout path.",
+  "medians": {
+    "SDNN": 103.46601368069302,
+    "RMSSD": 123.3384048860332,
+    "LF": 913.4795039110722,
+    "HF": 1393.7031298109966
+  }
+}

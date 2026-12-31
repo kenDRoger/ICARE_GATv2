@@ -1,0 +1,4 @@
+Patient: 0486
+Outcome: Poor
+Outcome Probability: 0.5198
+CPC: 3.08

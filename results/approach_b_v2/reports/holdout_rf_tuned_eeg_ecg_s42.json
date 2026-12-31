@@ -1,0 +1,26 @@
+{
+  "model": "rf_tuned",
+  "modality": "eeg_ecg",
+  "seed": 42,
+  "n_patients": 54,
+  "n_good": 20,
+  "n_poor": 34,
+  "auc": 0.7838235294117647,
+  "auprc": 0.862526626569363,
+  "balanced_accuracy": 0.7073529411764705,
+  "sensitivity": 0.7647058823529411,
+  "specificity": 0.65,
+  "f1": 0.7761194029850746,
+  "n_pool_train": 12900,
+  "tuned_params": {
+    "n_estimators": 400,
+    "max_depth": 14,
+    "min_samples_leaf": 1,
+    "min_samples_split": 4,
+    "max_features": 0.3
+  },
+  "selected_by": "max mean patient-level validation AUC across the plan folds (study.best_trial)",
+  "cv_mean_auc": 0.6831425518925519,
+  "untuned_holdout_auc": 0.8132352941176471,
+  "control_check": "untuned refit reproduced holdout_rf_eeg_ecg_s42.json"
+}

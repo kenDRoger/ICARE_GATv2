@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "definition": "cohort-mean points over off-diagonal edges",
+  "n_edges": 100,
+  "n_edges_total": 120,
+  "n_patients": 54,
+  "panel_a": {
+    "x": "mean |dP|",
+    "y": "cohort mean attention",
+    "spearman": 0.592103210321032,
+    "pearson": 0.7598727604827199
+  },
+  "panel_b": {
+    "x": "mean |dP|",
+    "y": "normalized TE edge weight",
+    "spearman": -0.19749174917491746,
+    "pearson": -0.14441761391661065
+  },
+  "source_artifacts": [
+    "results/approach_b_v2/reports/occlusion_gat_eeg_ecg_s42.json",
+    "results/approach_b_v2/reports/attention_arms_s42.json"
+  ]
+}

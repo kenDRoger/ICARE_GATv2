@@ -1,0 +1,4 @@
+Patient: 1012
+Outcome: Good
+Outcome Probability: 0.4892
+CPC: 2.96

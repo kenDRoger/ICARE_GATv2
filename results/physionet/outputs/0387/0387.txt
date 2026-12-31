@@ -1,0 +1,4 @@
+Patient: 0387
+Outcome: Good
+Outcome Probability: 0.4559
+CPC: 2.82

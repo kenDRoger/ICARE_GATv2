@@ -1,0 +1,91 @@
+{
+  "patient_id": "0660",
+  "window": "late",
+  "outcome_label": 1,
+  "selection_status": "selected",
+  "integrity_status": "passed",
+  "signal_qc_status": "review_required",
+  "artifact_status": "unresolved",
+  "diagnostic_warnings": [],
+  "temporal_warnings": [],
+  "downstream_permission": "hold_pending_review",
+  "preprocessing_version": "approach-b-v1",
+  "policy_version": "qc-v0.1-proposed",
+  "source": {
+    "eeg": "0660_001_026_EEG",
+    "ecg": "0660_001_026_ECG",
+    "eeg_path": "D:\\icare_thesis\\data\\raw\\training_late\\0660\\0660_001_026_EEG",
+    "ecg_path": "D:\\icare_thesis\\data\\raw\\training_late\\0660\\0660_001_026_ECG",
+    "start": 0,
+    "end": 76800,
+    "fs": 256
+  },
+  "reason_codes": [
+    "B_channel_redundancy"
+  ],
+  "std": [
+    105.22656959001847,
+    901.7518906970046,
+    1261.1130518239702,
+    198.6417798977352,
+    221.05411121010894,
+    600.3133200768831,
+    172.72741724486764,
+    243.64082339957804,
+    110.36828565874774,
+    200.7071298247166,
+    142.40016066074557,
+    230.66022175322772,
+    1018.9856690007957,
+    1226.3533568630826,
+    165.74257719997408,
+    230.83480971139846,
+    126.15798136123318,
+    214.37202796995663,
+    169.95470369580013
+  ],
+  "negligible_channels": [],
+  "near_pairs": [
+    {
+      "channels": [
+        "C3",
+        "P4"
+      ],
+      "r": 0.9999250469444547
+    },
+    {
+      "channels": [
+        "C3",
+        "Cz"
+      ],
+      "r": 0.9999833471959955
+    },
+    {
+      "channels": [
+        "P4",
+        "Cz"
+      ],
+      "r": 0.999932145884718
+    }
+  ],
+  "numerical_rank": 19,
+  "effective_rank": 2.9947563659779455,
+  "rank_tolerance": 9.45310221380634e-06,
+  "EEG_missing_ratio": 0.2670031524122807,
+  "ECG_missing_ratio": 0.2662630208333333,
+  "ECG_downstream_permission": "hold_pending_review",
+  "ICA_comparison": "not_performed",
+  "threshold_provenance": "provisional engineering diagnostics: std<1e-6, abs(r)>0.9999; no clinical effective-rank cutoff",
+  "native_EEG_counts": {
+    "total": 1459200,
+    "missing": 389611,
+    "fraction": 0.2670031524122807
+  },
+  "native_ECG_counts": {
+    "total": 76800,
+    "missing": 20449,
+    "fraction": 0.2662630208333333
+  },
+  "output_sha256": "f27567aa71638a89832602b46fb54896f646775b195196e0f49e4c5aa9a0a000",
+  "output": "data\\processed_approach_b_v2\\ICARE_0660_late.npz"
+}

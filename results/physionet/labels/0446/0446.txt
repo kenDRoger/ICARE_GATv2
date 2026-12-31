@@ -1,0 +1,4 @@
+Patient: 0446
+Hospital: I_CARE_COHORT
+Outcome: Poor
+CPC: 5.000
