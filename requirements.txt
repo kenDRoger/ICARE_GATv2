@@ -26,3 +26,9 @@ matplotlib>=3.9.0
 
 # --- preprocessing (Member 1, run_pipeline.py) ----------------------------
 wfdb>=4.2.0
+
+# --- raw data download (streamlit_gat_app/src/data/download.py) ------------------------------
+boto3>=1.34.0
+
+# --- ECG / HRV features (source/03_features.py) ----------------------------
+neurokit2>=0.2.10

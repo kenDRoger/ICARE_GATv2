@@ -45,6 +45,26 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+## Downloading the raw data
+
+`streamlit_gat_app/src/data/download.py` downloads the I-CARE recordings used in this study from the
+controlled-access Amazon S3 copy hosted by the Brain Data Science Platform (BDSP). You need your
+own approved BDSP access; no credentials are stored in this repository.
+
+1. Save your AWS keys under a profile named `physionet`: `aws configure --profile physionet`
+   (region `us-east-1`).
+2. Set the environment variable `BDSP_S3_ACCESS_POINT_ALIAS` to your BDSP access point alias.
+3. Run `python streamlit_gat_app/src/data/download.py` (`--mode early` or `--mode late` fetches one window only).
+
+The 273 patients are listed in `data/raw/valid_patients.txt`, and the 24-48 h segments in
+`data/raw/late_window_candidates_s3.csv`. Files go to `data/raw/training/` and
+`data/raw/training_late/`, and labels to `data/processed/metadata.csv`. Files that already exist
+are skipped. Check the result with `python source/01_data.py`.
+
+`python source/02_preprocess.py` reuses the processed signals already in this repository. To
+preprocess the downloaded recordings again, write to a new folder:
+`python source/lib/run_pipeline.py --mode both --output-dir data/processed_rerun`.
+
 ## Running the canonical pipeline
 
 ```bash
